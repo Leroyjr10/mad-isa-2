@@ -1,0 +1,716 @@
+thandleUnescapeErrorurilogEventbeginArgumentsendArgumentshandleObjectPatternFieldshandleAsyncModifierbeginAwaitExpressionendAwaitExpressionendInvalidAwaitExpression
+beginBlockendBlockhandleInvalidTopLevelBlockbeginCascade
+endCascadebeginCaseExpressionendCaseExpression beginClassOrMixinOrExtensionBodyendClassOrMixinOrExtensionBody/beginClassOrMixinOrNamedMixinApplicationPreludebeginClassDeclarationhandleClassExtendshandleImplementshandleClassHeaderhandleRecoverDeclarationHeaderendClassDeclarationbeginMixinDeclarationhandleMixinOnhandleMixinHeaderhandleRecoverMixinHeaderendMixinDeclaration%beginUncategorizedTopLevelDeclaration beginExtensionDeclarationPreludebeginExtensionDeclarationendExtensionDeclarationbeginExtensionTypeDeclarationendExtensionTypeDeclarationbeginPrimaryConstructorendPrimaryConstructorhandleNoPrimaryConstructorbeginCombinatorsendCombinatorsbeginCompilationUnithandleDirectivesOnlyendCompilationUnitbeginConstLiteralendConstLiteralbeginConstructorReferenceendConstructorReferencebeginDoWhileStatementendDoWhileStatementbeginDoWhileStatementBodyendDoWhileStatementBodybeginWhileStatementBodyendWhileStatementBody	beginEnumendEnumendEnumConstructorhandleEnumElementshandleEnumHeaderhandleEnumElementendEnumFactoryMethodbeginExport	endExporthandleExtraneousExpressionhandleExpressionStatementbeginFactoryMethodendClassFactoryMethodendMixinFactoryMethodendExtensionFactoryMethodendExtensionTypeFactoryMethodbeginFormalParameterendFormalParameterhandleNoFormalParametersbeginFormalParametersendFormalParametersendClassFieldsendMixinFieldsendExtensionFieldsendExtensionTypeFieldsendEnumFieldsendEnumMethod"handleForInitializerEmptyStatement'handleForInitializerExpressionStatement,handleForInitializerLocalVariableDeclaration-handleForInitializerPatternVariableAssignmentbeginForStatementhandleForLoopPartsendForStatementbeginForStatementBodyendForStatementBodyhandleForInLoopPartsendForInbeginForInExpressionendForInExpressionbeginForInBodyendForInBodybeginNamedFunctionExpressionendNamedFunctionExpressionbeginLocalFunctionDeclarationendLocalFunctionDeclarationbeginBlockFunctionBodyendBlockFunctionBodyhandleNoFunctionBodyhandleFunctionBodySkippedbeginFunctionNameendFunctionNamebeginTypedef
+endTypedefhandleClassWithClausehandleClassNoWithClausehandleEnumWithClausehandleEnumNoWithClausehandleMixinWithClausebeginNamedMixinApplication%handleNamedMixinApplicationWithClauseendNamedMixinApplication	beginHideendHidehandleIdentifierListbeginTypeListendTypeListbeginIfStatementendIfStatementbeginThenStatementendThenStatementbeginElseStatementendElseStatementbeginImporthandleImportPrefix	endImporthandleRecoverImportbeginConditionalUrisendConditionalUrisbeginConditionalUriendConditionalUrihandleDottedNamebeginImplicitCreationExpressionendImplicitCreationExpressionbeginInitializedIdentifierendInitializedIdentifierbeginFieldInitializerendFieldInitializerhandleNoFieldInitializerbeginVariableInitializerendVariableInitializerhandleNoVariableInitializerbeginInitializerendInitializerbeginInitializersendInitializershandleNoInitializershandleInvalidExpressionhandleInvalidFunctionBodyhandleInvalidTypeReferencehandleLabelbeginLabeledStatementendLabeledStatementbeginLibraryAugmentationendLibraryAugmentationbeginLibraryNameendLibraryNamehandleLiteralMapEntryhandleMapPatternEntrybeginLiteralStringhandleInterpolationExpressionendLiteralStringhandleStringJuxtapositionbeginMemberhandleInvalidMember	endMemberbeginMethodendClassMethodendMixinMethodendExtensionMethodendExtensionTypeMethodendClassConstructorendMixinConstructorendExtensionConstructorendExtensionTypeConstructorbeginMetadataStarendMetadataStarbeginMetadataendMetadatabeginOptionalFormalParametersendOptionalFormalParameters	beginPartendPartbeginPartOf	endPartOfbeginRedirectingFactoryBodyendRedirectingFactoryBodybeginReturnStatementhandleNativeFunctionBodyhandleNativeFunctionBodyIgnoredhandleNativeFunctionBodySkippedhandleEmptyFunctionBodyhandleExpressionFunctionBodyendReturnStatement
+handleSend	beginShowendShowbeginSwitchStatementendSwitchStatementbeginSwitchExpressionendSwitchExpressionbeginSwitchBlockendSwitchBlockbeginSwitchExpressionBlockendSwitchExpressionBlockbeginLiteralSymbolendLiteralSymbolhandleThrowExpressionbeginRethrowStatementendRethrowStatementendTopLevelDeclaration handleInvalidTopLevelDeclarationbeginTopLevelMemberbeginFieldsendTopLevelFieldsbeginTopLevelMethodendTopLevelMethodbeginTryStatementbeginCatchClauseendCatchClausehandleCatchBlockhandleFinallyBlockendTryStatement
+handleTypehandleNonNullAssertExpressionhandleNullAssertPatternhandleNullCheckPatternhandleAssignedVariablePatternhandleDeclaredVariablePatternhandleWildcardPatternhandleNoNamebeginRecordTypeendRecordTypebeginRecordTypeEntryendRecordTypeEntrybeginRecordTypeNamedFieldsendRecordTypeNamedFieldsbeginFunctionTypeendFunctionTypebeginTypeArgumentsendTypeArgumentshandleInvalidTypeArgumentshandleNoTypeArgumentsbeginTypeVariablehandleTypeVariablesDefinedendTypeVariablebeginTypeVariablesendTypeVariables reportVarianceModifierNotEnabledbeginFunctionExpressionendFunctionExpressionbeginVariablesDeclarationendVariablesDeclarationbeginWhileStatementendWhileStatementbeginAsOperatorTypeendAsOperatorTypehandleAsOperatorhandleCastPatternhandleAssignmentExpressionbeginBinaryExpressionendBinaryExpressionbeginBinaryPatternendBinaryPatternhandleEndingBinaryExpressionbeginConditionalExpression handleConditionalExpressionColonendConditionalExpressionbeginConstExpressionendConstExpressionhandleConstFactorybeginForControlFlowendForControlFlowendForInControlFlowbeginIfControlFlowhandleThenControlFlowhandleElseControlFlowendIfControlFlowendIfElseControlFlowhandleSpreadExpressionhandleNullAwareElementhandleRestPattern!beginFunctionTypedFormalParameterendFunctionTypedFormalParameterhandleIdentifierhandleIndexedExpressionbeginIsOperatorTypeendIsOperatorTypehandleIsOperatorhandleLiteralBoolhandleBreakStatementhandleContinueStatementhandleEmptyStatementbeginAssert	endAsserthandleLiteralDouble!handleLiteralDoubleWithSeparatorshandleLiteralInthandleLiteralIntWithSeparatorshandleLiteralListhandleListPatternhandleLiteralSetOrMaphandleMapPatternhandleLiteralNullhandleNativeClausehandleNamedArgumenthandlePatternFieldhandleNamedRecordFieldbeginNewExpressionendNewExpressionhandleNoArguments:handleNoConstructorReferenceContinuationAfterTypeArguments&handleNoTypeNameInConstructorReferencehandleNoTypehandleNoTypeVariableshandleOperatorhandleSwitchCaseNoWhenClause!handleSwitchExpressionCasePatternhandleSymbolVoidhandleOperatorNamehandleInvalidOperatorNamehandleParenthesizedConditionbeginPatternbeginPatternGuard+beginParenthesizedExpressionOrRecordLiteralbeginSwitchCaseWhenClauseendRecordLiteralhandleRecordPattern
+endPatternendPatternGuardendParenthesizedExpressionendSwitchCaseWhenClausehandleParenthesizedPatternbeginConstantPatternendConstantPatternhandleObjectPatternhandleQualifiedhandleStringParthandleSuperExpressionhandleAugmentSuperExpressionbeginSwitchCaseendSwitchCasebeginSwitchExpressionCaseendSwitchExpressionCasehandleThisExpression&handleUnaryPostfixAssignmentExpressionhandleUnaryPrefixExpressionhandleRelationalPattern%handleUnaryPrefixAssignmentExpression*beginFormalParameterDefaultValueExpression(endFormalParameterDefaultValueExpressionhandleValuedFormalParameter!handleFormalParameterWithoutValuehandleVoidKeyword"handleVoidKeywordWithTypeArgumentsbeginYieldStatementendYieldStatementendInvalidYieldStatementhandleRecoverableErrorhandleExperimentNotEnabledhandleErrorTokenhandleInvalidStatementhandleScripthandleTypeArgumentApplicationhandleNewAsIdentifier)handlePatternVariableDeclarationStatementhandlePatternAssignmentUnescapeErrorListenerListener_fe_analyzer_sharedparserlistenerMessageMessageCodeToken
+ErrorTokenAssert	BlockKindConstructorReferenceContextFormalParameterKindIdentifierContextDeclarationHeaderKindDeclarationKind
+MemberKindvoidintUriStringboolParserparseDirectivesnullAwareKeyTokennullAwareValueTokeninAssignmentPatternExperimentalFlagvariancegetExperimentNotEnabledMessageassertionMessageoverrideUnescapeErrorListenerÿc{àW)ÛD¿Y;Ú    +   ../experiments/errors.dart  P   ../experiments/flags.dart“¬MessageMessageCode t   ../messages/codes.dartÎØToken °   ../scanner/token.dart‚ ‚
+ErrorToken Ü   ../scanner/error_token.dart‚'‚2Assert ‚   assert.dart‚N‚\	BlockKind ‚6   block_kind.dart‚‹‚«ConstructorReferenceContext ‚`   "constructor_reference_context.dart‚Ò‚êFormalParameterKind ‚¯   formal_parameter_kind.dartƒƒ$IdentifierContext ‚î   identifier_context.dartƒFƒqDeclarationHeaderKindDeclarationKind ƒ(   declaration_kind.dartƒƒ
+MemberKind ƒu   member_kind.dartÀ íç À0Æ‰\ N€œ€Ø€Ù€ü)*Os®¯ÚÛ‚‚‚4‚5‚^‚_‚­‚®‚ì‚íƒ&ƒ'ƒsƒtƒŸƒ ƒÇƒã„'„)„*„p„†„Š„Ö„Ú… …p…†…Š…Ù…ä††.†/†O†P†v†w†º†Õ†Ù†Ú‡&‡T‡¤‡É‡Í‡ÎˆˆHˆgˆkˆlˆ·ˆãˆä‰‰=‰{‰œ‰ ‰¡‰Ü‰úŠŠ]Š…Š‰ŠŠŠÁŠÂŠÓ‹‹4‹8‹9‹ƒ‹Á‹ÏŒŒŒ&Œ'Œ=ŒVŒZŒ[ŒŒŒŒÕŒõŒùŒúH“¡ïğ=…‹Èï@mqr¿ØŞ&h†Œµüı‘0‘s‘½‘Ã’’.’A’]’v’’¨’Å’Ş’ù““'“(“n““î”;”I”‹”©”­”®”÷••&•o•‹•••Ğ•á•ó–––/–C–]–s–Ã–à–ä–å—-—o—­—Õ˜	˜˜/˜I˜˜·˜»˜¼˜ù™™!™`™‚™†™‡™º™şš9š:š{š•šÍšæšêšë›+›<›O›f›w›‘›À›İ›á›âœœZœ˜œÚ8Zn’¶º»ø)hŠÍÓüŸ9Ÿ:ŸŠŸ›Ÿ¡Ÿï < B k ® ¯ ÿ¡¡¡i¡‹¡Î¡Ï¢¢P¢`¢m¢¶¢à££
+££X£o£u£Â£è¤,¤-¤w¤²¤Ö¤ğ¤ı¥G¥Š¥´¥¸¥¹¦¦5¦h¦Œ¦¦‘¦Û§)§G§M§}§ƒ§˜§Õ§å¨¨K¨o¨s¨t¨Ã¨ó©:©;©c©d©‡©¤©¨©©©Õ©ÖªªVª\ª©ªêªû«««Q«r«v«w« «¡«Ò«û¬¬¬¬O¬P¬ƒ¬È­­?­C­D­q­r­©­Å®®$®(®)®Z®[®‰®¯®³®´®ã®ä¯¯F¯j¯n¯o¯–¯—¯Ô¯ñ°°L°u°‹°°°Ù°ê°ş±3±J±d±y±±›±ê²²\²p²¸²¼²½²ì³³"³i³‡³‹³Œ³Ì³İ³ü´´'´A´Z´›´·´»´¼´ê´ûµµ]µzµ~µµœµÜ¶¶!¶"¶E¶F¶ƒ¶”¶ ¶¹¶Í···"·#·l·»·ß¸!¸G¸K¸L¸‘¸¶¸º¸»¸õ¹3¹‚¹´¹µ¹Óºº7º;º<ºZºšºÚ»»» »B»‚»Â¼¼¼¼.¼n¼®¼ï¼ó¼ô½D½|½}½˜½²½Í½ò¾	¾(¾E¾e¾„¾¥¾©¾ª¾ê¿¿¿¿Q¿R¿n¿´¿Ö¿Ú¿ÛÀ @À @/À @AÀ @NÀ @zÀ @€À @ À @·À @ÓÀ @îÀ A
+À A$À AAÀ AYÀ AwÀ AˆÀ A À A¸À AĞÀ AÔÀ AÕÀ BÀ B)À B;À BHÀ BtÀ BzÀ BšÀ B±À BÍÀ BèÀ CÀ CÀ C;À CSÀ CqÀ C‚À CšÀ C²À CòÀ DÀ DÀ D3À DJÀ D_À DwÀ DŠÀ D£À D²À DÆÀ DÙÀ DİÀ DŞÀ E%À E6À EHÀ EUÀ EÀ E‡À E§À EÂÀ EŞÀ EùÀ FÀ F/À FLÀ FdÀ F‚À F“À F«À FÃÀ GÀ GÀ G.À GDÀ G[À GpÀ GˆÀ G›À G´À GÃÀ G×À GêÀ GîÀ GïÀ H;À HLÀ H^À HkÀ H—À HÀ H½À HÜÀ HøÀ IÀ I/À IIÀ IfÀ I~À IœÀ I­À IÅÀ IİÀ JÀ J1À JHÀ J^À JuÀ JŠÀ J¢À JµÀ JÎÀ JİÀ JñÀ KÀ KÀ K	À KLÀ K]À KoÀ K|À K¨À K®À KÎÀ KäÀ L À LÀ L7À LQÀ LnÀ L†À L¤À LµÀ LÍÀ LåÀ LùÀ MÀ M&À M=À MRÀ MjÀ M}À M–À M¥À M¹À MÌÀ MĞÀ MÑÀ NÀ N&À N:À NoÀ N†À N À NµÀ NÊÀ N×À O!À OSÀ OgÀ O¯À O³À O´À PÀ P%À P^À PŒÀ PÀ P‘À PáÀ QÀ QQÀ Q„À QˆÀ Q‰À QÙÀ RÀ RDÀ R“À RËÀ RÏÀ RĞÀ S À SVÀ S‡À S½À SâÀ T!À T%À T&À ThÀ TÀ T¸À T¹À UÀ UNÀ UŒÀ UÉÀ VÀ VÀ VLÀ VuÀ V“À V—À V˜À VÅÀ VÆÀ VùÀ W&À WHÀ WLÀ WMÀ W˜À WåÀ XÀ XVÀ X¦À XÅÀ Y À Y?À Y‡À YˆÀ Y×À Z
+À Z,À ZCÀ ZGÀ ZHÀ ZtÀ ZuÀ ZÀ Z¿À ZÃÀ ZÄÀ ZêÀ ZëÀ [À [DÀ [_À [cÀ [dÀ [°À [ÿÀ \NÀ \”À \šÀ \¯À \ÆÀ \úÀ \ûÀ ]?À ]‰À ]ÕÀ ^À ^À ^-À ^DÀ ^VÀ ^jÀ ^wÀ ^‡À ^œÀ ^³À ^æÀ _À _MÀ _vÀ _zÀ _{À _ÇÀ _ØÀ _ïÀ `$À `%À `CÀ `IÀ `^À `oÀ `†À `šÀ `§À `¾À `ÎÀ `ãÀ `úÀ a-À a`À a•À aºÀ a¾À a¿À bÀ bVÀ b¥À bÏÀ bıÀ bşÀ cKÀ c”À cãÀ d1À dxÀ d¬À d÷À eÀ eÀ eÀ eJÀ ejÀ enÀ eoÀ e·À e½À fÀ f/À fwÀ fxÀ f¡À f¢À fÚÀ føÀ füÀ fıÀ g!À g"À gQÀ gWÀ gœÀ g­À gÁÀ gÛÀ gøÀ hÀ hÀ hbÀ hsÀ hÀ hªÀ hĞÀ iÀ iOÀ igÀ iŠÀ iÀ iÀ iÏÀ iäÀ jÀ j5À jVÀ jZÀ j[À jŒÀ j¯À jÒÀ jÖÀ j×À kÀ k,À kKÀ kQÀ k™À kÎÀ kÿÀ lÀ l#À l$À lUÀ lwÀ l™À lÀ lÀ lŞÀ lóÀ mÀ mÀ mXÀ mÀ mÀÀ máÀ måÀ mæÀ nÀ ngÀ n±À n·À oÀ o'À o?À o[À otÀ oÀ o¦À oÃÀ oÜÀ o÷À pÀ p%À p&À poÀ p„À p–À pµÀ p÷À q(À q,À q-À qpÀ qÀ q“À q¦À q½À qÏÀ qãÀ rÀ rÀ rVÀ r£À róÀ s3À s9À s|À sËÀ sıÀ t$À t(À t)À tPÀ tQÀ tÀ t´À tØÀ tîÀ tòÀ tóÀ uÀ u<À u@À uAÀ ufÀ ugÀ u‡À u¡À u¥À u¦À uÎÀ uÏÀ vÀ v5À v9À v:À vdÀ veÀ v¡À vÀÀ vÄÀ vÅÀ vïÀ vğÀ wÀ wXÀ wwÀ w{À w|À w§À w¨À wîÀ x-À x_À x•À xÛÀ xùÀ xıÀ xşÀ y;À yLÀ yXÀ yqÀ y‹À yŸÀ yîÀ zÀ z
+À zÀ zFÀ z€À zÂÀ {À {)À {CÀ {WÀ {†À {¦À {ªÀ {«À {×À {ØÀ {ÿÀ | À |$À |%À |TÀ |UÀ |šÀ |®À |îÀ }À }ZÀ }zÀ }~À }À }»À }×À }ÛÀ }ÜÀ ~À ~À ~`À ~ŒÀ ~À ~‘À ~ÃÀ ~ÄÀ ~÷À À "À #À PÀ QÀ À ­À àÀ €À €AÀ €EÀ €FÀ €tÀ €£À €ÇÀ €ËÀ €ÌÀ €üÀ €ıÀ <À \À –À »À ¿À ÀÀ ïÀ ‚!À ‚HÀ ‚LÀ ‚MÀ ‚uÀ ‚vÀ ‚©À ‚ÑÀ ‚ùÀ ‚ıÀ ‚şÀ ƒ'À ƒ(À ƒnÀ ƒŒÀ ƒÀ ƒ‘À ƒ±À ƒÑÀ ƒÕÀ ƒÖÀ „$À „qÀ „–À „ÄÀ „çÀ „ëÀ „ìÀ …3À …ƒÀ …½À …íÀ †À †À †À †fÀ †°À †¿À †ğÀ ‡À ‡À ‡À ‡=À ‡TÀ ‡XÀ ‡YÀ ‡–À ‡—À ‡ÄÀ ‡æÀ ‡êÀ ‡ëÀ ˆ:À ˆ;À ˆ…À ˆ–À ˆ¢À ˆÁÀ ‰À ‰+À ‰/À ‰0À ‰XÀ ‰YÀ ‰–À ‰§À ‰ÕÀ Š"À Š?À ŠCÀ ŠDÀ Š”À ŠåÀ ‹'À ‹:À ‹MÀ ‹€À ‹ºÀ ‹úÀ ŒÀ ŒÀ Œ À ŒoÀ Œ™À ŒÌÀ À )À -À .À XÀ YÀ ©À ªÀ İÀ À >À BÀ CÀ ŠÀ ¯À ³À ´À À ?À ‹À ®À ÆÀ ÇÀ À À FÀ sÀ ’À –À —À ÒÀ ‘À ‘%À ‘WÀ ‘—À ‘×À ’À ’7À ’LÀ ’dÀ ’hÀ ’iÀ ’¸À ’ÉÀ “À “eÀ “}À “‘À “¸À “ÓÀ “ïÀ ”	À ”&À ”DÀ ”[À ”mÀ ”˜À ”™À ”İÀ ”îÀ •À •7À •NÀ •hÀ •}À •’À •ŸÀ •êÀ –À –9À –=À –>À –‚À –“À –§À –ÜÀ –óÀ —À —"À —7À —DÀ —À —ÁÀ ˜À ˜À ˜]À ˜aÀ ˜bÀ ˜ªÀ ˜»À ˜ÏÀ ™À ™À ™5À ™JÀ ™_À ™lÀ ™»À ™íÀ š-À šAÀ š‰À šÀ šÀ šÛÀ šìÀ › À ›5À ›LÀ ›fÀ ›{À ›À ›À ›ŞÀ œ"À œbÀ œvÀ œ¾À œÂÀ œÃÀ À À 1À fÀ }À —À ¬À ÁÀ ÎÀ À PÀ À ¤À ìÀ ğÀ ñÀ Ÿ:À ŸKÀ Ÿ_À Ÿ”À Ÿ«À ŸÅÀ ŸÚÀ ŸïÀ ŸüÀ  LÀ  ~À  ¾À  ÒÀ ¡À ¡À ¡À ¡lÀ ¡}À ¡‘À ¡ÆÀ ¡İÀ ¡÷À ¢À ¢!À ¢.À ¢pÀ ¢´À ¢ôÀ £À £PÀ £TÀ £UÀ £˜À £­À £¾À £ÒÀ ¤À ¤À ¤8À ¤MÀ ¤bÀ ¤oÀ ¤µÀ ¤ùÀ ¥9À ¥RÀ ¥šÀ ¥À ¥ŸÀ ¥ÈÀ ¥ÉÀ ¥íÀ ¦À ¦À ¦À ¦5À ¦6À ¦uÀ ¦ˆÀ ¦ŸÀ ¦ãÀ ¦õÀ §EÀ §_À §cÀ §dÀ §™À §šÀ §¾À ¨À ¨.À ¨2À ¨3À ¨TÀ ¨UÀ ¨À ¨ À ¨¬À ¨áÀ ¨÷À ¨ûÀ ¨üÀ ©À © À ©_À ©pÀ ©À ©¤À ©ôÀ ªÀ ªÀ ª_À ªwÀ ª{À ª|À ª¯À ª°À ªõÀ «À «!À «"À «NÀ «OÀ «|À «¾À ¬À ¬(À ¬,À ¬-À ¬zÀ ¬¶À ¬şÀ ­À ­bÀ ­À ­‘À ­’À ­ŞÀ ® À ®mÀ ®˜À ®œÀ ®À ®ŞÀ ¯À ¯3À ¯7À ¯8À ¯„À ¯¶À °À °NÀ °—À °¿À °ÃÀ °ÄÀ °ßÀ ±À ±>À ±BÀ ±CÀ ±yÀ ±À ±“À ±”À ±»À ±¼À ±ùÀ ²À ²BÀ ²XÀ ²\À ²]À ²‰À ²ŠÀ ²½À ²şÀ ³À ³#À ³$À ³QÀ ³RÀ ³…À ³ÇÀ ³éÀ ³íÀ ³îÀ ´À ´À ´`À ´}À ´À ´‚À ´´À ´µÀ ´èÀ µ	À µBÀ µiÀ µmÀ µnÀ µ˜À µ™À µÙÀ µøÀ µüÀ µıÀ ¶0À ¶qÀ ¶’À ¶–À ¶—À ¶ÄÀ ¶ÅÀ ¶øÀ ·9À ·[À ·_À ·`À ·œÀ ·ìÀ ¸6À ¸WÀ ¸]À ¸À ¸ÓÀ ¹À ¹]À ¹lÀ ¹rÀ ¹®À ¹ıÀ º/À ºbÀ º’À º·À º»À º¼À »À »MÀ »ŒÀ »¿À »ÅÀ »ÚÀ »ëÀ ¼À ¼XÀ ¼„À ¼ˆÀ ¼‰À ¼ÏÀ ½À ½À ½:À ½eÀ ½fÀ ½™À ½ãÀ ¾À ¾'À ¾NÀ ¾jÀ ¾…À ¾¡À ¾»À ¾ØÀ ¾ğÀ ¿À ¿+À ¿,À ¿vÀ ¿‡À ¿”À ¿´À ¿ÙÀ ¿õÀ ¿ûÀ ÀÀ À5À ÀPÀ ÀlÀ À†À À£À À»À ÀÙÀ ÀêÀ ÁÀ ÁÀ Á:À Á>À Á?À Á[À Á£À Á¤À ÁàÀ ÁñÀ ÂÀ ÂÀ Â*À ÂAÀ Â[À ÂpÀ Â}À ÂËÀ ÂëÀ ÂïÀ ÂğÀ ÃÀ ÃÀ ÃBÀ ÃCÀ ÃhÀ Ã…À Ã‰À ÃŠÀ ÃÙÀ ÃõÀ ÃùÀ ÃúÀ Ä,À ÄJÀ ÄNÀ ÄOÀ ÄgÀ Ä¸À ÄÖÀ ÄÚÀ ÄÛÀ ÅÀ Å,À Å0À Å1À Å[À Å˜À ÅËÀ ÅôÀ ÅøÀ ÅùÀ ÆIÀ ÆuÀ Æ¢À ÆÅÀ ÆÉÀ ÆÊÀ ÇÀ ÇEÀ ÇuÀ Ç—À Ç›À ÇœÀ ÇåÀ È&À È,À È{À ÈÆÀ ÈùÀ É0À ÉYÀ É]À É^À É¦À ÉñÀ Ê4À Ê:À ÊŠÀ ÊÙÀ Ë(À ËuÀ Ë…À ËÊÀ Ë÷À Ì À Ì$À Ì%À ÌuÀ ÌÃÀ ÌÙÀ ÍÀ Í9À Í=À Í>À ÍaÀ ÍyÀ Í}À Í~À Í«À Í¬À ÍßÀ ÍåÀ ÍúÀ ÎÀ Î2À Î8À ÎVÀ Î¡À ÎìÀ ÏÀ ÏRÀ ÏnÀ ÏrÀ ÏsÀ Ï”À Ï•À ÏÆÀ ÏÌÀ ÏáÀ ÏòÀ ÏÿÀ ĞÀ Ğ0À ĞQÀ ĞUÀ ĞVÀ ĞÀ ĞÀ ĞÅÀ ĞËÀ ĞàÀ ĞùÀ Ñ9À Ñ`À ÑdÀ ÑeÀ Ñ“À Ñ”À ÑÑÀ Ñ×À ÑìÀ ÒÀ ÒÀ Ò1À ÒtÀ Ò’À Ò–À Ò—À ÒÁÀ ÒÂÀ Ó	À Ó(À Ó,À Ó-À Ó[À Ó›À ÓÌÀ ÓíÀ ÓñÀ ÓòÀ ÔÀ Ô?À ÔCÀ ÔDÀ ÔŒÀ Ô¡À Ô²À ÔÌÀ ÔõÀ ÔöÀ ÕEÀ Õ“À Õ·À ÕôÀ ÕõÀ Ö:À ÖÀ Ö¤À ÖªÀ Ö¿À ÖÒÀ ÖØÀ ×À ×,À ×tÀ ×’À ×–À ×—À ×ÁÀ ×ÂÀ ×şÀ ØÀ Ø!À Ø"À Ø]À ØyÀ ØÊÀ ØĞÀ ØÔÀ ØÕÀ ÙÀ ÙÀ ÙHÀ Ù]À ÙtÀ ÙÀ Ù£À Ù°À ÙñÀ ÚÀ ÚÀ ÚÀ Ú]À ÚnÀ Ú{À ÚÀ ÚİÀ ÚŞÀ Û*À ÛvÀ Û³À ÛÙÀ ÛİÀ ÛŞÀ Ü	À Ü
+À Ü=À Ü|À ÜœÀ Ü À Ü¡À ÜÏÀ ÜĞÀ ÜûÀ İÀ İÀ İ À İJÀ İfÀ İjÀ İkÀ İ¶À İéÀ ŞÀ Ş1À Ş5À Ş6À ŞwÀ ŞÀ Ş¡À Ş¢À ŞğÀ ßÀ ßÀ ßUÀ ß‚À ßƒÀ ß½À ßßÀ ßãÀ ßäÀ à0À àZÀ à[À à«À àäÀ áÀ á*À á.À á/À áTÀ á—À áÏÀ áùÀ áıÀ áşÀ âJÀ âhÀ âÀ âÀ âæÀ âøÀ ã%À ã&À ãqÀ ãÀÀ ãçÀ ãëÀ ãìÀ äÀ ä À äIÀ äjÀ änÀ äoÀ äŸÀ ä½À äÁÀ äÂÀ åÀ åPÀ å‘À å’À åÛÀ æÀ æ3À æ[À æ~À æ‚À æƒÀ æÏÀ ç
+À ç'À çQÀ çvÀ çzÀ ç{À çÅÀ è	À è5À è6À èƒÀ èœÀ èÉÀ èÊÀ éÀ é0À é`À éÀ é…À é†À éÏÀ éäÀ êÀ êÀ êTÀ êpÀ ê—À ê¹À ê½À ê¾À ë
+À ëÀ ëAÀ ëYÀ ëqÀ ë¬À ëÈÀ ëóÀ ìÀ ìÀ ìÀ ìdÀ ì¯À ìÂÀ ìõÀ íÀ íÀ íÀ ímÀ íÀ í À íÖÀ íøÀ íüÀ íıÀ îMÀ îjÀ î—À îİÀ îúÀ îşÀ îÿÀ ïLÀ ïcÀ ïœÀ ïÀ ïèÀ ïÿÀ ğÀ ğ-À ğxÀ ğ¦À ğªÀ ğ«À ğÍÀ ğÓÀ ñÀ ñaÀ ñ}À ñÀ ñ‚À ñ¢À ñîÀ òÀ òÀ òÀ òDÀ òEÀ òpÀ òÀ ò”À ò•À òÍÀ òéÀ òíÀ òîÀ óÀ ó3À ó7À ó8À ókÀ óˆÀ óÄÀ óäÀ óèÀ óéÀ ôÀ ô<À ô{À ôÀ ô¢À ô£À ôÎÀ ôîÀ ôòÀ ôóÀ õ+À õ,À õ_À õ©À õÔÀ õìÀ õğÀ õñÀ ö7À öhÀ ö’À ö±À öµÀ ö¶À ÷À ÷=À ÷uÀ ÷¢À ÷¦À ÷§À ÷ïÀ ø À øGÀ øcÀ øgÀ øhÀ ø®À øñÀ ù&À ùPÀ ùTÀ ùUÀ ùoÀ ù¾À ùÛÀ ùßÀ ùàÀ ú0À úiÀ ú¶À úÓÀ ú×À úØÀ úöÀ ûÀ ûÀ û3À ûIÀ û’À ûáÀ ûñÀ üÀ üÀ ü.À ü2À ü3À ü‚À üÂÀ ı
+À ı&À ı*À ı+À ıSÀ ıpÀ ıtÀ ıuÀ ı²À ıĞÀ ıÔÀ ıÕÀ ıÿÀ şÀ ş"À ş#À şoÀ ş§À şÑÀ şïÀ şóÀ şôÀ ÿ!À ÿCÀ ÿGÀ ÿHÀ ÿrÀ ÿsÀ ÿšÀ ÿ¹À ÿ½À ÿ¾À ÿæÀ À À À YÀ ŸÀ £À ¤À áÀÀÀÀBÀZÀ^À_À‹À¬À°À±ÀÖÀğÀôÀõÀ=ÀpÀ˜ÀœÀÀÕÀÀÀÀ.ÀJÀNÀOÀ“ÀÓÀñÀõÀöÀ9ÀlÀ³ÀØÀÜÀİÀÀ%À;ÀTÀgÀµÀİÀáÀâÀùÀÀ5À9À:À‡À®ÀÌÀĞÀÑÀ!ÀbÀ¥À¦ÀñÀ ÀFÀJÀKÀ}ÀÄÀãÀçÀèÀ	5À	xÀ	­À	ÌÀ	ĞÀ	ÑÀ	æÀ
+À
+ À
+$À
+%À
+oÀ
+•À
+³À
+·À
+¸À
+ŞÀ(ÀdÀ•À¾ÀÂÀÃÀÀ<ÀbÀfÀgÀ¶ÀÜÀÀ3À7À8ÀˆÀ²À¸ÀÀVÀ¥ÀñÀ4ÀvÀ‘ÀÄÀåÀéÀêÀ:ÀdÀjÀ·ÀÀWÀ£ÀæÀ(ÀCÀtÀ•À™ÀšÀæÀ-ÀuÀ™ÀµÀùÀÀÀÀnÀ±ÀÆÀ÷ÀÀDÀ_ÀcÀdÀ‹À§À«À¬ÀóÀÀÀÀ>À‡À¯À³À´ÀÀÀÀ2ÀMÀjÀŠÀ¤À¼ÀÔÀğÀôÀõÀÀÀ<À€À¦ÀªÀ«ÀñÀÀÀÀSÀ…À‰ÀŠÀ¼ÀãÀçÀèÀ7À…À³ÀÖÀÚÀÛÀÀHÀLÀMÀ„À…À¹ÀğÀôÀõÀÀVÀ}ÀÀ‚ÀºÀçÀëÀìÀÀ1À5À6ÀxÀµÀîÀ"À&À'ÀpÀ›ÀœÀ×ÀôÀ'ÀvÀ–ÀšÀ›ÀÖÀóÀ 7À fÀ À ‘À ’À àÀ!-À!yÀ!ÃÀ"À"$À"`À"aÀ"¨À"øÀ#EÀ#‘À#ÊÀ$À$/À$|À$˜À$éÀ$íÀ$îÀ%1À%À%ÇÀ%åÀ&À&SÀ&WÀ&XÀ&dÀ&€À&ÇÀ' À'À'À'TÀ'£À'ñÀ(=À({À(®À(²À(³À(ÖÀ(îÀ(òÀ(óÀ)AÀ)ŠÀ)¸À)şÀ*&À*wÀ*¬À*ıÀ+À+MÀ+‹À+ÜÀ+ïÀ,/À,0À,À,ÇÀ-À-\À-‰À-ŠÀ-ØÀ.$À.*À.wÀ.ÁÀ.ÖÀ/À/>À/sÀ/wÀ/xÀ/ÇÀ/êÀ/ğÀ0=À0nÀ0À0ÀÀ0ÄÀ0Æ# "/// @docImport 'parser_impl.dart';*   O   s  “¬¯  ÎØÛ  ‚ ‚‚  ‚'‚2‚5  ‚N‚\‚_  ‚‹‚«‚®  ‚Ò‚ê‚í  ƒƒ$ƒ'  ƒFƒqƒt  ƒƒ  ƒ €ˆƒ¯ƒ¯     ƒÉ]ƒÎƒÎ  ƒéƒòƒñ  ƒú„„  „
+„„  „
+„„    „*À,›…ê…ê¹/// A parser event listener that does nothing except throw exceptions
+/// on parser errors.
+///
+/// Events are methods that begin with one of: `begin`, `end`, or `handle`.
+///
+/// Events starting with `begin` and `end` come in pairs. Normally, a
+/// `beginFoo` event is followed by an `endFoo` event. There's a few exceptions
+/// documented below.
+///
+/// Events starting with `handle` are used when isn't possible to have a begin
+/// event.   ††!†!    s†1†6†6  †?†G†F   †R#†W†W  †f†m†l   †y_†~†~  †‹	††  †–††œ  †¨†¯†®   †Ü€ğ‡[‡[u/// Called after the parser has consumed a sequence of patternFields that
+/// forms the arguments to an objectPattern ‡u	‡z‡y  ‡€‡‡‡†  ‡’‡™‡˜   ‡Ğ€šˆˆ5/// Handle async modifiers `async`, `async*`, `sync`. ˆ!ˆ)ˆ(  ˆ4ˆ<ˆ;   ˆntˆ¾ˆ¾H/// Ended by either [endAwaitExpression] or [endInvalidAwaitExpression]. ˆÓˆÚˆÙ   ˆæ€¹‰D‰DT/// One of the two possible corresponding end events for
+/// [beginAwaitExpression]. ‰W‰^‰]  ‰i‰p‰o   ‰£€åŠŠT/// One of the two possible corresponding end events for
+/// [beginAwaitExpression]. Š"Š)Š(  Š4Š;Š:  ŠDŠQŠP   ŠŒ4Š‘Š‘  ŠœŠ£Š¢  Š©Š´Š³   ŠÄsŠÉŠÉ  ŠÙ	ŠŞŠİ  ŠäŠëŠê  ŠöŠıŠü  ‹‹‹   ‹;€Å‹Ö‹Ö€/// Called to handle a block that has been parsed but is not associated
+/// with any top level function declaration. Substructures:
+/// - block ‹ñ‹ø‹÷   Œ!Œ	Œ	  ŒŒŒ   Œ)0Œ.Œ.    Œ].ŒbŒb  ŒvŒ}Œ|   ŒiŒ”Œ”  Œ¦Œ­Œ¬  Œ¹ŒÁŒÀ  ŒÆŒÍŒÌ   Œü€ò¨¨€ /// Handle the start of the body of a class, mixin or extension declaration
+/// beginning at [token]. The actual kind of declaration is indicated by
+/// [kind]. ÉÚÙ  ßæå   ò~ÏÏ€Ï/// Handle the end of the body of a class, mixin or extension declaration.
+/// The only substructures are the class, mixin or extension members.
+///
+/// The actual kind of declaration is indicated by [kind]. õ    #"  .54   t‡¼¼2/// Called before parsing a class declaration, mixin declaration, or named
+/// mixin application.
+///
+/// At this point only the `class` or `mixin` keyword have been seen,
+/// so we know a declaration is coming but not its name or type
+/// parameter declarations.
+///
+/// Ended by [endTopLevelDeclaration]. ìóò   ÿ‚'’’/// Handle the beginning of a class declaration.
+/// [begin] may be the same as [name], or may point to modifiers
+/// (or extraneous modifiers in the case of recovery) preceding [name].
+///
+/// At this point we have parsed the name and type parameter declarations. 
+’4’;’:  ’G’O’N  ’c’k’j  ’|’„’ƒ  ’–’’  ’®’¶’µ  ’Ë’Ó’Ò  ’ä’ì’ë  ’ÿ““  “
+““   “*‚”P”P/// Handle an extends clause in a class declaration. Substructures:
+/// - supertype (may be a mixin application)
+/// The typeCount is for error recovery: Invalid code might have more than one
+/// class specified in the extends clause. A parser error has already been
+/// issued. ”c”k”j  ”z””~   ”°€Ş•-•-q/// Handle an implements clause in a class, mixin or enum declaration.
+/// Substructures:
+/// - implemented types •>•F•E  •X•]•\   •’Q–z–z€Ğ/// Handle the header of a class declaration.  Substructures:
+/// - metadata
+/// - modifiers
+/// - class name
+/// - type variables
+/// - supertype
+/// - with clause
+/// - implemented types
+/// - native clause –Œ–“–’  –™– –Ÿ  –­–µ–´   –çÓ˜P˜PS/// Handle recovery associated with a class or extension type header.
+/// This may be called multiple times after [handleClassHeader]
+/// to recover information about the previous class header.
+/// The substructures are a subset of
+/// and in the same order as [handleClassHeader]:
+/// - supertype
+/// - with clause
+/// - implemented types ˜o˜†˜…   ˜¾€Ç™(™(^/// Handle the end of a class declaration.  Substructures:
+/// - class header
+/// - class body ™<™C™B  ™N™U™T   ™‰€¯™Á™Á0/// Handle the beginning of a mixin declaration. ™×™Ş™İ  ™é™ñ™ğ  ššš  ššš  š*
+š1š0   š<€­šœšœV/// Handle an on clause in a mixin declaration. Substructures:
+/// - implemented types šªš²š±  š¼šÁšÀ   ší€ó›˜›˜€™/// Handle the header of a mixin declaration.  Substructures:
+/// - metadata
+/// - mixin name
+/// - type variables
+/// - on types
+/// - implemented types ›ª›±›°   ›äÕuuy/// Handle recovery associated with a mixin header.
+/// This may be called multiple times after [handleMixinHeader]
+/// to recover information about the previous mixin header.
+/// For otherwise legal input the substructures are a subset of
+/// and in the same order as [handleMixinHeader]
+/// - on types
+/// - implemented types
+/// but also covers the illegal
+/// - with clause   ½€Ğ00g/// Handle the end of a mixin declaration.  Substructures:
+/// - mixin header
+/// - class or mixin body DKJ  V]\   ‘€§ŸŸf/// Begins a not-further-categorized top-level declaration.
+///
+/// Ended by [endTopLevelDeclaration]. Ÿ)Ÿ0Ÿ/   Ÿ<q r r"/// Handle the beginning of an extension methods declaration.  Substructures:
+/// - metadata
+///
+/// At this point only the `extension` keyword have been seen, so we know a
+/// declaration is coming but not its name or type parameter declarations.
+///
+/// Ended by [endTopLevelDeclaration].  “ š ™    ±¡p¡p€±/// Handle the beginning of an extension methods declaration.  Substructures:
+/// - type variables
+///
+/// At this point we have parsed the name and type parameter declarations. ¡‘¡™¡˜  ¡¦¡­¡¬  ¡¾¡Æ¡Å   ¡Ñ8¢t¢t€•/// Handle the end of an extension methods declaration.  Substructures:
+/// - substructures from [beginExtensionDeclaration]
+/// - on type
+/// - body ¢Œ¢“¢’  ¢¢¥¢¤  ¢¼¢Ä¢Ã  ¢Î¢Õ¢Ô   ££É£É€®/// Handle the beginning of an extension type declaration.  Substructures:
+/// - type variables
+///
+/// At this point we have parsed the name and type parameter declarations. £î£ö£õ  ¤¤¤  ¤
+¤$¤#   ¤/ˆ¥¥€Å/// Handle the end of an extension methods declaration.  Substructures:
+/// - substructures from [beginExtensionTypeDeclaration]
+/// - primary constructor formals
+/// - implements clause
+/// - body ¥ ¥'¥&  ¥2¥:¥9  ¥M¥T¥S  ¥e¥l¥k  ¥x¥¥~   ¥»€Ô¦<¦<w/// Handle the start of a primary constructor declaration, currently only
+/// occurring in extension type declarations. ¦T¦[¦Z   ¦“ß§ì§ìA/// Handle the end of a primary constructor declaration, currently only
+/// occurring in extension type declarations. [constKeyword] is the 'const'
+/// keyword, if present, in
+///
+///   extension type const ExtensionType() {}
+///
+/// Substructures:
+/// - constructor name (if [hasConstructorName] is `true`)
+/// - formals ¨	¨¨  ¨¨#¨"  ¨0¨6¨5   ¨v€Ã¨ú¨úz/// Handle the omission of a primary constructor declaration. Currently only
+/// occurring in extension type declarations. ©©©  ©"©*©)   ©=%©B©B  ©S©Z©Y   ©fA©k©k  ©z	©©~   ©«)©°©°  ©Å©Ì©Ë   ©ØC««/// This method exists for analyzer compatibility only
+/// and will be removed once analyzer/fasta integration is complete.
+///
+/// This is called when [Parser.parseDirectives] has parsed all directives
+/// and is skipping the remainder of the file.  Substructures:
+/// - metadata   «V«$«$  «7	«<«;  «B«I«H   «y&«~«~  ««—«–   «ÔH«Ù«Ù  «é«ğ«ï   ¬ .¬%¬%  ¬?¬F¬E   ¬…€½¬Š¬Š  ¬¢¬©¬¨  ¬¯¬·¬¶  ¬Î¬Õ¬Ô  ¬Ş7¬û¬ú   ­F*­K­K  ­a­h­g   ­«|­°­°  ­Ë­Ò­Ñ  ­Ü­ã­â  ­ğ­÷­ö   ®+.®0®0  ®J®Q®P   ®]U®b®b  ®z®®€   ®¶,®»®»  ®Ó®Ú®Ù   ¯T¯¯  ¯4¯;¯:   ¯q$¯v¯v  ¯€¯‡¯†   ¯™€õ°°i/// Handle the end of an enum declaration.  Substructures:
+/// - [memberCount] times:
+///   - Enum member °°°  °(°/°.  °;°B°A  °R°W°V  °c°j°i   °’‚)±¢±¢€ø/// Handle the end of an enum constructor declaration.  Substructures:
+/// - metadata
+/// - return type
+/// - method name (identifier, possibly qualified)
+/// - type variables
+/// - formal parameters
+/// - initializers
+/// - async marker
+/// - body ±µ±½±¼  ±Æ±Í±Ì  ±Ø±ß±Ş  ±ğ±ø±÷  ²
+²²   ²¿€Ë³)³)^/// Handle the enum elements. Substructures:
+/// - [elementsCount] times:
+///   - Enum element ³<³C³B  ³T³Y³X   ³,´H´H€¨/// Handle the header of an enum declaration.  Substructures:
+/// - Metadata
+/// - Enum name (identifier)
+/// - type variables
+/// - with clause
+/// - implemented types ´`´h´g  ´u´|´{  ´ˆ´´   ´¾€¿µ"µ"X/// Handle the enum element. Substructures:
+/// - Metadata
+/// - Enum value (identifier) µ4µ;µ:  µFµNµM   µ€Ÿµ†µ†  µ¢µ©µ¨  µ´µ»µº  µÊµÑµĞ   ¶$ ¶)¶)  ¶5¶<¶;   ¶H€Ù¶Ô¶Ô|/// Handle the end of an export directive.  Substructures:
+/// - metadata
+/// - uri
+/// - conditional uris
+/// - combinators ¶Ş¶å¶ä  ¶ó¶ú¶ù   ·%%·æ·æ€µ/// Called by [Parser] after parsing an extraneous expression as error
+/// recovery. For a stack-based listener, the suggested action is to discard
+/// an expression from the stack. ¸¸¸  ¸¸¸   ¸Nk¸S¸S  ¸m¸t¸s  ¸¸†¸…   ¸½€ö¹:¹:s/// Note that this is ended by [endClassFactoryMethod],
+/// [endMixinFactoryMethod] or [endExtensionFactoryMethod]. ¹M¹^¹]  ¹n¹u¹t  ¹ˆ¹¹  ¹¹¦¹¥   ¹·€ƒ¹¼¹¼  ¹Ù¹à¹ß  ¹ë¹ò¹ñ  ººº   º>€àºCºC  º`ºgºf  ºrºyºx  ºˆºº   »"€ä»'»'  »H»O»N  »Z»a»`  »p»w»v   ¼
+€è¼¼  ¼4¼;¼:  ¼F¼M¼L  ¼\¼c¼b   ¼ö€…¼û¼û  ½½½  ½½)½(  ½.½6½5  ½J½R½Q  ½a½i½h   ½)½„½„  ½½¦½¥  ½¸½À½¿  ½Ó½Û½Ú  ½ø½ÿ½ş  ¾¾¾  ¾.¾6¾5  ¾K¾`¾_  ¾k¾w¾v   ¾¬e¾±¾±  ¾Ê¾Ñ¾Ğ  ¾×¾ã¾â   ¿;¿¿  ¿0¿7¿6  ¿=¿I¿H   ¿T€…¿Y¿Y  ¿t	¿y¿x  ¿¿†¿…  ¿‘¿˜¿—  ¿¡¿­¿¬   ¿İöÀ @§À @§€¶/// Handle the end of a class field declaration.  Substructures:
+/// - Metadata
+/// - Modifiers
+/// - Type
+/// - Variable declarations (count times)
+///
+/// Started by [beginFields]. 
+À @½À @ÅÀ @Ä  À @ÙÀ @áÀ @à  À @ôÀ @üÀ @û  À AÀ AÀ A  À A*À A2À A1  À AGÀ AOÀ AN  À A_À AgÀ Af  À A}	À A‚À A  À AÀ A•À A”  À A¦À A­À A¬   À A×ƒÀ B¡À B¡€¶/// Handle the end of a mixin field declaration.  Substructures:
+/// - Metadata
+/// - Modifiers
+/// - Type
+/// - Variable declarations (count times)
+///
+/// Started by [beginFields]. 
+À B·À B¿À B¾  À BÓÀ BÛÀ BÚ  À BîÀ BöÀ Bõ  À C
+À CÀ C  À C$À C,À C+  À CAÀ CIÀ CH  À CYÀ CaÀ C`  À Cw	À C|À C{  À CˆÀ CÀ C  À C À C§À C¦   À DàƒÀ E®À E®€º/// Handle the end of a extension field declaration.  Substructures:
+/// - Metadata
+/// - Modifiers
+/// - Type
+/// - Variable declarations (count times)
+///
+/// Started by [beginFields]. 
+À EÈÀ EĞÀ EÏ  À EäÀ EìÀ Eë  À EÿÀ FÀ F  À FÀ F#À F"  À F5À F=À F<  À FRÀ FZÀ FY  À FjÀ FrÀ Fq  À Fˆ	À FÀ FŒ  À F™À F À FŸ  À F±À F¸À F·   À GñƒÀ HÄÀ HÄ€¿/// Handle the end of a extension type field declaration.  Substructures:
+/// - Metadata
+/// - Modifiers
+/// - Type
+/// - Variable declarations (count times)
+///
+/// Started by [beginFields]. 
+À HâÀ HêÀ Hé  À HşÀ IÀ I  À IÀ I!À I   À I5À I=À I<  À IOÀ IWÀ IV  À IlÀ ItÀ Is  À I„À IŒÀ I‹  À I¢	À I§À I¦  À I³À IºÀ I¹  À IËÀ IÒÀ IÑ   À K‚ÄÀ KÕÀ KÕ€¶/// Handle the end of an enum field declaration.  Substructures:
+/// - Metadata
+/// - Modifiers
+/// - Type
+/// - Variable declarations (count times)
+///
+/// Started by [beginFields]. 
+À KêÀ KòÀ Kñ  À LÀ LÀ L  À L!À L)À L(  À L=À LEÀ LD  À LWÀ L_À L^  À LtÀ L|À L{  À LŒÀ L”À L“  À Lª	À L¯À L®  À L»À LÂÀ LÁ  À LÓÀ LÚÀ LÙ   À MÓßÀ NŞÀ NŞ€ó/// Handle the end of an enum method declaration.  Substructures:
+/// - metadata
+/// - return type
+/// - method name (identifier, possibly qualified)
+/// - type variables
+/// - formal parameters
+/// - initializers
+/// - async marker
+/// - body À NìÀ NôÀ Nó  À NıÀ OÀ O  À OÀ OÀ O  À O'À O/À O.  À OAÀ OHÀ OG   À O¶€ÙÀ P,À P,l/// Marks that the grammar term `forInitializerStatement` has been parsed and
+/// it was an empty statement. À POÀ PVÀ PU   À P“€ôÀ QÀ Qq/// Marks that the grammar term `forInitializerStatement` has been parsed and
+/// it was an expression statement. À Q6À Q=À Q<  À QC
+À QIÀ QH   À Q‹CÀ RKÀ RK€´/// Marks that the grammar term `forInitializerStatement` has been parsed and
+/// it was a `localVariableDeclaration` of the form
+/// `metadata initializedVariableDeclaration ';'`. À RxÀ RÀ R~  À R…
+À R‹À RŠ   À RÒRÀ SÀ S€°/// Marks that the grammar term `forInitializerStatement` has been parsed and
+/// it was a `localVariableDeclaration` of the form
+/// `metadata patternVariableDeclaration ';'`. À SÃÀ SÊÀ SÉ  À SÒÀ SÙÀ SØ   À T(€À T–À T–d/// Marks the start of a for statement which is ended by either
+/// [endForStatement] or [endForIn]. À T¨À T¯À T®   À T»\À U“À U“€Ì/// Marks the end of parsing the control structure of a for statement
+/// or for control flow entry up to and including the closing parenthesis.
+/// `for` `(` initialization `;` condition `;` updaters `)` À U¦À U­À U¬  À U¸À U¿À U¾  À UÏÀ UÖÀ UÕ  À UäÀ UëÀ Uê  À UúÀ UÿÀ Uş   À VNHÀ VSÀ VS  À VcÀ VjÀ Vi   À Vš*À VŸÀ VŸ  À VµÀ V¼À V»   À VûPÀ W À W   À WÀ WÀ W   À WO‚7À YÀ Y¤/// Marks the end of parsing the control structure of a for-in statement
+/// or for control flow entry up to and including the closing parenthesis.
+/// If [patternKeyword] is `null`, this takes the form:
+///   `for` `(` (type)? identifier `in` iterator `)`
+/// If [patternKeyword] is not `null`, it is either a `var` or `final` token,
+/// and this takes the form:
+///   `for` `(` patternKeyword pattern `in` iterator `)` À YÀ Y$À Y#  À Y/À Y6À Y5  À YEÀ YLÀ YK  À Y\À YdÀ Yc  À YsÀ YzÀ Yy   À Z:À ZÀ Z  À ZÀ Z!À Z    À ZJ)À ZOÀ ZO  À ZdÀ ZkÀ Zj   À ZwKÀ Z|À Z|  À ZÀ Z–À Z•   À ZÆ#À ZËÀ ZË  À ZÚÀ ZáÀ Zà   À [ BÀ [%À [%  À [2À [9À [8   À [f“À \ÍÀ \ÍS/// Handle the beginning of a named function expression which isn't legal
+/// syntax in Dart.  Useful for recovering from JavaScript code being pasted
+/// into a Dart program, as it will interpret `function foo() {}` as a named
+/// function expression with return type `function` and name `foo`.
+///
+/// Substructures:
+/// - Type variables À \êÀ \ñÀ \ğ   À \ı‚|À _ À _ Î/// A named function expression which isn't legal syntax in Dart.
+/// Useful for recovering from JavaScript code being pasted into a Dart
+/// program, as it will interpret `function foo() {}` as a named function
+/// expression with return type `function` and name `foo`.
+///
+/// Substructures:
+/// - Type variables
+/// - Modifiers
+/// - Return type
+/// - Name
+/// - Formals
+/// - Initializers
+/// - Async modifier
+/// - Function body (block or arrow expression). À _;À _BÀ _A   À _}€¦À _öÀ _öm/// Handle the beginning of a local function declaration.  Substructures:
+/// - Metadata
+/// - Type variables À `À `À `   À `'–À agÀ ag€ï/// A function declaration.
+///
+/// Substructures:
+/// - Metadata
+/// - Type variables
+/// - Return type
+/// - Name
+/// - Type variables
+/// - Formals
+/// - Initializers
+/// - Async modifier
+/// - Function body (block or arrow expression). À aƒÀ aŠÀ a‰   À aÁ;À bÖÀ bÖ/// This method is invoked when the parser sees that a function has a
+/// block function body.  This method is not invoked for empty or expression
+/// function bodies, see the corresponding methods [handleEmptyFunctionBody]
+/// and [handleExpressionFunctionBody]. À bíÀ bôÀ bó   À c ‚À d³À d³¡/// This method is invoked by the parser after it finished parsing a block
+/// function body.  This method is not invoked for empty or expression
+/// function bodies, see the corresponding methods [handleEmptyFunctionBody]
+/// and [handleExpressionFunctionBody].  The [beginToken] is the '{' token,
+/// and the [endToken] is the '}' token of the block.  The number of
+/// statements is given as the [count] parameter. À dÈ	À dÍÀ dÌ  À dÓÀ dÚÀ dÙ  À dåÀ dìÀ dë   À e!LÀ e&À e&  À e;À eBÀ eA   À eqÀ f6À f6€·/// Handle the end of a function body that was skipped by the parser.
+///
+/// The boolean [isExpressionBody] indicates whether the function body that
+/// was skipped used "=>" syntax. À fPÀ fWÀ fV  À f]À fcÀ fb   À fz&À fÀ f  À f‘À f˜À f—   À f¤WÀ f©À f©  À f¹À fÀÀ f¿  À fËÀ fÒÀ fÑ   À fÿ!À gÀ g  À gÀ gÀ g   À g$‚iÀ i
+À i
+‘/// Handle the end of a typedef declaration.
+///
+/// If [equals] is null, then we have the following substructures:
+/// - Metadata
+/// - Return type
+/// - Name (identifier)
+/// - Alias type variables
+/// - Formal parameters
+///
+/// If [equals] is not null, then the have the following substructures:
+/// - Metadata
+/// - Name (identifier)
+/// - Alias type variables
+/// - Type (FunctionTypeAnnotation) À iÀ iÀ i  À i*À i1À i0  À i@À iHÀ iG  À iUÀ i\À i[   À i‘€ÈÀ j
+À j
+m/// Handle the end of a class with clause (e.g. "with B, C").
+/// Substructures:
+/// - mixin types (TypeList) À j À j'À j&   À j]xÀ j“À j“./// Handle the absence of a class with clause.   À jÙIÀ kÕÀ kÕ€ê/// Handle the end of an enum with clause (e.g. "with B, C").
+/// Substructures:
+/// - mixin types (TypeList)
+///
+/// This method is separated from [handleClassWithClause] to simplify
+/// handling the different objects in the context. À kêÀ kñÀ kğ   À l&vÀ l\À l\./// Handle the absence of an enum with clause.   À l DÀ m•À m•€ã/// Handle the end of a mixin with clause (e.g. "with B, C").
+/// Substructures:
+/// - mixin types (TypeList)
+///
+/// This method is separated from [handleClassWithClause] and
+/// [handleEnumWithClause] as it is an error state. À m«À m²À m±   À mè‚<À oÀ o/// Handle the beginning of a named mixin application.
+/// [beginToken] may be the same as [name], or may point to modifiers
+/// (or extraneous modifiers in the case of recovery) preceding [name].
+///
+/// At this point we have parsed the name and type parameter declarations. 
+À o-À o4À o3  À oEÀ oMÀ oL  À oaÀ oiÀ oh  À ozÀ o‚À o  À o”À oœÀ o›  À o¬À o´À o³  À oÉÀ oÑÀ oĞ  À oâÀ oêÀ oé  À oıÀ pÀ p  À p
+À pÀ p   À p(À p¼À p¼€†/// Handle a named mixin application with clause (e.g. "A with B, C").
+/// Substructures:
+/// - supertype
+/// - mixin types (TypeList) À pâÀ péÀ pè   À q/‚øÀ sƒÀ sƒ‚0/// Handle the end of a named mixin declaration.  Substructures:
+/// - metadata
+/// - modifiers
+/// - class name
+/// - type variables
+/// - supertype
+/// - with clause
+/// - implemented types (TypeList)
+///
+/// TODO(paulberry,ahe): it seems inconsistent that for a named mixin
+/// application, the implemented types are a TypeList, whereas for a class
+/// declaration, each implemented type is listed separately on the stack, and
+/// the number of implemented types is passed as a parameter.
+///
+/// TODO(jensj): Rename `begin` to `beginToken` for consistency. À sœÀ s£À s¢  À s©À s°À s¯  À s½À sÄÀ sÃ  À sÑÀ sÙÀ sØ  À sëÀ sòÀ sñ   À t+$À t0À t0  À t:À tAÀ t@   À tS€À t»À t»^/// Handle the end of a "hide" combinator.  Substructures:
+/// - hidden names (IdentifierList) À tÃÀ tÊÀ tÉ   À tõJÀ túÀ tú  À u	À uÀ u   À uC"À uHÀ uH  À uVÀ u]À u\   À ui;À unÀ un  À uz	À uÀ u~   À u¨%À u­À u­  À u¾À uÅÀ uÄ   À uÑgÀ uÖÀ uÖ  À uåÀ uìÀ uë  À uôÀ uüÀ uû  À vÀ vÀ v   À v<'À vAÀ vA  À vTÀ v[À vZ   À vg\À vlÀ vl  À v}À v„À vƒ  À vÀ v–À v•   À vÇ'À vÌÀ vÌ  À vßÀ væÀ vå   À vò€ˆÀ w#À w#)/// The [beginToken] is the `else` token. À w4À w;À w:  À wFÀ wMÀ wL   À w~(À wƒÀ wƒ  À wÀ w–À w•   À wªRÀ xœÀ xœ€ä/// Signals that the current import is deferred and/or has a prefix
+/// depending upon whether [deferredKeyword] and [asKeyword]
+/// are not `null` respectively. Substructures:
+/// - prefix identifier (only if asKeyword != null) À x¯À x·À x¶  À xÇÀ xÏÀ xÎ   À y 	À y¦À y¦€”/// Handle the end of an import directive.  Substructures:
+/// - metadata
+/// - uri
+/// - conditional uris
+/// - prefix identifier
+/// - combinators À y°À y·À y¶  À yÅÀ yÍÀ yÌ  À yÚÀ yâÀ yá   À zœÀ {^À {^=/// Handle recovery associated with an import directive.
+/// This may be called multiple times after [endImport]
+/// to recover information about the previous import directive.
+/// The substructures are a subset of and in the same order as [endImport]:
+/// - conditional uris
+/// - prefix identifier
+/// - combinators À {rÀ {zÀ {y   À {­)À {²À {²  À {ÇÀ {ÎÀ {Í   À {ÚIÀ {ßÀ {ß  À {ò	À {÷À {ö   À |',À |,À |,  À |@À |GÀ |F   À |W&À }À }€­/// Handle the end of a conditional URI construct.  Substructures:
+/// - Dotted name
+/// - Condition (literal string; only if [equalSign] != null)
+/// - URI (literal string) À }$À }+À }*  À }5À }<À };  À }FÀ }NÀ }M   À }YÀ }†À }†  À }—	À }œÀ }›  À }¢À }©À }¨   À }Ş4À }ãÀ }ã  À ~À ~
+À ~	   À ~yÀ ~À ~  À ~9À ~@À ~?  À ~FÀ ~MÀ ~L   À ~“/À ~˜À ~˜  À ~³À ~ºÀ ~¹   À ~Æ[À ~ËÀ ~Ë  À ~äÀ ~ëÀ ~ê   À %*À *À *  À @À GÀ F   À S€ñÀ çÀ çW/// Handle the end of a field initializer.  Substructures:
+/// - Initializer expression À ûÀ €À €  À €À €À €   À €H€‚À €{À €{+/// Handle the lack of a field initializer. À €”À €›À €š   À €Î-À €ÓÀ €Ó  À €ìÀ €óÀ €ò   À €ÿ€¿À cÀ cZ/// Handle the end of a variable initializer. Substructures:
+/// - Initializer expression. À zÀ À €   À Â€‰À öÀ ö,/// Used when a variable has no initializer. À ‚À ‚À ‚   À ‚O%À ‚TÀ ‚T  À ‚eÀ ‚lÀ ‚k   À ‚«QÀ ‚°À ‚°  À ‚¿À ‚ÆÀ ‚Å   À ƒ &À ƒÀ ƒ  À ƒÀ ƒÀ ƒ   À ƒ*eÀ ƒ/À ƒ/  À ƒ?	À ƒDÀ ƒC  À ƒJÀ ƒQÀ ƒP  À ƒ\À ƒcÀ ƒb   À ƒ“AÀ ƒ˜À ƒ˜    À ƒØÀ „À „€¹/// Called after the listener has recovered from an invalid expression. The
+/// parser will resume parsing from [token]. Exactly where the parser will
+/// resume parsing is unspecified. À „µÀ „¼À „»   À „î'À …ÄÀ …Ä€Ê/// Called after the listener has recovered from an invalid function
+/// body. The parser expected an open curly brace `{` and will resume parsing
+/// from [token] as if a function body had preceded it. À …ŞÀ …åÀ …ä   À † À †ÆÀ †Æ€¡/// Called after the listener has recovered from an invalid type. The parser
+/// expected an identifier, and will resume parsing type arguments from
+/// [token]. À †áÀ †èÀ †ç   À ‡:À ‡"À ‡"  À ‡.À ‡5À ‡4   À ‡[:À ‡`À ‡`  À ‡vÀ ‡}À ‡|  À ‡ƒÀ ‡ˆÀ ‡‡   À ‡™PÀ ‡À ‡  À ‡²À ‡·À ‡¶   À ‡íLÀ ‡òÀ ‡ò  À ˆÀ ˆÀ ˆ  À ˆ!À ˆ(À ˆ'   À ˆ=€ñÀ ˆ©À ˆ©`/// Handle the end of a library augmentation directive.  Substructures:
+/// - metadata
+/// - uri À ˆÇÀ ˆÎÀ ˆÍ  À ˆİÀ ˆäÀ ˆã  À ˆóÀ ˆúÀ ˆù   À ‰2%À ‰7À ‰7  À ‰HÀ ‰OÀ ‰N   À ‰[€çÀ ‰ÜÀ ‰Üu/// Handle the end of a library directive.  Substructures:
+/// - Metadata
+/// - Library name (a qualified identifier) À ‰ëÀ ‰òÀ ‰ñ  À ŠÀ ŠÀ Š  À ŠÀ ŠÀ Š   À ŠFØÀ ‹‡À ‹‡€ş/// Called after parsing a map entry. Either the key or the value or both can
+/// start with the null-aware token `?`. In that case, [nullAwareKeyToken] and
+/// [nullAwareValueToken] are set appropriately. Substructures:
+/// - expression
+/// - expression À ‹À ‹¤À ‹£  À ‹ªÀ ‹±À ‹°  À ‹ÁÀ ‹ÉÀ ‹È  À ‹ÛÀ ‹ãÀ ‹â   À Œ"
+À ŒÓÀ ŒÓt/// Called after the parser has consumed a mapPatternEntry, consisting of an
+/// expression, a colon, and a pattern. À ŒéÀ ŒğÀ Œï  À ŒöÀ ŒıÀ Œü   À 0'À 5À 5  À HÀ OÀ N   À [MÀ `À `  À ~À …À „  À ‘À ™À ˜   À ßbÀ äÀ ä  À õÀ úÀ ù  À À À    À EmÀ JÀ J  À dÀ kÀ j  À vÀ {À z   À ¶À µÀ µ€ñ/// Called for class-like members (class, mixin, extension), but each member
+/// should also have a more specific begin/end pair, e.g.
+/// [beginFactoryMethod]/[endClassFactoryMethod]/[endMixinFactoryMethod]/
+/// [endExtensionFactoryMethod].   À É€ÌÀ MÀ MG/// Handle an invalid member declaration. Substructures:
+/// - metadata À aÀ hÀ g   À ™ÎÀ ’>À ’>/// This event is added for convenience to the listener.
+/// Members will actually be begin/end'ed by more specific
+/// events as well.
+/// Normally listeners should probably override
+/// [endClassFields], [endMixinFields], [endExtensionFields],
+/// [endClassMethod], [endMixinMethod], [endExtensionMethod],
+/// [endClassConstructor], [endMixinConstructor],
+/// or [endExtensionConstructor] instead.   À ’k‚,À “„À “„	/// Handle the beginning of a class-like method declaration.  Substructures:
+/// - metadata
+/// Note that this is ended with [endClassConstructor], [endClassMethod],
+/// [endExtensionConstructor], [endExtensionMethod], [endMixinConstructor] or
+/// [endMixinMethod]. 	À “—À “¨À “§  À “¾À “ÆÀ “Å  À “ÙÀ “áÀ “à  À “õÀ “ıÀ “ü  À ”À ”À ”  À ”,À ”4À ”3  À ”JÀ ”RÀ ”Q  À ”a
+À ”hÀ ”g  À ”s À ”|À ”{   À ”›¡À •¦À •¦€ó/// Handle the end of a class method declaration.  Substructures:
+/// - metadata
+/// - return type
+/// - method name (identifier, possibly qualified)
+/// - type variables
+/// - formal parameters
+/// - initializers
+/// - async marker
+/// - body À •µÀ •½À •¼  À •ÆÀ •ÍÀ •Ì  À •ØÀ •ßÀ •Ş  À •ğÀ •øÀ •÷  À –
+À –À –   À –@‚ À —KÀ —K€ó/// Handle the end of a mixin method declaration.  Substructures:
+/// - metadata
+/// - return type
+/// - method name (identifier, possibly qualified)
+/// - type variables
+/// - formal parameters
+/// - initializers
+/// - async marker
+/// - body À —ZÀ —bÀ —a  À —kÀ —rÀ —q  À —}À —„À —ƒ  À —•À —À —œ  À —¯À —¶À —µ   À ˜d‚(À ™sÀ ™s€÷/// Handle the end of a extension method declaration.  Substructures:
+/// - metadata
+/// - return type
+/// - method name (identifier, possibly qualified)
+/// - type variables
+/// - formal parameters
+/// - initializers
+/// - async marker
+/// - body À ™†À ™À ™  À ™—À ™À ™  À ™©À ™°À ™¯  À ™ÁÀ ™ÉÀ ™È  À ™ÛÀ ™âÀ ™á   À š‚1À ›¤À ›¤€ü/// Handle the end of a extension type method declaration.  Substructures:
+/// - metadata
+/// - return type
+/// - method name (identifier, possibly qualified)
+/// - type variables
+/// - formal parameters
+/// - initializers
+/// - async marker
+/// - body À ›»À ›ÃÀ ›Â  À ›ÌÀ ›ÓÀ ›Ò  À ›äÀ ›ëÀ ›ê  À ›öÀ ›şÀ ›ı  À œÀ œÀ œ   À œÅ‚*À ÕÀ Õ€ø/// Handle the end of a class constructor declaration.  Substructures:
+/// - metadata
+/// - return type
+/// - method name (identifier, possibly qualified)
+/// - type variables
+/// - formal parameters
+/// - initializers
+/// - async marker
+/// - body À éÀ ñÀ ğ  À úÀ À    À À À   À $À ,À +  À >À EÀ D   À ó‚*À  À  €ø/// Handle the end of a mixin constructor declaration.  Substructures:
+/// - metadata
+/// - return type
+/// - method name (identifier, possibly qualified)
+/// - type variables
+/// - formal parameters
+/// - initializers
+/// - async marker
+/// - body À  À  À    À  (À  /À  .  À  :À  AÀ  @  À  RÀ  ZÀ  Y  À  lÀ  sÀ  r   À ¡!‚2À ¢5À ¢5€ü/// Handle the end of a extension constructor declaration.  Substructures:
+/// - metadata
+/// - return type
+/// - method name (identifier, possibly qualified)
+/// - type variables
+/// - formal parameters
+/// - initializers
+/// - async marker
+/// - body À ¢MÀ ¢UÀ ¢T  À ¢^À ¢eÀ ¢d  À ¢vÀ ¢}À ¢|  À ¢ˆÀ ¢À ¢  À ¢¢À ¢©À ¢¨   À £W‚FÀ ¤vÀ ¤v/// Handle the end of an extension type constructor declaration.
+/// Substructures:
+/// - metadata
+/// - return type
+/// - method name (identifier, possibly qualified)
+/// - type variables
+/// - formal parameters
+/// - initializers
+/// - async marker
+/// - body À ¤’À ¤šÀ ¤™  À ¤£À ¤ªÀ ¤©  À ¤»À ¤ÂÀ ¤Á  À ¤ÍÀ ¤ÕÀ ¤Ô  À ¤çÀ ¤îÀ ¤í   À ¥¡&À ¥¦À ¥¦  À ¥¸À ¥¿À ¥¾   À ¥ËCÀ ¥ĞÀ ¥Ğ  À ¥à	À ¥åÀ ¥ä   À ¦"À ¦À ¦  À ¦%À ¦,À ¦+   À ¦8*À ¦üÀ ¦ü€´/// Handle the end of a metadata annotation.  Substructures:
+/// - Identifier
+/// - Type arguments
+/// - Constructor name (only if [periodBeforeName] is not `null`)
+/// - Arguments À §À §À §  À §À §"À §!  À §3À §:À §9   À §f2À §kÀ §k  À §‰À §À §   À §œ€•À §¡À §¡  À §Ä	À §ÉÀ §È  À §ÏÀ §ÖÀ §Õ  À §áÀ §èÀ §ç  À §ñÀ §ıÀ §ü   À ¨5À ¨:À ¨:  À ¨DÀ ¨KÀ ¨J   À ¨W€£À ¨³À ¨³P/// Handle the end of a part directive.  Substructures:
+/// - metadata
+/// - uri À ¨»À ¨ÂÀ ¨Á  À ¨ÎÀ ¨ÕÀ ¨Ô   À ¨ş À ©À ©  À ©À ©À ©   À ©"XÀ ª	À ª	€Õ/// Handle the end of a "part of" directive.  Substructures:
+/// - Metadata
+/// - Library name (a qualified identifier)
+///
+/// If [hasName] is true, this part refers to its library by name, otherwise,
+/// by URI. À ªÀ ª!À ª   À ª-À ª4À ª3  À ª>À ªEÀ ªD  À ªOÀ ªUÀ ªT   À ª~0À ªƒÀ ªƒ  À ªŸÀ ª¦À ª¥   À ª²nÀ ª·À ª·  À ªÑÀ ªØÀ ª×  À ªãÀ ªêÀ ªé   À «$)À «)À «)  À «>À «EÀ «D   À «Q€ÚÀ «ÅÀ «Åj/// Handle the end of a `native` function.
+/// The [handleNativeClause] event is sent prior to this event. À «ŞÀ «åÀ «ä  À «ñÀ «øÀ «÷   À ¬/aÀ ­À ­€ß/// Called after the [handleNativeClause] event when the parser determines
+/// that the native clause should be discarded / ignored.
+/// For example, this method is called a native clause is followed by
+/// a function body. À ­<À ­CÀ ­B  À ­OÀ ­VÀ ­U   À ­”À ®'À ®'€‰/// Handle the end of a `native` function that was skipped by the parser.
+/// The [handleNativeClause] event is sent prior to this event. À ®GÀ ®NÀ ®M  À ®ZÀ ®aÀ ®`   À ®Ÿ€—À ®åÀ ®å>/// This method is invoked when a function has the empty body. À ®ıÀ ¯À ¯   À ¯:ˆÀ °UÀ °Uy/// This method is invoked when parser finishes parsing the corresponding
+/// expression of the expression function body. À °rÀ °yÀ °x  À °„À °ŒÀ °‹   À °Æ{À °ËÀ °Ë  À °åÀ °ëÀ °ê  À °ùÀ ± À °ÿ  À ±À ±À ±   À ±EMÀ ±JÀ ±J  À ±UÀ ±\À ±[  À ±gÀ ±nÀ ±m   À ±–$À ±›À ±›  À ±¥À ±¬À ±«   À ±¾€À ²%À ²%]/// Handle the end of a "show" combinator.  Substructures:
+/// - shown names (IdentifierList) À ²-À ²4À ²3   À ²_)À ²dÀ ²d  À ²yÀ ²€À ²   À ²¿cÀ ²ÄÀ ²Ä  À ²×À ²ŞÀ ²İ  À ²ìÀ ²óÀ ²ò   À ³&*À ³+À ³+  À ³AÀ ³HÀ ³G   À ³‡eÀ ³ŒÀ ³Œ  À ³ À ³§À ³¦  À ³µÀ ³¼À ³»   À ³ğ%À ³õÀ ³õ  À ´À ´À ´   À ´gÀ ´À ´  À ´-À ´2À ´1  À ´<À ´CÀ ´B  À ´NÀ ´UÀ ´T   À ´„/À ´‰À ´‰  À ´¤À ´«À ´ª   À ´ê€‚À ´ïÀ ´ï  À µÀ µÀ µ  À µÀ µ%À µ$  À µ0À µ7À µ6   À µp'À µuÀ µu  À µˆÀ µÀ µ   À µ›`À µ À µ   À µ±À µ¸À µ·  À µÂÀ µÇÀ µÆ   À ¶2cÀ ¶7À ¶7  À ¶MÀ ¶TÀ ¶S  À ¶_À ¶fÀ ¶e   À ¶™*À ¶À ¶  À ¶´À ¶»À ¶º   À ¶údÀ ¶ÿÀ ¶ÿ  À ·À ·À ·  À ·'À ·.À ·-   À ·bƒXÀ ºiÀ ºi‚²/// This event is added for convenience for the listener.
+/// All top-level declarations will actually be begin/end'ed by more specific
+/// events as well, e.g. [beginClassDeclaration]/[endClassDeclaration],
+/// [beginEnum]/[endEnum] etc.
+///
+/// Normally listeners should probably override
+/// [endClassDeclaration], [endNamedMixinApplication], [endEnum],
+/// [endTypedef], [endLibraryName], [endImport], [endExport],
+/// [endPart], [endPartOf], [endTopLevelFields], or [endTopLevelMethod]
+/// instead.
+///
+/// Started by one of [beginExtensionDeclarationPrelude],
+/// [beginClassOrMixinOrNamedMixinApplicationPrelude], [beginTopLevelMember]
+/// or [beginUncategorizedTopLevelDeclaration]. À º€À º‡À º†   À º¾ÉÀ ¼%À ¼% /// Called by the [Parser] when it recovers from an invalid top level
+/// declaration, where [endToken] is the last token in the declaration
+/// This is called after the begin/end metadata star events,
+/// and is followed by [endTopLevelDeclaration].
+///
+/// Substructures:
+/// - metadata À ¼FÀ ¼MÀ ¼L   À ¼‹€ÙÀ ½AÀ ½A€¨/// Marks the beginning of a top level field or method declaration.
+/// See also [endTopLevelFields] and [endTopLevelMethod].
+///
+/// Ended by [endTopLevelDeclaration]. À ½UÀ ½\À ½[   À ½hÂÀ ¾À ¾€¦/// Marks the beginning of a fields declaration.
+/// Note that this is ended with [endTopLevelFields], [endClassFields],
+/// [endMixinFields] or [endExtensionFields]. 	À ¾-À ¾>À ¾=  À ¾TÀ ¾\À ¾[  À ¾pÀ ¾xÀ ¾w  À ¾‹À ¾“À ¾’  À ¾§À ¾¯À ¾®  À ¾ÁÀ ¾ÉÀ ¾È  À ¾ŞÀ ¾æÀ ¾å  À ¾öÀ ¾şÀ ¾ı  À ¿À ¿À ¿   À ¿.‚À À"À À"€Ş/// Handle the end of a top level variable declaration.  Substructures:
+/// - Metadata
+/// - Type
+/// - Repeated [count] times:
+///   - Variable name (identifier)
+///   - Field initializer
+///
+/// Started by [beginFields]. 	À À;À ÀCÀ ÀB  À ÀVÀ À^À À]  À ÀrÀ ÀzÀ Ày  À ÀŒÀ À”À À“  À À©À À±À À°  À ÀÁÀ ÀÉÀ ÀÈ  À Àß	À ÀäÀ Àã  À ÀğÀ À÷À Àö  À ÁÀ ÁÀ Á   À ÁAaÀ ÁFÀ ÁF  À ÁaÀ ÁhÀ Ág  À ÁuÀ Á}À Á|  À ÁŠÀ Á’À Á‘   À Á¦HÀ Â„À Â„€Æ/// Handle the end of a top level method.  Substructures:
+/// - metadata
+/// - modifiers
+/// - return type
+/// - identifier
+/// - type variables
+/// - formal parameters
+/// - async marker
+/// - body À Â–À ÂÀ Âœ  À Â¨À Â°À Â¯  À Â¹À ÂÀÀ Â¿   À Âò&À Â÷À Â÷  À Ã	À ÃÀ Ã   À Ã%À Ã!À Ã!  À Ã2À Ã9À Ã8   À ÃECÀ ÃJÀ ÃJ  À ÃYÀ Ã`À Ã_   À ÃŒlÀ Ã‘À Ã‘  À Ã¢À ÃªÀ Ã©  À Ã´À Ã¼À Ã»  À ÃÉÀ ÃÑÀ ÃĞ   À ÃüQÀ ÄÀ Ä  À ÄÀ ÄÀ Ä   À ÄQ€ˆÀ ÄVÀ ÄV  À ÄmÀ ÄrÀ Äq  À Ä}À Ä„À Äƒ  À ÄÀ Ä—À Ä–  À Ä¦À Ä­À Ä¬   À ÄİRÀ ÄâÀ Äâ  À ÄíÀ ÄôÀ Äó  À ÄÿÀ ÅÀ Å   À Å3€ÄÀ ÅŸÀ ÅŸb/// Called when parser encounters a '!'
+/// used as a non-null postfix assertion in an expression. À Å½
+À ÅÄÀ ÅÃ   À Åû€ÍÀ Æ|À Æ|w/// Called after the parser has consumed a null-assert pattern, consisting of
+/// a pattern followed by a `!` operator. À Æ”
+À Æ›À Æš   À ÆÌ€ÎÀ ÇLÀ ÇLv/// Called after the parser has consumed a null-check pattern, consisting of a
+/// pattern followed by a `?` operator. À ÇcÀ ÇjÀ Çi   À Ç¾À É À É P/// Called after the parser has consumed an assigned variable pattern,
+/// consisting of a variable name identifier (other than `_`).
+///
+/// This method will only be called for a variable pattern that is part of a
+/// `patternAssignment` (and hence should refer to a previously declared
+/// variable rather than declaring a fresh one). À ÉÀ É%À É$   À É`‚ÃÀ ËŒÀ ËŒ‚/// Called after the parser has consumed a declared variable pattern,
+/// consisting of an optional `var` or `final` keyword, an optional type
+/// annotation, and a variable name identifier (other than `_`).
+///
+/// The flag [inAssignmentPattern] indicates whether this variable pattern is
+/// part of a `patternAssignment`.  If this is `true`, it indicates that the
+/// parser has recovered from an error (since declared variable patterns are
+/// not allowed inside a `patternAssignment`).  The error has already been
+/// reported. À ËªÀ Ë²À Ë±  À ËºÀ ËÁÀ ËÀ  À ËÑ!À ËàÀ Ëß   À Ì'À ÌàÀ Ìà€­/// Called after the parser has consumed a wildcard pattern, consisting of an
+/// optional `var` or `final` keyword, an optional type annotation, and the
+/// identifier `_`. À ÌöÀ ÌşÀ Ìı  À ÍÀ ÍÀ Í   À Í@<À ÍEÀ ÍE  À ÍRÀ ÍYÀ ÍX   À Í€*À Í…À Í…  À Í•À ÍœÀ Í›   À Í®ÃÀ ÎóÀ Îó-/// Handle the end of a record type declaration.
+///
+/// Substructures:
+/// - RecordTypeEntry*
+/// - RecordTypeNamedFields?
+///
+/// Notice that [count] is:
+/// - the number of RecordTypeEntries if [hasNamedFields] is `false`, or
+/// - the number of RecordTypeEntries + 1 if [hasNamedFields] is `true`. À ÏÀ ÏÀ Ï  À ÏÀ Ï#À Ï"  À Ï0	À Ï5À Ï4  À Ï;À ÏAÀ Ï@   À ÏuÀ ÏzÀ Ïz    À Ï—€½À ĞÀ Ğp/// Handle the end of the record type entries.
+///
+/// Substructures:
+/// - metadata
+/// - type
+/// - identifier   À ĞX5À Ğ]À Ğ]  À ĞxÀ ĞÀ Ğ~   À Ğ‘€ÒÀ Ñ À Ñ a/// Handle the end of the record type named fields.
+///
+/// Substructures:
+/// - RecordTypeEntry* À Ñ	À ÑÀ Ñ  À Ñ$À Ñ+À Ñ*   À Ñg+À ÑlÀ Ñl  À Ñ~À Ñ…À Ñ„   À Ñ–€ÿÀ Ò8À Ò8€/// Handle the end of a generic function type declaration.
+///
+/// Substructures:
+/// - Type variables
+/// - Return type
+/// - Formal parameters À ÒHÀ ÒOÀ ÒN  À Ò]À ÒeÀ Òd   À Ò™'À ÒÀ Ò  À Ò±À Ò¸À Ò·   À ÒÄgÀ ÒÉÀ ÒÉ  À ÒÚ	À ÒßÀ ÒŞ  À ÒåÀ ÒìÀ Òë  À Ò÷À ÒşÀ Òı   À Ó/€ÁÀ Ó¢À Ó¢i/// After endTypeArguments has been called,
+/// this event is called if those type arguments are invalid. À Ó½À ÓÄÀ ÓÃ   À ÓôNÀ ÓùÀ Óù  À ÔÀ ÔÀ Ô   À ÔF€®À ÔÓÀ ÔÓ/// Handle the begin of a type formal parameter (e.g. "X extends Y").
+/// Substructures:
+/// - Metadata
+/// - Name (identifier) À ÔåÀ ÔìÀ Ôë   À Ôø€ûÀ Õ¾À Õ¾€º/// Called when [beginTypeVariable] has been called for all of the variables
+/// in a group, and before [endTypeVariable] has been called for any of the
+/// variables in that same group. À ÕÙÀ ÕàÀ Õß  À Õæ	À ÕëÀ Õê   À Õ÷À ×À ×/// Handle the end of a type formal parameter (e.g. "X extends Y")
+/// where [index] is the index of the type variable in the list of
+/// type variables being declared.
+///
+/// Substructures:
+/// - Type bound
+///
+/// See [beginTypeVariable] for additional substructures. À ×2À ×9À ×8  À ×?	À ×DÀ ×C  À ×JÀ ×RÀ ×Q  À ×aÀ ×iÀ ×h   À ×™'À ×À ×  À ×±À ×¸À ×·   À ×Ä\À ×ÉÀ ×É  À ×ÚÀ ×áÀ ×à  À ×ìÀ ×óÀ ×ò   À Ø$€¯À Ø)À Ø)  À ØJÀ ØRÀ ØQ   À Ø×,À ØÜÀ ØÜ  À ØôÀ ØûÀ Øú   À ÙÀ Ù·À Ù·€/// Handle the end of a function expression (e.g. "() { ... }").
+/// Substructures:
+/// - Type variables
+/// - Formal parameters
+/// - Async marker
+/// - Body À ÙÍÀ ÙÔÀ ÙÓ  À ÙßÀ ÙæÀ Ùå   À Ú€ÀÀ Ú‚À Ú‚Z/// Handle the start of a variables declaration.  Substructures:
+/// - Metadata
+/// - Type À Ú£À ÚªÀ Ú©  À Ú°À Ú¸À Ú·  À ÚÂÀ ÚÊÀ ÚÉ   À ÛxdÀ Û}À Û}  À Û•	À ÛšÀ Û™  À Û À Û¨À Û§   À Ûà(À ÛåÀ Ûå  À ÛùÀ Ü À Ûÿ   À Ü?`À ÜDÀ ÜD  À ÜVÀ Ü]À Ü\  À ÜjÀ ÜqÀ Üp   À Ü£+À Ü¨À Ü¨  À Ü¼À ÜÃÀ ÜÂ   À ÜÒLÀ Ü×À Ü×  À ÜéÀ ÜğÀ Üï   À İ"GÀ İ'À İ'  À İ8À İ?À İ>   À İm€ÇÀ İğÀ İğy/// Called after the parser has consumed a cast pattern, consisting of a
+/// pattern, `as` operator, and type annotation. À ŞÀ Ş	À Ş   À Ş8hÀ Ş=À Ş=  À ŞXÀ Ş_À Ş^  À ŞeÀ ŞlÀ Şk   À Ş¤€İÀ ß\À ß\€ª/// Called when the parser encounters a binary operator, in between the LHS
+/// and RHS subexpressions.
+///
+/// Not called when the binary operator is `.`, `?.`, or `..`. À ßrÀ ßyÀ ßx   À ß…]À ßŠÀ ßŠ  À ßÀ ß¥À ß¤  À ß«À ß²À ß±   À ßæsÀ à7À à7I/// Called when the parser has consumed the operator of a binary pattern. À àJÀ àQÀ àP   À à]€ĞÀ àëÀ àë€„/// Called when the parser has consumed a binary pattern, consisting of a LHS
+/// pattern, `&&` or `||` operator, and a RHS pattern. À àüÀ áÀ á   À á1€ËÀ á[À á["/// Called for `.`, `?.` and `..`. À áxÀ áÀ á~  À á…À áŒÀ á‹   À â €œÀ âoÀ âoe/// Called when the parser encounters a `?` operator and begins parsing a
+/// conditional expression. À âŠÀ â‘À â   À â €„À âÿÀ âÿU/// Called when the parser encounters a `:` operator in a conditional
+/// expression.   À ã(€ÂÀ ãxÀ ãxH/// Called when the parser finishes processing a conditional expression. À ã‘À ã˜À ã—  À ã¡À ã¨À ã§  À ã®À ãµÀ ã´   À ãî0À ãóÀ ãó  À äÀ äÀ ä   À ä"KÀ ä'À ä'  À ä:À äAÀ ä@   À äqOÀ ävÀ äv  À ä‰À äÀ ä   À äÄ€ÌÀ åWÀ åW€‰/// Called before parsing a "for" control flow list, set, or map entry.
+/// Ended by either [endForControlFlow] or [endForInControlFlow]. À åkÀ åsÀ år  À å~À å…À å„   À å”€íÀ æ:À æ:€š/// Called after parsing a "for" control flow list, set, or map entry.
+/// One of the two possible corresponding end events for
+/// [beginForControlFlow]. À æLÀ æSÀ æR   À æ…€ôÀ ç.À ç.€/// Called after parsing a "for-in" control flow list, set, or map entry.
+/// One of the two possible corresponding end events for
+/// [beginForControlFlow]. À çBÀ çIÀ çH   À ç}€·À èÀ è€‰/// Called before parsing an `if` control flow list, set, or map entry.
+/// Ended by either [endIfControlFlow] or [endIfElseControlFlow]. À è#À è*À è)   À è8€À è£À è£a/// Called before parsing the `then` portion of an `if` control flow list,
+/// set, or map entry. À è¹À èÀÀ è¿   À èÌ€¸À é7À é7a/// Called before parsing the `else` portion of an `if` control flow list,
+/// set, or map entry. À éMÀ éTÀ éS   À éˆ4À êwÀ êw€İ/// Called after parsing an `if` control flow list, set, or map entry.
+/// Substructures:
+/// - if conditional expression
+/// - expression
+/// One of the two possible corresponding end events for
+/// [beginIfControlFlow]. À êˆÀ êÀ ê   À êÀ\À ëÏÀ ëÏ€û/// Called after parsing an if-else control flow list, set, or map entry.
+/// Substructures:
+/// - if conditional expression
+/// - then expression
+/// - else expression
+/// One of the two possible corresponding end events for
+/// [beginIfControlFlow]. À ëäÀ ëëÀ ëê   À ì €úÀ ìÉÀ ìÉ€/// Called after parsing a list, set, or map entry that starts with
+/// one of the spread collection tokens `...` or `...?`.  Substructures:
+/// - expression À ìàÀ ìçÀ ìæ   À í€İÀ í§À í§}/// Called after parsing a list or set element that starts with the null-aware
+/// token `?`. Substructures:
+/// - expression À í¾À íÅÀ íÄ   À íÿ€şÀ îÀ î€“/// Called after parsing an element of a list or map pattern that starts with
+/// `...`.  Substructures:
+/// - pattern (if hasSubPattern is `true`) À î°
+À î·À î¶  À î½À îÌÀ îË   À ï€šÀ ïjÀ ïj_/// Handle the start of a function typed formal parameter.  Substructures:
+/// - type variables À ïŒÀ ï“À ï’   À ïŸ
+À ğ4À ğ4€‡/// Handle the end of a function typed formal parameter.  Substructures:
+/// - type variables
+/// - return type
+/// - formal parameters À ğTÀ ğ[À ğZ  À ğeÀ ğmÀ ğl   À ğ­€ÓÀ ñ&À ñ&m/// Handle an identifier token.
+///
+/// [context] indicates what kind of construct the identifier appears in. À ñ7À ñ>À ñ=  À ñDÀ ñWÀ ñV   À ñ„€À ñ‰À ñ‰  À ñ¨À ñ°À ñ¯  À ñ¹À ñÀÀ ñ¿  À ñÒÀ ñÙÀ ñØ   À ò+À òÀ ò  À ò1À ò8À ò7   À òGLÀ òLÀ òL  À ò^À òeÀ òd   À ò—UÀ òœÀ òœ  À ò­À ò´À ò³  À ò¿
+À òÇÀ òÆ   À òğFÀ òõÀ òõ  À óÀ óÀ ó   À ómzÀ órÀ ór  À óÀ ó”À ó“  À óÀ ó¥À ó¤  À ó²À ó¹À ó¸   À ô€ƒÀ ô#À ô#  À ôBÀ ôHÀ ôG  À ôRÀ ôYÀ ôX  À ôiÀ ôpÀ ôo   À ô¥LÀ ôªÀ ôª  À ô¿À ôÆÀ ôÅ   À ôõ5À ôúÀ ôú  À õÀ õÀ õ  À õÀ õ#À õ"   À õa€À õfÀ õf  À õpÀ õwÀ õv  À õ…À õÀ õŒ  À õ’À õ™À õ˜  À õ¯À õ·À õ¶  À õÂÀ õÉÀ õÈ   À õó€ÁÀ öoÀ öor/// Called with either the token containing a double literal, or an
+/// immediately preceding "unary minus" token. À öƒÀ öŠÀ ö‰   À ö¸€íÀ ÷DÀ ÷D€‚/// Called with either the token containing a double literal with separators,
+/// or an immediately preceding "unary minus" token. À ÷fÀ ÷mÀ ÷l   À ÷©€½À ø'À ø't/// Called with either the token containing an integer literal, or an
+/// immediately preceding "unary minus" token. À ø8À ø?À ø>   À øj€éÀ øøÀ øø€„/// Called with either the token containing an integer literal with
+/// separators, or an immediately preceding "unary minus" token. À ùÀ ùÀ ù   À ùW€‡À ù\À ù\  À ùu	À ùzÀ ùy  À ù€À ù‡À ù†  À ù“À ù›À ùš  À ù¨À ù¯À ù®   À ùâ€ôÀ úpÀ úp€„/// Called after the parser has consumed a list pattern, consisting of a `[`,
+/// a comma-separated sequence of patterns, and a `]`. À ú‚	À ú‡À ú†  À úÀ ú”À ú“  À ú À ú§À ú¦   À úÚWÀ úßÀ úß  À úú	À úÿÀ úş  À û	À ûÀ û  À ûÀ û&À û%  À û7À û>À û=  À ûõÀ ûûÀ ûú   À ü5€ôÀ üÉÀ üÉ€Š/// Called after the parser has consumed a map pattern, consisting of a `{`,
+/// a comma-separated sequence of mapPatternEntry, and a `}`. À üÚ	À üßÀ üŞ  À üåÀ üìÀ üë  À üöÀ üıÀ üü   À ı-FÀ ı2À ı2  À ıDÀ ıKÀ ıJ   À ıw\À ı|À ı|  À ıÀ ı–À ı•  À ı¢À ı¨À ı§   À ı×JÀ ıÜÀ ıÜ  À ığÀ ı÷À ıö   À ş%€ÍÀ ş®À ş®/// Called after the parser has consumed a patternField, consisting of an
+/// optional identifier, optional `:`, and a pattern. À şÁÀ şÉÀ şÈ   À şöPÀ şûÀ şû  À ÿÀ ÿÀ ÿ   À ÿJ'À ÿOÀ ÿO  À ÿbÀ ÿiÀ ÿh   À ÿuGÀ ÿzÀ ÿz  À ÿ‹À ÿ’À ÿ‘   À ÿÀFÀ ÿÅÀ ÿÅ  À ÿ×À ÿŞÀ ÿİ   À 
+€˜À À   À JÀ QÀ P   À ¦pÀ «À «  À ÒÀ ÙÀ Ø   ÀCÀÀ  À,À3À2   ÀaNÀfÀf  À|ÀƒÀ‚   À³@À¸À¸  ÀÇÀÎÀÍ   À÷€¤ÀDÀDE/// Invoked when a pattern switch case doesn't have the 'when' clause ÀaÀhÀg   ÀŸfÀ¤À¤  ÀÆÀÍÀÌ   À	DÀÀ  ÀÀ&À%   ÀQ€£ÀšÀšA/// Handle the end of a construct of the form "operator <token>". À­À´À³  ÀÄÀËÀÊ   Àø€ãÀsÀsq/// Handle the end of a construct of the form "operator <token>"
+/// where <token> is not a valid operator token. ÀÀ”À“  À¤À«Àª   ÀßÀnÀn/// Handle the condition in a control structure:
+/// - if statement
+/// - do while loop
+/// - switch statement
+/// - while loop À‹À’À‘  À˜À ÀŸ  À¦À®À­   ÀäTÀ À /// Starts a pattern ÀÀÀ   À<€“ÀÀJ/// Starts a pattern guard, the expression that follows the 'when' keyword À 
+À§À¦   ÀÓ€ÑÀiÀi€Œ/// Starts a parenthesized expression or a record literal. Will be ended with
+/// either [endParenthesizedExpression] or [endRecordLiteral]. À•ÀœÀ›   À¨€¡ÀøÀøH/// Starts a guard expression in a switch case, after the 'when' keyword À
+ÀÀ   ÀM€™À„À„//// Ends a record literal with [count] entries. À•ÀœÀ›  À¢	À§À¦  À­ÀµÀ´   Àê€åÀ	À	€‹/// Called after the parser has consumed a record pattern, consisting of a
+/// `(`, a comma-separated sequence of patternFields, and a `)`. À	“À	šÀ	™  À	 	À	¥À	¤   À	ÓPÀ	íÀ	í/// Ends a pattern À	øÀ	ÿÀ	ş   À
+'€À
+vÀ
+vG/// End a pattern guard, the expression that follows the 'when' keyword À
+†À
+À
+Œ   À
+ºÀkÀk€¥/// End a parenthesized expression.
+/// These may be within the condition expression of a control structure
+/// but will not be the condition of a control structure. À†ÀÀŒ   ÀÅ€ ÀÀH/// Starts a guard expression in a switch case, after the 'when' keyword À-À4À3   Ài€ÍÀãÀãp/// Called after the parser has consumed a parenthesized pattern, consisting
+/// of a `(`, a pattern, and a `)`. ÀşÀÀ   À:‚®À˜À˜‚D/// Called after the parser has consumed a constant pattern, consisting of an
+/// optional `const` and an expression.
+///
+/// Note that some expressions can legally begin with `const`, so there is
+/// ambiguity as to whether to associate the `const` keyword with the constant
+/// pattern or the constant expression.  This ambiguity is resolved in favor
+/// of associating the `const` keyword with the constant pattern.  So for
+/// example, in `case const []` the `const` keyword is passed to
+/// [beginConstantPattern] and [endConstantPattern] rather than
+/// [handleLiteralList]. À­ÀµÀ´   Àì‚¬ÀJÀJ‚D/// Called after the parser has consumed a constant pattern, consisting of an
+/// optional `const` and an expression.
+///
+/// Note that some expressions can legally begin with `const`, so there is
+/// ambiguity as to whether to associate the `const` keyword with the constant
+/// pattern or the constant expression.  This ambiguity is resolved in favor
+/// of associating the `const` keyword with the constant pattern.  So for
+/// example, in `case const []` the `const` keyword is passed to
+/// [beginConstantPattern] and [endConstantPattern] rather than
+/// [handleLiteralList]. À]ÀeÀd   ÀœÀ À €ö/// Called after the parser has consumed an object pattern, consisting of
+/// an identifier, optional dot and second identifier, optional type
+/// arguments, and a parenthesized list of object pattern fields (see
+/// [handleObjectPatternFields]). À»ÀÂÀÁ  ÀÒ
+ÀÚÀÙ  ÀŞÀæÀå   ÀCÀ$À$€õ/// Handle a construct of the form "identifier.identifier" occurring in a part
+/// of the grammar where expressions in general are not allowed.
+/// Substructures:
+/// - Qualified identifier (before the period)
+/// - Identifier (after the period) À4À;À:   ÀfDÀkÀk  À|ÀƒÀ‚   À®iÀ³À³  ÀÉÀĞÀÏ  ÀÖÀéÀè   À€—À À   ÀDÀKÀJ  ÀXÀ_À^  ÀjÀ}À|   À¶NÀ»À»  ÀËÀĞÀÏ  ÀÛÀàÀß  ÀğÀ÷Àö   À€ëÀÀ  À"À'À&  À8À=À<  ÀSÀ[ÀZ  ÀpÀxÀw  ÀÀ•À”  ÀªÀ±À°  ÀÂÀÉÀÈ   À÷#ÀüÀü    À€‹À#À#  ÀBÀIÀH  ÀTÀ\À[  ÀaÀhÀg  ÀnÀuÀt   À­gÀ²À²  ÀÇÀÎÀÍ  ÀÔÀçÀæ   ÀpÀÀ  ÀDÀKÀJ   ÀŒZÀ‘À‘  À­À´À³   Àê€ïÀŒÀŒ€˜/// Called after the parser has consumed a relational pattern, consisting of
+/// an equality operator or relational operator, followed by an expression. À¤À«Àª   ÀİnÀâÀâ  ÀÀÀ   ÀO4ÀTÀT    À‡lÀŒÀŒ    À÷€‰ÀüÀü  ÀÀ&À%  À-À4À3  À:ÀOÀN   À„fÀ‰À‰  À«À²À±   ÀîFÀóÀó  ÀÀÀ   À8€íÀ¼À¼z/// The parser saw a void with type arguments (e.g. void<int>).
+/// This is not valid - an error has already been emitted. ÀßÀæÀå   À)qÀwÀwF/// Ended by either [endYieldStatement] or [endInvalidYieldStatement]. À‹À’À‘   À€ûÀ.À.S/// One of the two possible corresponding end events for
+/// [beginYieldStatement]. À@ÀGÀF  ÀRÀZÀY  ÀdÀkÀj   À€óÀúÀúS/// One of the two possible corresponding end events for
+/// [beginYieldStatement]. À À À   À %À -À ,  À =À DÀ C  À MÀ ZÀ Y   À ”ËÀ"À"(/// The parser noticed a syntax error, but was able to recover from it. The
+/// error should be reported using the [message], and the code between the
+/// beginning of the [startToken] and the end of the [endToken] should be
+/// highlighted. The [startToken] and [endToken] can be the same token. À"*À"3À"2  À";À"BÀ"A  À"MÀ"TÀ"S   À"c‚‰À$À$^/// The parser noticed a use of the experimental feature by the flag
+/// [experimentalFlag] that was not enabled, but was able to recover from it.
+/// The error should be reported and the code between the beginning of the
+/// [startToken] and the end of the [endToken] should be highlighted. The
+/// [startToken] and [endToken] can be the same token. À$5!À$GÀ$F  À$XÀ$_À$^  À$jÀ$qÀ$p   À$ğfÀ%ìÀ%ì€î/// The parser encountered an [ErrorToken] representing an error
+/// from the scanner but recovered from it. By default, the error is reported
+/// by calling [handleRecoverableError] with the message associated
+/// with the error [token]. À%ıÀ&	À&   À&Z€©À&kÀ&k  À&†À&À&  À&—À&À&  À&§À&¬À&«  À&¹
+À&¾À&½  À&ZÀ&[À'ªÀ(DÀ(D//// Signals to the listener that the previous statement contained a semantic
+/// error (described by the given [message]). This method can also be called
+/// after [handleExpressionFunctionBody], in which case it signals that the
+/// implicit return statement of the function contained a semantic error. À([À(bÀ(a  À(hÀ(qÀ(p   À(µ<À(ºÀ(º  À(ÇÀ(ÎÀ(Í   À(õƒ9À+öÀ+ö‚á/// An expression was encountered consisting of type arguments applied to a
+/// subexpression.  This could validly represent any of the following:
+/// - A type literal (`var x = List<int>;`)
+/// - A function tear-off with type arguments (`var x = f<int>;` or
+///   `var x = importPrefix.f<int>;`)
+/// - A static method tear-off with type arguments (`var x = ClassName.m<int>`
+///   or `var x = importPrefix.ClassName.m<int>;`)
+/// - An instance method tear-off with type arguments (`var x = EXPR.m<int>;`)
+///
+/// Or, in the event of invalid code, it could represent type arguments
+/// erroneously applied to some other expression type (e.g.
+/// `var x = (f)<int>;`).  The client is responsible for reporting an error if
+/// this occurs. À,À,À,   À,2VÀ-cÀ-c#/// A `new` token was found in a place where an identifier was expected, and
+/// the "constructor tearoffs" feature permits `new` to be used as an
+/// identifier name.  It is the client's responsibility to report an
+/// appropriate error if the "constructor tearoffs" feature is not enabled. À-yÀ-€À-   À-ŒêÀ.İÀ.İ?/// Called after the parser has processed a variable declaration statement,
+/// consisting of `METADATA KEYWORD PATTERN EQUALS EXPRESSION SEMICOLON`.
+///
+/// KEYWORD is either `var` or `final`, and PATTERN may only be one of the
+/// patterns accepted by the `outerPattern` grammar rule defined in the
+/// patterns spec. À/À/À/  À/À/$À/#  À/+À/2À/1   À/zIÀ0uÀ0u€ë/// Called after the parser has processed a pattern assignment consisting of
+/// `PATTERN EQUALS EXPRESSION`.
+///
+/// PATTERN may only be one of the patterns accepted by the `outerPattern`
+/// grammar rule defined in the patterns spec. À0À0”À0“                 €â  parser_impl.dart#_fe_analyzer_shared.parser.listener‰\ N€œ€Ø€Ù€ü)*Os®¯ÚÛ‚‚‚4‚5‚^‚_‚­‚®‚ì‚íƒ&ƒ'ƒsƒtƒŸƒ ƒÇƒã„'„)„*„p„†„Š„Ö„Ú… …p…†…Š…Ù…ä††.†/†O†P†v†w†º†Õ†Ù†Ú‡&‡T‡¤‡É‡Í‡ÎˆˆHˆgˆkˆlˆ·ˆãˆä‰‰=‰{‰œ‰ ‰¡‰Ü‰úŠŠ]Š…Š‰ŠŠŠÁŠÂŠÓ‹‹4‹8‹9‹ƒ‹Á‹ÏŒŒŒ&Œ'Œ=ŒVŒZŒ[ŒŒŒŒÕŒõŒùŒúH“¡ïğ=…‹Èï@mqr¿ØŞ&h†Œµüı‘0‘s‘½‘Ã’’.’A’]’v’’¨’Å’Ş’ù““'“(“n““î”;”I”‹”©”­”®”÷••&•o•‹•••Ğ•á•ó–––/–C–]–s–Ã–à–ä–å—-—o—­—Õ˜	˜˜/˜I˜˜·˜»˜¼˜ù™™!™`™‚™†™‡™º™şš9š:š{š•šÍšæšêšë›+›<›O›f›w›‘›À›İ›á›âœœZœ˜œÚ8Zn’¶º»ø)hŠÍÓüŸ9Ÿ:ŸŠŸ›Ÿ¡Ÿï < B k ® ¯ ÿ¡¡¡i¡‹¡Î¡Ï¢¢P¢`¢m¢¶¢à££
+££X£o£u£Â£è¤,¤-¤w¤²¤Ö¤ğ¤ı¥G¥Š¥´¥¸¥¹¦¦5¦h¦Œ¦¦‘¦Û§)§G§M§}§ƒ§˜§Õ§å¨¨K¨o¨s¨t¨Ã¨ó©:©;©c©d©‡©¤©¨©©©Õ©ÖªªVª\ª©ªêªû«««Q«r«v«w« «¡«Ò«û¬¬¬¬O¬P¬ƒ¬È­­?­C­D­q­r­©­Å®®$®(®)®Z®[®‰®¯®³®´®ã®ä¯¯F¯j¯n¯o¯–¯—¯Ô¯ñ°°L°u°‹°°°Ù°ê°ş±3±J±d±y±±›±ê²²\²p²¸²¼²½²ì³³"³i³‡³‹³Œ³Ì³İ³ü´´'´A´Z´›´·´»´¼´ê´ûµµ]µzµ~µµœµÜ¶¶!¶"¶E¶F¶ƒ¶”¶ ¶¹¶Í···"·#·l·»·ß¸!¸G¸K¸L¸‘¸¶¸º¸»¸õ¹3¹‚¹´¹µ¹Óºº7º;º<ºZºšºÚ»»» »B»‚»Â¼¼¼¼.¼n¼®¼ï¼ó¼ô½D½|½}½˜½²½Í½ò¾	¾(¾E¾e¾„¾¥¾©¾ª¾ê¿¿¿¿Q¿R¿n¿´¿Ö¿Ú¿ÛÀ @À @/À @AÀ @NÀ @zÀ @€À @ À @·À @ÓÀ @îÀ A
+À A$À AAÀ AYÀ AwÀ AˆÀ A À A¸À AĞÀ AÔÀ AÕÀ BÀ B)À B;À BHÀ BtÀ BzÀ BšÀ B±À BÍÀ BèÀ CÀ CÀ C;À CSÀ CqÀ C‚À CšÀ C²À CòÀ DÀ DÀ D3À DJÀ D_À DwÀ DŠÀ D£À D²À DÆÀ DÙÀ DİÀ DŞÀ E%À E6À EHÀ EUÀ EÀ E‡À E§À EÂÀ EŞÀ EùÀ FÀ F/À FLÀ FdÀ F‚À F“À F«À FÃÀ GÀ GÀ G.À GDÀ G[À GpÀ GˆÀ G›À G´À GÃÀ G×À GêÀ GîÀ GïÀ H;À HLÀ H^À HkÀ H—À HÀ H½À HÜÀ HøÀ IÀ I/À IIÀ IfÀ I~À IœÀ I­À IÅÀ IİÀ JÀ J1À JHÀ J^À JuÀ JŠÀ J¢À JµÀ JÎÀ JİÀ JñÀ KÀ KÀ K	À KLÀ K]À KoÀ K|À K¨À K®À KÎÀ KäÀ L À LÀ L7À LQÀ LnÀ L†À L¤À LµÀ LÍÀ LåÀ LùÀ MÀ M&À M=À MRÀ MjÀ M}À M–À M¥À M¹À MÌÀ MĞÀ MÑÀ NÀ N&À N:À NoÀ N†À N À NµÀ NÊÀ N×À O!À OSÀ OgÀ O¯À O³À O´À PÀ P%À P^À PŒÀ PÀ P‘À PáÀ QÀ QQÀ Q„À QˆÀ Q‰À QÙÀ RÀ RDÀ R“À RËÀ RÏÀ RĞÀ S À SVÀ S‡À S½À SâÀ T!À T%À T&À ThÀ TÀ T¸À T¹À UÀ UNÀ UŒÀ UÉÀ VÀ VÀ VLÀ VuÀ V“À V—À V˜À VÅÀ VÆÀ VùÀ W&À WHÀ WLÀ WMÀ W˜À WåÀ XÀ XVÀ X¦À XÅÀ Y À Y?À Y‡À YˆÀ Y×À Z
+À Z,À ZCÀ ZGÀ ZHÀ ZtÀ ZuÀ ZÀ Z¿À ZÃÀ ZÄÀ ZêÀ ZëÀ [À [DÀ [_À [cÀ [dÀ [°À [ÿÀ \NÀ \”À \šÀ \¯À \ÆÀ \úÀ \ûÀ ]?À ]‰À ]ÕÀ ^À ^À ^-À ^DÀ ^VÀ ^jÀ ^wÀ ^‡À ^œÀ ^³À ^æÀ _À _MÀ _vÀ _zÀ _{À _ÇÀ _ØÀ _ïÀ `$À `%À `CÀ `IÀ `^À `oÀ `†À `šÀ `§À `¾À `ÎÀ `ãÀ `úÀ a-À a`À a•À aºÀ a¾À a¿À bÀ bVÀ b¥À bÏÀ bıÀ bşÀ cKÀ c”À cãÀ d1À dxÀ d¬À d÷À eÀ eÀ eÀ eJÀ ejÀ enÀ eoÀ e·À e½À fÀ f/À fwÀ fxÀ f¡À f¢À fÚÀ føÀ füÀ fıÀ g!À g"À gQÀ gWÀ gœÀ g­À gÁÀ gÛÀ gøÀ hÀ hÀ hbÀ hsÀ hÀ hªÀ hĞÀ iÀ iOÀ igÀ iŠÀ iÀ iÀ iÏÀ iäÀ jÀ j5À jVÀ jZÀ j[À jŒÀ j¯À jÒÀ jÖÀ j×À kÀ k,À kKÀ kQÀ k™À kÎÀ kÿÀ lÀ l#À l$À lUÀ lwÀ l™À lÀ lÀ lŞÀ lóÀ mÀ mÀ mXÀ mÀ mÀÀ máÀ måÀ mæÀ nÀ ngÀ n±À n·À oÀ o'À o?À o[À otÀ oÀ o¦À oÃÀ oÜÀ o÷À pÀ p%À p&À poÀ p„À p–À pµÀ p÷À q(À q,À q-À qpÀ qÀ q“À q¦À q½À qÏÀ qãÀ rÀ rÀ rVÀ r£À róÀ s3À s9À s|À sËÀ sıÀ t$À t(À t)À tPÀ tQÀ tÀ t´À tØÀ tîÀ tòÀ tóÀ uÀ u<À u@À uAÀ ufÀ ugÀ u‡À u¡À u¥À u¦À uÎÀ uÏÀ vÀ v5À v9À v:À vdÀ veÀ v¡À vÀÀ vÄÀ vÅÀ vïÀ vğÀ wÀ wXÀ wwÀ w{À w|À w§À w¨À wîÀ x-À x_À x•À xÛÀ xùÀ xıÀ xşÀ y;À yLÀ yXÀ yqÀ y‹À yŸÀ yîÀ zÀ z
+À zÀ zFÀ z€À zÂÀ {À {)À {CÀ {WÀ {†À {¦À {ªÀ {«À {×À {ØÀ {ÿÀ | À |$À |%À |TÀ |UÀ |šÀ |®À |îÀ }À }ZÀ }zÀ }~À }À }»À }×À }ÛÀ }ÜÀ ~À ~À ~`À ~ŒÀ ~À ~‘À ~ÃÀ ~ÄÀ ~÷À À "À #À PÀ QÀ À ­À àÀ €À €AÀ €EÀ €FÀ €tÀ €£À €ÇÀ €ËÀ €ÌÀ €üÀ €ıÀ <À \À –À »À ¿À ÀÀ ïÀ ‚!À ‚HÀ ‚LÀ ‚MÀ ‚uÀ ‚vÀ ‚©À ‚ÑÀ ‚ùÀ ‚ıÀ ‚şÀ ƒ'À ƒ(À ƒnÀ ƒŒÀ ƒÀ ƒ‘À ƒ±À ƒÑÀ ƒÕÀ ƒÖÀ „$À „qÀ „–À „ÄÀ „çÀ „ëÀ „ìÀ …3À …ƒÀ …½À …íÀ †À †À †À †fÀ †°À †¿À †ğÀ ‡À ‡À ‡À ‡=À ‡TÀ ‡XÀ ‡YÀ ‡–À ‡—À ‡ÄÀ ‡æÀ ‡êÀ ‡ëÀ ˆ:À ˆ;À ˆ…À ˆ–À ˆ¢À ˆÁÀ ‰À ‰+À ‰/À ‰0À ‰XÀ ‰YÀ ‰–À ‰§À ‰ÕÀ Š"À Š?À ŠCÀ ŠDÀ Š”À ŠåÀ ‹'À ‹:À ‹MÀ ‹€À ‹ºÀ ‹úÀ ŒÀ ŒÀ Œ À ŒoÀ Œ™À ŒÌÀ À )À -À .À XÀ YÀ ©À ªÀ İÀ À >À BÀ CÀ ŠÀ ¯À ³À ´À À ?À ‹À ®À ÆÀ ÇÀ À À FÀ sÀ ’À –À —À ÒÀ ‘À ‘%À ‘WÀ ‘—À ‘×À ’À ’7À ’LÀ ’dÀ ’hÀ ’iÀ ’¸À ’ÉÀ “À “eÀ “}À “‘À “¸À “ÓÀ “ïÀ ”	À ”&À ”DÀ ”[À ”mÀ ”˜À ”™À ”İÀ ”îÀ •À •7À •NÀ •hÀ •}À •’À •ŸÀ •êÀ –À –9À –=À –>À –‚À –“À –§À –ÜÀ –óÀ —À —"À —7À —DÀ —À —ÁÀ ˜À ˜À ˜]À ˜aÀ ˜bÀ ˜ªÀ ˜»À ˜ÏÀ ™À ™À ™5À ™JÀ ™_À ™lÀ ™»À ™íÀ š-À šAÀ š‰À šÀ šÀ šÛÀ šìÀ › À ›5À ›LÀ ›fÀ ›{À ›À ›À ›ŞÀ œ"À œbÀ œvÀ œ¾À œÂÀ œÃÀ À À 1À fÀ }À —À ¬À ÁÀ ÎÀ À PÀ À ¤À ìÀ ğÀ ñÀ Ÿ:À ŸKÀ Ÿ_À Ÿ”À Ÿ«À ŸÅÀ ŸÚÀ ŸïÀ ŸüÀ  LÀ  ~À  ¾À  ÒÀ ¡À ¡À ¡À ¡lÀ ¡}À ¡‘À ¡ÆÀ ¡İÀ ¡÷À ¢À ¢!À ¢.À ¢pÀ ¢´À ¢ôÀ £À £PÀ £TÀ £UÀ £˜À £­À £¾À £ÒÀ ¤À ¤À ¤8À ¤MÀ ¤bÀ ¤oÀ ¤µÀ ¤ùÀ ¥9À ¥RÀ ¥šÀ ¥À ¥ŸÀ ¥ÈÀ ¥ÉÀ ¥íÀ ¦À ¦À ¦À ¦5À ¦6À ¦uÀ ¦ˆÀ ¦ŸÀ ¦ãÀ ¦õÀ §EÀ §_À §cÀ §dÀ §™À §šÀ §¾À ¨À ¨.À ¨2À ¨3À ¨TÀ ¨UÀ ¨À ¨ À ¨¬À ¨áÀ ¨÷À ¨ûÀ ¨üÀ ©À © À ©_À ©pÀ ©À ©¤À ©ôÀ ªÀ ªÀ ª_À ªwÀ ª{À ª|À ª¯À ª°À ªõÀ «À «!À «"À «NÀ «OÀ «|À «¾À ¬À ¬(À ¬,À ¬-À ¬zÀ ¬¶À ¬şÀ ­À ­bÀ ­À ­‘À ­’À ­ŞÀ ® À ®mÀ ®˜À ®œÀ ®À ®ŞÀ ¯À ¯3À ¯7À ¯8À ¯„À ¯¶À °À °NÀ °—À °¿À °ÃÀ °ÄÀ °ßÀ ±À ±>À ±BÀ ±CÀ ±yÀ ±À ±“À ±”À ±»À ±¼À ±ùÀ ²À ²BÀ ²XÀ ²\À ²]À ²‰À ²ŠÀ ²½À ²şÀ ³À ³#À ³$À ³QÀ ³RÀ ³…À ³ÇÀ ³éÀ ³íÀ ³îÀ ´À ´À ´`À ´}À ´À ´‚À ´´À ´µÀ ´èÀ µ	À µBÀ µiÀ µmÀ µnÀ µ˜À µ™À µÙÀ µøÀ µüÀ µıÀ ¶0À ¶qÀ ¶’À ¶–À ¶—À ¶ÄÀ ¶ÅÀ ¶øÀ ·9À ·[À ·_À ·`À ·œÀ ·ìÀ ¸6À ¸WÀ ¸]À ¸À ¸ÓÀ ¹À ¹]À ¹lÀ ¹rÀ ¹®À ¹ıÀ º/À ºbÀ º’À º·À º»À º¼À »À »MÀ »ŒÀ »¿À »ÅÀ »ÚÀ »ëÀ ¼À ¼XÀ ¼„À ¼ˆÀ ¼‰À ¼ÏÀ ½À ½À ½:À ½eÀ ½fÀ ½™À ½ãÀ ¾À ¾'À ¾NÀ ¾jÀ ¾…À ¾¡À ¾»À ¾ØÀ ¾ğÀ ¿À ¿+À ¿,À ¿vÀ ¿‡À ¿”À ¿´À ¿ÙÀ ¿õÀ ¿ûÀ ÀÀ À5À ÀPÀ ÀlÀ À†À À£À À»À ÀÙÀ ÀêÀ ÁÀ ÁÀ Á:À Á>À Á?À Á[À Á£À Á¤À ÁàÀ ÁñÀ ÂÀ ÂÀ Â*À ÂAÀ Â[À ÂpÀ Â}À ÂËÀ ÂëÀ ÂïÀ ÂğÀ ÃÀ ÃÀ ÃBÀ ÃCÀ ÃhÀ Ã…À Ã‰À ÃŠÀ ÃÙÀ ÃõÀ ÃùÀ ÃúÀ Ä,À ÄJÀ ÄNÀ ÄOÀ ÄgÀ Ä¸À ÄÖÀ ÄÚÀ ÄÛÀ ÅÀ Å,À Å0À Å1À Å[À Å˜À ÅËÀ ÅôÀ ÅøÀ ÅùÀ ÆIÀ ÆuÀ Æ¢À ÆÅÀ ÆÉÀ ÆÊÀ ÇÀ ÇEÀ ÇuÀ Ç—À Ç›À ÇœÀ ÇåÀ È&À È,À È{À ÈÆÀ ÈùÀ É0À ÉYÀ É]À É^À É¦À ÉñÀ Ê4À Ê:À ÊŠÀ ÊÙÀ Ë(À ËuÀ Ë…À ËÊÀ Ë÷À Ì À Ì$À Ì%À ÌuÀ ÌÃÀ ÌÙÀ ÍÀ Í9À Í=À Í>À ÍaÀ ÍyÀ Í}À Í~À Í«À Í¬À ÍßÀ ÍåÀ ÍúÀ ÎÀ Î2À Î8À ÎVÀ Î¡À ÎìÀ ÏÀ ÏRÀ ÏnÀ ÏrÀ ÏsÀ Ï”À Ï•À ÏÆÀ ÏÌÀ ÏáÀ ÏòÀ ÏÿÀ ĞÀ Ğ0À ĞQÀ ĞUÀ ĞVÀ ĞÀ ĞÀ ĞÅÀ ĞËÀ ĞàÀ ĞùÀ Ñ9À Ñ`À ÑdÀ ÑeÀ Ñ“À Ñ”À ÑÑÀ Ñ×À ÑìÀ ÒÀ ÒÀ Ò1À ÒtÀ Ò’À Ò–À Ò—À ÒÁÀ ÒÂÀ Ó	À Ó(À Ó,À Ó-À Ó[À Ó›À ÓÌÀ ÓíÀ ÓñÀ ÓòÀ ÔÀ Ô?À ÔCÀ ÔDÀ ÔŒÀ Ô¡À Ô²À ÔÌÀ ÔõÀ ÔöÀ ÕEÀ Õ“À Õ·À ÕôÀ ÕõÀ Ö:À ÖÀ Ö¤À ÖªÀ Ö¿À ÖÒÀ ÖØÀ ×À ×,À ×tÀ ×’À ×–À ×—À ×ÁÀ ×ÂÀ ×şÀ ØÀ Ø!À Ø"À Ø]À ØyÀ ØÊÀ ØĞÀ ØÔÀ ØÕÀ ÙÀ ÙÀ ÙHÀ Ù]À ÙtÀ ÙÀ Ù£À Ù°À ÙñÀ ÚÀ ÚÀ ÚÀ Ú]À ÚnÀ Ú{À ÚÀ ÚİÀ ÚŞÀ Û*À ÛvÀ Û³À ÛÙÀ ÛİÀ ÛŞÀ Ü	À Ü
+À Ü=À Ü|À ÜœÀ Ü À Ü¡À ÜÏÀ ÜĞÀ ÜûÀ İÀ İÀ İ À İJÀ İfÀ İjÀ İkÀ İ¶À İéÀ ŞÀ Ş1À Ş5À Ş6À ŞwÀ ŞÀ Ş¡À Ş¢À ŞğÀ ßÀ ßÀ ßUÀ ß‚À ßƒÀ ß½À ßßÀ ßãÀ ßäÀ à0À àZÀ à[À à«À àäÀ áÀ á*À á.À á/À áTÀ á—À áÏÀ áùÀ áıÀ áşÀ âJÀ âhÀ âÀ âÀ âæÀ âøÀ ã%À ã&À ãqÀ ãÀÀ ãçÀ ãëÀ ãìÀ äÀ ä À äIÀ äjÀ änÀ äoÀ äŸÀ ä½À äÁÀ äÂÀ åÀ åPÀ å‘À å’À åÛÀ æÀ æ3À æ[À æ~À æ‚À æƒÀ æÏÀ ç
+À ç'À çQÀ çvÀ çzÀ ç{À çÅÀ è	À è5À è6À èƒÀ èœÀ èÉÀ èÊÀ éÀ é0À é`À éÀ é…À é†À éÏÀ éäÀ êÀ êÀ êTÀ êpÀ ê—À ê¹À ê½À ê¾À ë
+À ëÀ ëAÀ ëYÀ ëqÀ ë¬À ëÈÀ ëóÀ ìÀ ìÀ ìÀ ìdÀ ì¯À ìÂÀ ìõÀ íÀ íÀ íÀ ímÀ íÀ í À íÖÀ íøÀ íüÀ íıÀ îMÀ îjÀ î—À îİÀ îúÀ îşÀ îÿÀ ïLÀ ïcÀ ïœÀ ïÀ ïèÀ ïÿÀ ğÀ ğ-À ğxÀ ğ¦À ğªÀ ğ«À ğÍÀ ğÓÀ ñÀ ñaÀ ñ}À ñÀ ñ‚À ñ¢À ñîÀ òÀ òÀ òÀ òDÀ òEÀ òpÀ òÀ ò”À ò•À òÍÀ òéÀ òíÀ òîÀ óÀ ó3À ó7À ó8À ókÀ óˆÀ óÄÀ óäÀ óèÀ óéÀ ôÀ ô<À ô{À ôÀ ô¢À ô£À ôÎÀ ôîÀ ôòÀ ôóÀ õ+À õ,À õ_À õ©À õÔÀ õìÀ õğÀ õñÀ ö7À öhÀ ö’À ö±À öµÀ ö¶À ÷À ÷=À ÷uÀ ÷¢À ÷¦À ÷§À ÷ïÀ ø À øGÀ øcÀ øgÀ øhÀ ø®À øñÀ ù&À ùPÀ ùTÀ ùUÀ ùoÀ ù¾À ùÛÀ ùßÀ ùàÀ ú0À úiÀ ú¶À úÓÀ ú×À úØÀ úöÀ ûÀ ûÀ û3À ûIÀ û’À ûáÀ ûñÀ üÀ üÀ ü.À ü2À ü3À ü‚À üÂÀ ı
+À ı&À ı*À ı+À ıSÀ ıpÀ ıtÀ ıuÀ ı²À ıĞÀ ıÔÀ ıÕÀ ıÿÀ şÀ ş"À ş#À şoÀ ş§À şÑÀ şïÀ şóÀ şôÀ ÿ!À ÿCÀ ÿGÀ ÿHÀ ÿrÀ ÿsÀ ÿšÀ ÿ¹À ÿ½À ÿ¾À ÿæÀ À À À YÀ ŸÀ £À ¤À áÀÀÀÀBÀZÀ^À_À‹À¬À°À±ÀÖÀğÀôÀõÀ=ÀpÀ˜ÀœÀÀÕÀÀÀÀ.ÀJÀNÀOÀ“ÀÓÀñÀõÀöÀ9ÀlÀ³ÀØÀÜÀİÀÀ%À;ÀTÀgÀµÀİÀáÀâÀùÀÀ5À9À:À‡À®ÀÌÀĞÀÑÀ!ÀbÀ¥À¦ÀñÀ ÀFÀJÀKÀ}ÀÄÀãÀçÀèÀ	5À	xÀ	­À	ÌÀ	ĞÀ	ÑÀ	æÀ
+À
+ À
+$À
+%À
+oÀ
+•À
+³À
+·À
+¸À
+ŞÀ(ÀdÀ•À¾ÀÂÀÃÀÀ<ÀbÀfÀgÀ¶ÀÜÀÀ3À7À8ÀˆÀ²À¸ÀÀVÀ¥ÀñÀ4ÀvÀ‘ÀÄÀåÀéÀêÀ:ÀdÀjÀ·ÀÀWÀ£ÀæÀ(ÀCÀtÀ•À™ÀšÀæÀ-ÀuÀ™ÀµÀùÀÀÀÀnÀ±ÀÆÀ÷ÀÀDÀ_ÀcÀdÀ‹À§À«À¬ÀóÀÀÀÀ>À‡À¯À³À´ÀÀÀÀ2ÀMÀjÀŠÀ¤À¼ÀÔÀğÀôÀõÀÀÀ<À€À¦ÀªÀ«ÀñÀÀÀÀSÀ…À‰ÀŠÀ¼ÀãÀçÀèÀ7À…À³ÀÖÀÚÀÛÀÀHÀLÀMÀ„À…À¹ÀğÀôÀõÀÀVÀ}ÀÀ‚ÀºÀçÀëÀìÀÀ1À5À6ÀxÀµÀîÀ"À&À'ÀpÀ›ÀœÀ×ÀôÀ'ÀvÀ–ÀšÀ›ÀÖÀóÀ 7À fÀ À ‘À ’À àÀ!-À!yÀ!ÃÀ"À"$À"`À"aÀ"¨À"øÀ#EÀ#‘À#ÊÀ$À$/À$|À$˜À$éÀ$íÀ$îÀ%1À%À%ÇÀ%åÀ&À&SÀ&WÀ&XÀ&dÀ&€À&ÇÀ' À'À'À'TÀ'£À'ñÀ(=À({À(®À(²À(³À(ÖÀ(îÀ(òÀ(óÀ)AÀ)ŠÀ)¸À)şÀ*&À*wÀ*¬À*ıÀ+À+MÀ+‹À+ÜÀ+ïÀ,/À,0À,À,ÇÀ-À-\À-‰À-ŠÀ-ØÀ.$À.*À.wÀ.ÁÀ.ÖÀ/À/>À/sÀ/wÀ/xÀ/ÇÀ/êÀ/ğÀ0=À0nÀ0À0ÀÀ0ÄÀ0Æ    UnescapeErrorListenerListener  £F

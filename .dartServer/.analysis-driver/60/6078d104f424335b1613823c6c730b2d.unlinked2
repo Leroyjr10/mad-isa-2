@@ -1,0 +1,604 @@
+€‰pattern	variablesguardnone	logicalOrsharedCaseAbsentsharedCaseHasLabeldifferentFinalityOrType	_severitymaxWith
+maxWithAllsinglePatternsharedCaseScopekeyvaluenodenameequals	notEqualsotherkindparameterType
+returnTypehead
+expressionheads	hasLabelsbodyerrorsflow
+operationsoptionsanalyzeAssignedVariablePattern$analyzeAssignedVariablePatternSchemaanalyzeCastPatternanalyzeCastPatternSchemaanalyzeConstantPatternanalyzeConstantPatternSchemaanalyzeDeclaredVariablePattern$analyzeDeclaredVariablePatternSchemaanalyzeExpressionanalyzeIfCaseElementanalyzeIfCaseStatementanalyzeIfElementanalyzeIfStatementanalyzeIntLiteralanalyzeListPatternanalyzeListPatternSchemaanalyzeLogicalAndPatternanalyzeLogicalAndPatternSchemaanalyzeLogicalOrPatternanalyzeLogicalOrPatternSchemaanalyzeMapPatternanalyzeMapPatternSchemaanalyzeNullCheckOrAssertPattern%analyzeNullCheckOrAssertPatternSchemaanalyzeObjectPatternanalyzeObjectPatternSchemaanalyzePatternAssignmentanalyzePatternForIn!analyzePatternVariableDeclarationanalyzeRecordPatternanalyzeRecordPatternSchemaanalyzeRelationalPatternanalyzeRelationalPatternSchemaanalyzeSwitchExpressionanalyzeSwitchStatement'analyzeUninitializedVariableDeclarationanalyzeWildcardPatternanalyzeWildcardPatternSchemadispatchCollectionElementdispatchExpressiondispatchPatterndispatchPatternSchemadispatchStatement&downwardInferObjectPatternRequiredTypefinishExpressionCasefinishJoinedPatternVariablegetMapPatternEntrygetRestPatternElementPatterngetSwitchExpressionMemberInfogetSwitchStatementMemberInfo#handle_ifCaseStatement_afterPatternhandle_ifElement_conditionEndhandle_ifElement_elseEndhandle_ifElement_thenEndhandle_ifStatement_conditionEndhandle_ifStatement_elseEndhandle_ifStatement_thenEnd handle_logicalOrPattern_afterLhshandleCase_afterCaseHeadshandleCaseHeadhandleDefaulthandleListPatternRestElementhandleMapPatternEntryhandleMapPatternRestElementhandleMergedStatementCasehandleNoCollectionElementhandleNoGuardhandleNoStatementhandleSwitchBeforeAlternativehandleSwitchScrutineeisLegacySwitchExhaustiveisRestPatternElementisVariablePatternresolveObjectPatternPropertyGet resolveRelationalPatternOperatorsetVariableTypevariableTypeFromInitializerType_analyzeIfCommon_analyzeIfElementCommon_checkGuardType_finishJoinedPatternVariables_matchRecordTypeShape#_reportDuplicateRecordPatternFields _structurallyEqualAfterNormTypescaseExpressionTypeMismatch"duplicateAssignmentPatternVariableduplicateRecordPatternFieldduplicateRestPatternemptyMapPattern!inconsistentJoinedPatternVariable matchedTypeIsStrictlyNonNullablematchedTypeIsSubtypeOfRequirednonBooleanCondition#patternForInExpressionIsNotIterable'patternTypeMismatchInIrrefutableContext$refutablePatternInIrrefutableContext)relationalPatternOperandTypeNotAssignable6relationalPatternOperatorReturnTypeNotAssignableToBoolrestPatternInMapswitchCaseCompletesNormallyunnecessaryWildcardPatternassertInErrorRecoverynullSafetyEnabledpatternsEnabledinferenceUpdate3EnabledCaseHeadOrDefaultInfo"JoinedPatternVariableInconsistencyJoinedPatternVariableLocationMapPatternEntryRecordPatternFieldRelationalOperatorKindRelationalOperatorResolutionSwitchExpressionMemberInfoSwitchStatementMemberInfoTypeAnalyzerTypeAnalyzerErrorsTypeAnalyzerErrorsBaseTypeAnalyzerOptionsbanalyzeSwitchExpressionanalyzeSwitchStatementObjectMapStringint	_severityIterablemaxWithotheranalyzeObjectPatternanalyzeRecordPatternanalyzeRecordPatternSchemaSharedTypeStructureSharedTypeViewListboolTypeStructureNodeSharedTypeParameterStructure	Statement
+ExpressionVariablePatternErrorFlowAnalysisTypeAnalyzerOperationsTypeParameterStructureTypeDeclarationTypeTypeDeclarationAssignedVariablePatternResultdispatchPatternanalyzeDeclaredVariablePatternMatchContextflowgetMatchedValueTypeassignedVariableserrors"duplicateAssignmentPatternVariablevariableoriginal	duplicate
+operationsvariableTypeirrefutableContextSharedDynamicTypeStructureSharedInvalidTypeStructureisSubtypeOf'patternTypeMismatchInIrrefutableContextpatterncontextmatchedTyperequiredTypepromoteForPattern	knownTypeassignedVariablePattern'duplicateAssignmentPatternVariableError,patternTypeMismatchInIrrefutableContextErrormatchedValueTypeSharedTypeSchemaViewtypeToSchemapromotedTypeinnerPatternPatternResultmatchFailsIfWrongTypematchedTypeIsSubtypeOfRequiredpushSubpatternwithUnnecessaryWildcardKindpopSubpatternunknownTypeConstantPatternResult$refutablePatternInIrrefutableContextanalyzeExpressionconstantPattern_endpatternsEnabledoptionsswitchScrutineenullSafetyEnabledisAssignableTocaseExpressionTypeMismatchcaseExpression	scrutineecaseExpressionTypescrutineeTypeexpressionType)refutablePatternInIrrefutableContextErrorcaseExpressionTypeMismatchErrorassertInErrorRecoveryDeclaredVariablePatternResultvariableTypeFromInitializerTypepatternVariablePromotionKeysdeclaredVariablePattern
+staticTypeisFinalisVariableFinalisLateisImplicitlyTypedsetVariableTypecomponentVariablesaddassignMatchedPatternVariableSharedDynamicTypeSchemaViewExpressionTypeAnalysisResultdispatchExpressionisNeverprovisionalType
+handleExitresolveShortingnode
+expressionifTrueifFalse	variablesIfCaseStatementResulthandleNoCollectionElementhandleNoGuardifCaseStatement_beginifCaseStatement_afterExpression_finishJoinedPatternVariableslocationsinglePatternguardboolType_checkGuardTypeifCaseStatement_thenBegin_analyzeIfElementCommonmatchedExpressionTypenonBooleanGuardError	guardTypehandleNoStatement#handle_ifCaseStatement_afterPattern_analyzeIfCommon	conditionvoidifStatement_conditionBeginhandle_ifElement_conditionEndifStatement_thenBeginhandle_ifStatement_conditionEndIntTypeAnalysisResultisTypeSchemaSatisfiedtypeintType
+typeSchema
+doubleTypeconvertedToDoubleelementTypeelementsListPatternResultmatchListTypedynamicType	errorTypeobjectQuestionTypelistTypematchMayFailEvenIfCorrectTypelengthisRestPatternElementiduplicateRestPatternmapOrListPatterngetRestPatternElementPatternhandleListPatternRestElementduplicateRestPatternErrorslistTypeSchemaisEmptyelementdispatchPatternSchemamatchIterableTypeSchematypeSchemaGlbUnnecessaryWildcardKindlogicalAndPatternOperandLogicalOrPatternResultmakeRefutablelogicalOrPattern_beginwithPromotionKeysMapEntryentriesentrykeyvaluecontainsKeylogicalOrPattern_afterLhs handle_logicalOrPattern_afterLhscopyPromotionData	sourceKeydestinationKeylogicalOrPattern_endtypeArgumentsMapPatternResultkeyType	valueTypematchMapTypemapTyperestPatternInMapgetMapPatternEntryhandleMapPatternEntryhandleMapPatternRestElementemptyMapPatternemptyMapPatternErrorrestPatternErrorsmapTypeSchemakeyTypeSchemavalueTypeSchemaisAssertNullCheckOrAssertPatternResultnullCheckOrAssertPattern_begin matchedTypeIsStrictlyNonNullablenullCheckOrAssertPattern_end%matchedTypeIsStrictlyNonNullableErrormakeTypeSchemaNullablefieldsObjectPatternResult#_reportDuplicateRecordPatternFields&downwardInferObjectPatternRequiredTyperesolveObjectPatternPropertyGetobjectPatternreceiverTypefieldnamepushPropertySubpatternpropertyMemberunpromotedPropertyTypepopPropertySubpattern!duplicateRecordPatternFieldErrorsPatternAssignmentAnalysisResultpatternAssignment_afterRhs
+isNotEmptypatternAssignment_endpatternSchemaPatternForInResulthasAwaitstreamTypeSchemaiterableTypeSchemamatchStreamTypematchIterableType#patternForInExpressionIsNotIterablepatternForIn_afterExpressionforEach_bodyBegindispatchBodyforEach_endpatternForIn_end(patternForInExpressionIsNotIterableError(PatternVariableDeclarationAnalysisResult+patternVariableDeclaration_afterInitializerpatternVariableDeclaration_endinitializerTypeRecordPatternResult
+recordType
+positionalfillednamedSharedRecordTypeView_matchRecordTypeShaperecordTypeSchema resolveRelationalPatternOperatorRelationalPatternResultparameterTypekindequals	notEqualsmakeNullableequalityRelationalPattern_endnotEqual nonEqualityRelationalPattern_end)relationalPatternOperandTypeNotAssignableoperandType
+returnType6relationalPatternOperatorReturnTypeNotAssignableToBool*operatorReturnTypeNotAssignableToBoolErrorargumentTypeNotAssignableErrorSwitchExpressionResulthandleSwitchScrutineeswitchStatement_expressionEnd	neverTypegreatestClosuregetSwitchExpressionMemberInfo!switchStatement_beginAlternatives switchStatement_beginAlternativehandleSwitchBeforeAlternative	caseIndexsubIndexheadhandleCaseHeadhandleDefaultswitchStatement_endAlternativeswitchStatement_endAlternatives	hasLabelsswitchStatement_afterCaselubfinishExpressionCaseinferenceUpdate3EnabledswitchStatement_endnonBooleanGuardErrors
+guardTypes!SwitchStatementTypeAnalysisResultgetSwitchStatementMemberInfoheads	headIndexPatternVariableInfosharedCaseScopehandleCase_afterCaseHeadsvaluesbodydispatchStatement	statementswitchCaseCompletesNormallyhandleMergedStatementCaseisTerminatingisAlwaysExhaustiveTypeisLegacySwitchExhaustive
+hasDefaultisExhaustivelastCaseTerminates requiresExhaustivenessValidation!switchCaseCompletesNormallyErrorsdeclareinitializedWildcardPatternResultdeclaredTypeunnecessaryWildcardKindunnecessaryWildcardPatternanalyzeIfElementanalyzeIfStatementanalyzeIfCaseStatementhandle_ifStatement_thenEndifStatement_endifStatement_elseBeginhandle_ifStatement_elseEndanalyzeIfCaseElementdispatchCollectionElementhandle_ifElement_thenEndhandle_ifElement_elseEndnonBooleanConditionkeysvariableName	identical	component _structurallyEqualAfterNormTypes!inconsistentJoinedPatternVariablefinishJoinedPatternVariableinconsistencynonedifferentFinalityOrTypeSharedNamedTypeView
+namedTypesIteratorpositionalTypesiteratormoveNextcurrentduplicateRecordPatternFieldobjectOrRecordPattern	normalizeunwrapTypeViewisStructurallyEqualToTypeAnalyzerErrorsBasevÑ¬×Î!l•šù    €Ù   #../flow_analysis/flow_analysis.dart     ../types/shared_type.dart  +   type_analysis_result.dart  O   type_analyzer_operations.dartÀ À• À³õŠÙ M€›€×€Ø*NvwÈ‚‚'‚+‚i‚³‚Òƒ ƒ7ƒ8ƒ…ƒÏ„„/„X„Y„¥„Æ„á„â„ü……4…D…J…L…M…†…°…È…Ó…Ô††$†%†c†z†{†¶†Ï†Ğ‡‡T‡r‡s‡Š‡‹‡Ç‡Èˆˆ:ˆhˆnˆ¥ˆ©ˆªˆï‰ ‰Y‰_‰•‰Ô‰úŠ ŠŠŠŠŠYŠ~Š²ŠÃŠÄ‹‹‹!‹"‹m‹…‹œ‹‹±‹È‹á‹ç‹é‹êŒ9ŒeŒ´ŒËŒÏU£ÃÖ× 6OPg—²¸º»2JTUmz{¹ÂÄÅòV{°âã‘‘‘=‘[‘a‘c‘d‘µ‘é‘í’+’z’™’Ø“““K“j“k“¹“»“¼””@”D”‚”Ï••3•9•ˆ•É–––[–s–t–Å——`—t—’—“—á˜/˜y˜Å™™1™Z™[™x™”™®™Í™î™ğ™ñš?ššÊšÎ››k›¼œœ[œ©œÚœŞ/}Ä!%tÀŸŸ[Ÿ¦ŸëŸï @ ‘ Ş¡,¡w¡Ç¡Ó¡×¢'¢u¢Å££)£-£y£À¤¤¤X¤|¤€¤Ê¥¥h¥¶¦¦T¦¤¦¸¦¼¦ş§M§g§¶¨¨Q¨l¨p¨»©©Z©m©©¿©Ø©ôªª.ªHªSª£ªËªñ«-«n«o«¡«×¬¬¬V¬r¬¼¬ø¬ù­1­T­U­Ÿ­ì®®
+®[®i®o®©®¯®å¯$¯*¯D¯z¯ ¯ñ°°$°<°[°¬°à±+±P±‡±¥±Ñ±à²²I²g²…² ²«²³²¹²º²ó³³Y³€³Ğ´	´/´j´¥´ğµ%µ_µ|µ§µÔ¶¶¶)¶r¶¶¶ä··J·€·º·ç·ë·ì¸=¸z¸Æ¸æ¹¹R¹S¹š¹Ç¹Íººº@ºtº©ºŞºï»»0»i»p»Á»İ¼¼%¼L¼¼Å¼ò½½3½W½`½f½²½ÿ¾M¾¾é¾ö¿¿k¿ƒ¿¿ß¿ã¿äÀ @À @À @7À @{À @™À @šÀ @àÀ A*À AyÀ AÀ A¹À A¿À BÀ B9À B?À BhÀ B®À BûÀ CÀ C&À C7À CVÀ C§À C¸À CóÀ D)À DOÀ DÀ D¸À DóÀ DùÀ E?À EÀ E¸À EêÀ FÀ F2À F^À F‚À F¿À FäÀ G À GIÀ GÀ GÛÀ GóÀ HBÀ HlÀ H–À HÈÀ H÷À I,À I6À I>À IDÀ IjÀ I’À IÅÀ IüÀ JFÀ JsÀ JwÀ JxÀ J¯À JµÀ JÏÀ KÀ KeÀ K°À K÷À LÀ L>À LBÀ LCÀ L‘À LÙÀ M)À MqÀ M¾À MİÀ MãÀ NÀ N#À NoÀ N¹À N¿À NÙÀ OÀ O5À O€À O–À O§À O¹À OĞÀ OéÀ PÀ P À PqÀ P À PëÀ Q&À Q_À Q…À QÀÀ QûÀ R<À RqÀ R«À RÈÀ RóÀ S À SIÀ SOÀ SkÀ SªÀ SöÀ TBÀ TyÀ T¯À TÓÀ UÀ UBÀ UÀ U´À UàÀ VÀ VRÀ VmÀ V À VËÀ WÀ WOÀ W}À WÀ WÓÀ XÀ X:À X>À X?À X‰À XÒÀ XôÀ XúÀ YÀ Y`À Y•À YµÀ YÖÀ ZÀ ZÀ ZÀ ZTÀ ZŸÀ Z¥À ZÎÀ [À [FÀ [WÀ [—À [¾À [ÄÀ [ıÀ \'À \BÀ \xÀ \‘À \—À \¼À \ÀÀ \ÁÀ \ñÀ ] À ]ZÀ ]`À ]­À ]øÀ ^?À ^EÀ ^•À ^äÀ _.À _4À _…À _®À _´À `À `MÀ `•À `âÀ aÀ a\À atÀ a˜À a¶À aäÀ bÀ bÀ b:À bXÀ b_À bpÀ b’À bÆÀ cÀ cLÀ cgÀ c À cØÀ dÀ d À dqÀ d†À dÀ dÎÀ eÀ eÀ e*À e1À eUÀ exÀ e½À eıÀ fÀ fLÀ feÀ fŠÀ fÊÀ g
+À gÀ g5À g;À gfÀ g‘À gÎÀ gôÀ h$À hXÀ hwÀ h{À h|À hÌÀ iÀ iÀ i[À i¦À iíÀ ióÀ jDÀ jmÀ jsÀ jÀÀ kÀ k]À k§À k¾À lÀ lÀ l3À lHÀ l_À luÀ lÀ l²À l¸À lÉÀ lëÀ mÀ m^À m¥À mÀÀ mùÀ n1À ndÀ nyÀ nÊÀ nßÀ n÷À o'À okÀ otÀ oƒÀ oŠÀ o‹À o®À o¿À oÙÀ oıÀ p:À pAÀ pBÀ pwÀ p›À p¼À pêÀ qÀ q(À qhÀ q¨À qµÀ qÓÀ qÙÀ rÀ r/À r\À r‚À r²À ræÀ sÀ s	À s
+À sUÀ sÀ s‡À sÓÀ t!À tKÀ tQÀ tÀ tìÀ u!À uDÀ u^À uvÀ u™À u³À uÏÀ uíÀ uôÀ vÀ v,À v|À v¥À vÊÀ vûÀ w8À w<À w=À wÀ w«À w±À wÿÀ xMÀ xwÀ x}À xËÀ yÀ yRÀ y’À yÀÀ yÑÀ yøÀ zHÀ zsÀ z˜À zÉÀ zöÀ zúÀ zûÀ {>À {DÀ {^À {˜À {ÌÀ |
+À |GÀ |qÀ |¯À |ØÀ }À }SÀ }ŒÀ }À }‘À }àÀ ~,À ~GÀ ~MÀ ~À ~µÀ ~»À ~õÀ ~ûÀ ?À }À ÊÀ âÀ õÀ €	À €<À €cÀ €´À €áÀ  À À ,À cÀ ™À ¾À ãÀ ‚&À ‚RÀ ‚•À ‚¿À ‚ÎÀ ƒÀ ƒ	À ƒÀ ƒ`À ƒ|À ƒ£À ƒÄÀ ƒëÀ „6À „GÀ „fÀ „—À „ÇÀ „éÀ …À …?À …À …³À …ŞÀ …şÀ †À †À †<À †À †£À †ñÀ ‡'À ‡BÀ ‡ˆÀ ‡¨À ‡²À ‡çÀ ‡öÀ ˆÀ ˆkÀ ˆ‰À ˆ‘À ˆ—À ˆÍÀ ‰À ‰AÀ ‰gÀ ‰­À ‰âÀ ŠÀ Š9À ŠdÀ Š‘À Š¼À ŠÂÀ ŠäÀ ‹À ‹HÀ ‹~À ‹¸À ‹åÀ ‹éÀ ‹êÀ Œ8À ŒƒÀ Œ–À ŒœÀ Œ¶À Œ÷À 0À RÀ YÀ xÀ ÆÀ ÌÀ ÍÀ éÀ )À /À 0À eÀ ŠÀ ÀÀ ëÀ 0À RÀ ‘À ÂÀ À À %À YÀ aÀ €À ¢À ÄÀ ÕÀ ‘À ‘'À ‘/À ‘5À ‘`À ‘’À ‘–À ‘—À ‘æÀ ’)À ’/À ’iÀ ’oÀ ’¨À ’áÀ “.À “FÀ “YÀ “mÀ “}À “À “àÀ “ñÀ ”À ”1À ”kÀ ”tÀ ”À ”†À ”£À ”¸À ”ãÀ •À •&À •1À •8À •dÀ •¦À •ªÀ •«À •úÀ –/À –5À –OÀ –•À –±À –ÖÀ —À —À —À —jÀ —­À —³À ˜À ˜
+À ˜DÀ ˜JÀ ˜ƒÀ ˜ËÀ ™À ™0À ™CÀ ™WÀ ™gÀ ™yÀ ™ÊÀ šÀ š;À šaÀ š“À šÊÀ ›À ›%À ›NÀ ›TÀ ›eÀ ›ˆÀ ›µÀ ›ÊÀ ›ØÀ œÀ œ6À œAÀ œHÀ œeÀ œ³À œËÀ À 7À ]À ¬À õÀ ûÀ !À MÀ {À À À ÏÀ ıÀ ŸÀ ŸÀ Ÿ;À ŸÀ Ÿ¨À ŸÓÀ  À  <À  ‹À  ÙÀ ¡	À ¡VÀ ¡¡À ¡ÚÀ ¢
+À ¢[À ¢¬À ¢»À ¢öÀ £À £eÀ £mÀ £sÀ £ÀÀ ¤À ¤"À ¤CÀ ¤jÀ ¤À ¤ÔÀ ¥À ¥À ¥À ¥TÀ ¥À ¥•À ¥¯À ¥ôÀ ¦À ¦WÀ ¦£À ¦òÀ §À §9À §=À §>À §‹À §×À §òÀ §øÀ ¨HÀ ¨_À ¨eÀ ¨ŸÀ ¨¥À ¨óÀ ©/À ©zÀ ©À ©¡À ©µÀ ©ÅÀ ©òÀ ª À ª7À ªYÀ ª`À ª±À ªÜÀ «	À «<À «]À «„À «¯À «ãÀ «ğÀ ¬1À ¬TÀ ¬}À ¬ªÀ ¬àÀ ­#À ­MÀ ­yÀ ­¥À ­èÀ ®À ®:À ®fÀ ®uÀ ®¦À ®ÙÀ ¯À ¯À ¯À ¯XÀ ¯pÀ ¯ŒÀ ¯“À ¯¯À ¯ÖÀ ¯÷À °%À °6À °7À °_À °À °±À °ÜÀ ±À ±GÀ ±OÀ ±UÀ ±VÀ ±†À ±¨À ±ùÀ ²À ²DÀ ²yÀ ²¡À ²ºÀ ²ïÀ ³À ³À ³HÀ ³fÀ ³uÀ ³¤À ³éÀ ´À ´BÀ ´]À ´”À ´¬À ´¹À ´ÙÀ ´ãÀ µÀ µÀ µ%À µeÀ µ À µÙÀ µÿÀ ¶EÀ ¶zÀ ¶´À ¶ËÀ ¶ğÀ ·À ·;À ·DÀ ·JÀ ·kÀ ·‡À ·ËÀ ·ÑÀ ·òÀ ¸À ¸LÀ ¸†À ¸ºÀ ¸èÀ ¹À ¹À ¹À ¹eÀ ¹±À ¹ÄÀ ¹ÊÀ ¹äÀ º$À º4À ºaÀ ºÀ º¦À ºÈÀ ºÏÀ ºğÀ »)À »QÀ »}À »‡À »À »À »ÂÀ »çÀ ¼8À ¼SÀ ¼À ¼ÀÀ ¼áÀ ½À ½À ½cÀ ½mÀ ½uÀ ½{À ½ À ½ÍÀ ¾	À ¾À ¾À ¾À ¾`À ¾ªÀ ¾çÀ ¾íÀ ¿5À ¿LÀ ¿RÀ ¿ŒÀ ¿’À ¿ÅÀ ¿üÀ À#À ÀtÀ ÀÀ À§À À¿À ÀßÀ ÁÀ ÁVÀ ÁgÀ ÁÀ ÁÏÀ Â
+À Â[À ÂœÀ ÂÏÀ ÃÀ Ã8À ÃsÀ Ã“À Ã¼À ÃïÀ ÄÀ ÄPÀ ÄgÀ ÄÀ Ä—À ÄÀ Ä²À ÄãÀ Ä÷À ÄşÀ ÅÀ Å?À Å@À ÅoÀ Å¢À ÅÙÀ ÆÀ Æ;À ÆhÀ ÆlÀ ÆmÀ ÆµÀ ÇÀ Ç3À Ç9À ÇSÀ Ç À Ç¼À ÇŞÀ ÇòÀ È
+À ÈRÀ È_À È¨À ÈöÀ ÉGÀ ÉmÀ É’À É˜À ÉœÀ ÉÀ ÉëÀ ÊÀ ÊÀ Ê`À Ê}À ÊƒÀ Ê½À ÊÃÀ ËÀ ËGÀ Ë’À Ë¨À Ë¹À ËÍÀ Ì
+À ÌÀ ÌbÀ Ì›À ÌÖÀ Ì×À ÍÀ Í8À Í]À ÍrÀ ÍyÀ Í•À ÍÖÀ Í×À Î!À ÎIÀ ÎÀ ÎÆÀ ÎüÀ Ï(À Ï^À ÏdÀ ÏeÀ Ï À ÏÙÀ ÏÿÀ ĞEÀ ĞzÀ Ğ´À ĞËÀ ĞğÀ ÑÀ Ñ;À ÑDÀ ÑJÀ ÑKÀ Ñ\À ÑšÀ Ñ¦À ÑÆÀ ÒÀ Ò(À ÒSÀ ÒtÀ ÒœÀ Ò¶À ÒÃÀ ÓÀ ÓdÀ Ó©À Ó×À ÔÀ Ô9À Ô„À ÔªÀ ÔàÀ ÔûÀ ÕÀ ÕÀ ÕMÀ ÕdÀ ÕmÀ Õ‘À Õ—À ÕËÀ ÕÌÀ ÕğÀ ÖÀ ÖbÀ Ö˜À ÖÒÀ ÖÿÀ ×À ×À ×NÀ ×™À ×ŸÀ ×¹À ×ûÀ Ø'À ØQÀ ØUÀ ØVÀ Ø¡À Ø§À ØôÀ Ù*À Ù0À ÙbÀ Ù­À ÙçÀ ÙøÀ Ú0À ÚXÀ Ú„À Ú³À ÚÎÀ ÛÀ Û:À ÛrÀ Û‡À ÛØÀ ÛíÀ ÜÀ Ü'À ÜYÀ Ü‰À ÜÍÀ ÜÖÀ ÜåÀ ÜìÀ İÀ İeÀ İ‹À İ±À İ·À İÙÀ İıÀ Ş<À Ş`À ŞuÀ Ş|À Ş€À ŞÀ Ş¹À Ş¿À ŞĞÀ ßÀ ßÀ ß#À ß\À ßbÀ ß”À ßšÀ ßêÀ ßğÀ à>À à}À à¾À àÖÀ àòÀ áÀ á4À á_À áfÀ áwÀ á³À áÛÀ â#À â\À â˜À âËÀ ãÀ ã#À ã$À ãYÀ ã“À ãÈÀ ä À äÀ äYÀ ä‡À äÈÀ äôÀ åÀ å6À ånÀ å„À å¦À åĞÀ åÛÀ æÀ æÀ æÀ æIÀ æJÀ æƒÀ æ»À æĞÀ ç!À ç6À çNÀ çpÀ ç À çäÀ çíÀ çüÀ èÀ è'À è(À èJÀ è^À èvÀ è“À è”À è·À èÙÀ éÀ é3À éjÀ énÀ éoÀ é¬À éğÀ éöÀ êDÀ ê“À ê¾À êÄÀ ëÀ ëVÀ ë\À ëÀ ëÈÀ ëñÀ ì/À ìTÀ ìeÀ ìÀ ìÅÀ ìùÀ í0À íKÀ íÀ í¨À íáÀ îÀ î.À îÀ î”À î®À îĞÀ ï À ïDÀ ïMÀ ï\À ïcÀ ï†À ïÄÀ ğÀ ğ/À ğSÀ ğŒÀ ğÕÀ ğÙÀ ğÚÀ ñ'À ñIÀ ñOÀ ñœÀ ñ¹À ñ¿À ñùÀ ñÿÀ òAÀ òƒÀ òÎÀ òäÀ òõÀ ó	À óFÀ óMÀ óÀ óèÀ ô7À ô8À ôqÀ ô¬À ô­À ôøÀ õ3À õ[À õrÀ õ¥À õ¼À õÅÀ õüÀ ö"À öCÀ ö]À ö˜À öÖÀ ÷À ÷SÀ ÷[À ÷wÀ ÷}À ÷~À ÷ÃÀ ÷óÀ øÀ ø"À ø(À ø)À øIÀ ørÀ øÁÀ øïÀ ù*À ùKÀ ùeÀ ùŒÀ ùÊÀ ú	À ú-À ú^À úiÀ úqÀ úwÀ ú¿À úâÀ ûÀ û.À û7À û\À ûcÀ ûÀ ûÀÀ ûÁÀ ûÒÀ üÀ üMÀ üˆÀ ü¨À üÜÀ ıÀ ı9À ıCÀ ıRÀ ı‰À ı‘À ıÒÀ ş À şAÀ şmÀ şzÀ ş¯À şµÀ şéÀ şêÀ ÿ%À ÿ^À ÿ„À ÿÊÀ ÿÿÀ 9À PÀ uÀ œÀ ÀÀ ÉÀ ÏÀ ĞÀÀmÀ‰À°ÀÕÀüÀ ÀDÀ’ÀÈÀÀ/À3À4ÀiÀoÀ‰ÀÌÀ	ÀÀOÀ“ÀÑÀÀ7ÀXÀrÀ˜À§ÀÊÀÒÀØÀ&À*À+ÀsÀÂÀÒÀØÀ#ÀIÀOÀœÀÅÀËÀÀÀ4À~ÀËÀãÀöÀ	
+À	&À	wÀ	ˆÀ	¾À	ùÀ
+À
+QÀ
+ˆÀ
+ÃÀ
+ÉÀÀGÀ“ÀÃÀğÀ À1À8ÀgÀ¥À«ÀîÀÿÀÀBÀyÀÀÎÀÀEÀRÀÀ‡À¢ÀÍÀÀ ÀCÀ‡À°ÀîÀÀ+À\ÀgÀoÀ•ÀÌÀÀLÀeÀÀ›À£À©ÀÑÀóÀ&À]À‘ÀÉÀÀ>ÀBÀCÀ|À‚ÀœÀåÀ6ÀÀÈÀìÀÀÀÀ^ÀdÀ°ÀèÀîÀ:ÀQÀ™À°ÀÌÀàÀÀ%À&ÀvÀÃÀÓÀÚÀ!ÀTÀ’À­ÀØÀ!À"ÀnÀšÀÓÀÀÀCÀPÀÀÈÀÀ0ÀcÀ‹À×ÀÀ,À_À«ÀßÀÀBÀŠÀ»ÀÖÀõÀ4ÀrÀÀÅÀÿÀÀGÀ}ÀÇÀÖÀëÀøÀ !À HÀ hÀ ’À ÕÀ âÀ! À!IÀ!rÀ!ŒÀ!ÕÀ"À"hÀ"˜À"ÈÀ#À#À#jÀ#}À#¡À#íÀ#ùÀ$4À$EÀ$À$‰À$ÁÀ%À%DÀ%oÀ%­À%õÀ&À&)À&SÀ&œÀ&µÀ&ÇÀ&ØÀ&ıÀ'À'.À'gÀ'oÀ'»À'îÀ(À(À(IÀ(tÀ(ŒÀ(™À(æÀ)
+À)"À)/À)]À)eÀ)}À)…À)‹À)ÁÀ)åÀ*À*&À*\À*}À*À*‚À*ÊÀ*ĞÀ+À+aÀ+›À+¹À+ÿÀ,À,BÀ,€À,›À,ÅÀ-À-*À-NÀ-†À-¼À-ÿÀ.@À.€À.°À.ğÀ/À/]À/£À/éÀ0À0LÀ0À0«À0ÑÀ1À1.À1fÀ1À1 À1ßÀ2À28À2pÀ2ªÀ2ÈÀ2òÀ3(À3rÀ3À3–À3£À3ÌÀ3èÀ4À42À4uÀ4‚À4ÆÀ4úÀ5À57À5€À5ÆÀ6À6_À6À6İÀ7À7À7YÀ7›À7®À7ÚÀ7æÀ81À8BÀ8_À8©À8³À8õÀ9À9bÀ9jÀ9ªÀ9ĞÀ:
+À:?À:oÀ:­À:ãÀ;
+À;À;QÀ;À;ĞÀ;ÛÀ;ãÀ<'À<rÀ<¨À<İÀ=À=À=VÀ=À=ËÀ=ñÀ>À>>À>_À>¦À>òÀ>úÀ? À?dÀ?ªÀ?°À?îÀ@À@0À@FÀ@aÀ@‘À@»À@äÀA/ÀA<ÀA€ÀA°ÀA¶ÀAâÀBÀB2ÀBTÀB‚ÀBÌÀBğÀC<ÀCpÀCÀC•ÀC™ÀCšÀCàÀC÷ÀCıÀDLÀD™ÀDÎÀDÔÀDîÀDôÀE%ÀEnÀE¿ÀEàÀFÀFAÀFnÀF¬ÀFÅÀFÉÀFÊÀGÀGÀG[ÀGaÀG›ÀG¡ÀG»ÀHÀH7ÀHlÀH}ÀH˜ÀHÒÀHÙÀI*ÀIeÀIÀIÜÀJ$ÀJ[ÀJ—ÀJ°ÀJ×ÀK ÀK&ÀK1ÀK9ÀK?ÀK@ÀK[ÀK{ÀK¬ÀKïÀKüÀLÀL!ÀL"ÀLYÀL‚ÀLÁÀLêÀMÀM(ÀM1ÀM7ÀM]ÀM“ÀMÍÀMúÀMşÀMÿÀNMÀNzÀN€ÀNšÀNßÀOÀO ÀO@ÀOaÀO’ÀO–ÀO—ÀOİÀP)ÀPdÀPjÀP¸ÀP¾ÀPîÀQ/ÀQ0ÀQvÀQ¸ÀQçÀQíÀR(ÀRIÀROÀRxÀRºÀRşÀRÿÀSPÀSVÀS£ÀSòÀT:ÀT@ÀTfÀT–ÀTãÀTûÀUÀU#ÀU$ÀUsÀU„ÀUŠÀU¤ÀUïÀUğÀV6ÀV}ÀV«ÀV±ÀVğÀWÀWÀW>ÀWmÀWnÀW½ÀXÀX>ÀX\ÀXbÀXcÀX“ÀX™ÀXêÀY%ÀY+ÀYxÀYµÀY¶ÀYÚÀYóÀZ(ÀZgÀZ‚ÀZ³ÀZ¹ÀZºÀZõÀ[?À[@À[‰À[½À[¾À\À\NÀ\TÀ\¢À\îÀ]7À]=À]bÀ]›À]ÜÀ]İÀ^-À^nÀ^tÀ^ÂÀ_À_ZÀ_`À_„À_ÇÀ`
+À`À`KÀ`”À`•À`ÔÀaÀaÀaKÀa‡ÀaˆÀaËÀbÀbÀbHÀb‚ÀbƒÀbÊÀcÀcÀcZÀc¡Àc¢ÀcñÀd*Àd+ÀdsÀdyÀdÉÀdñÀd÷Àe>Àe`Àe¤Àe¥ÀeõÀfÀfÀfYÀfªÀfÂÀfÈÀgÀg/ÀggÀghÀg˜ÀgÀgæÀhÀhNÀhTÀh{Àh‘Àh¢Àh¾ÀhÙÀhßÀhàÀiÀi$ÀiJÀi”Ài•ÀiÔÀiÚÀj
+ÀjMÀj{Àj|Àj¹Àj¿ÀjïÀk8Àk9ÀknÀktÀkÀÀkèÀkîÀl=ÀlŒÀlÜÀm,Àm2Àm}Àm”ÀmÅÀnÀnÀnPÀnÀnçÀníÀoÀoJÀoKÀošÀoéÀp/Àp5Àp…ÀpÁÀpÇÀpğÀq Àq!ÀqmÀq¹ÀqıÀrÀr+ÀrUÀrVÀr˜ÀrÀræÀs(ÀsXÀsˆÀsÀÀsÁÀtÀt^ÀtnÀttÀt±Àt·ÀuÀu!Àu'ÀuAÀuƒÀu„ÀuÓÀv Àv&ÀvnÀv¨ÀvÉÀw	Àw
+ÀwSÀw{Àw|Àw³ÀwÛÀwÜÀx)ÀxxÀx¹ÀyÀy*ÀycÀy™ÀyŸÀy ÀyğÀz"Àz(ÀzvÀzÁÀzÓÀ{$À{iÀ{jÀ{¹À|	À|%À|tÀ|uÀ|ÆÀ}À}BÀ}mÀ}nÀ}¬À}ÌÀ}ÒÀ~À~dÀ~uÀ~”À~ÂÀ~ãÀ~şÀÀ@ÀMÀqÀ“ÀµÀæÀìÀ€ À€$À€%À€aÀ€À€…À€»À€İÀ€ıÀ=ÀNÀ~ÀªÀÓÀîÀ‚À‚8À‚EÀ‚iÀ‚œÀ‚¾À‚íÀ‚óÀƒ7Àƒ;Àƒ<ÀƒVÀƒ™ÀƒêÀ„8À„‡À„šÀ„ÛÀ…À…À…-À…1À…2À…XÀ…}À…±À…æÀ†À†"À†2À†}À†±À†ùÀ‡À‡À‡À‡nÀ‡•À‡»À‡ïÀˆ9ÀˆTÀˆ‹Àˆ¬Àˆ×À‰À‰4À‰]À‰gÀ‰À‰ÍÀŠÀŠ+ÀŠWÀŠ‰ÀŠ¤ÀŠµÀŠàÀ‹
+À‹;À‹qÀ‹–À‹½À‹ÉÀ‹öÀŒ/ÀŒWÀŒ~ÀŒŠÀŒ®ÀŒ÷ÀÀOÀŠÀ–À À¨ÀÆÀíÀÀ?ÀxÀªÀæÀ6ÀkÀªÀïÀùÀÀÀÀÀUÀœÀ¼ÀúÀ‘.À‘cÀ‘iÀ‘¯À‘íÀ’À’7À’=À’>À’sÀ’‹À’ÌÀ’úÀ“8À“hÀ“‰À“£À“ÏÀ“ğÀ”À”À”'À”6À”dÀ”{À”…À”µÀ”½À”ÚÀ”àÀ•	À•À•"À•SÀ•fÀ•lÀ•mÀ•™À•¬À•°À•±À•éÀ–!À–jÀ–À–ÒÀ— À—;À—\À—vÀ—¿À—ßÀ˜(À˜TÀ˜lÀ˜ŒÀ˜ªÀ˜·À˜ÈÀ˜íÀ˜÷À˜ÿÀ™À™À™"À™#À™pÀ™À™äÀš+Àš|Àš€Àš‚ÀšƒÀšÔÀ›À›7À›PÀ›lÀ›‰À›¦À›¿À›ÙÀœÀœVÀœÀœ´ÀœÚÀÀ'ÀOÀxÀyÀ´ÀºÀúÀ'ÀGÀfÀ†ÀŒÀÀÉÀïÀŸÀŸ5ÀŸnÀŸ¨ÀŸ®ÀŸ¯ÀŸùÀ À ?À [À xÀ ~À À µÀ »À ßÀ ùÀ¡À¡À¡À¡kÀ¡¶À¡ØÀ¢À¢#À¢DÀ¢JÀ¢KÀ¢šÀ¢èÀ£À£2À£QÀ£WÀ£XÀ£¡À£ÔÀ£üÀ¤À¤9À¤YÀ¤_À¤`À¤¬À¤åÀ¤æÀ¥3À¥tÀ¥zÀ¥¹À¥çÀ¥ÿÀ¦#À¦EÀ¦KÀ¦LÀ¦šÀ¦ÔÀ¦ÚÀ§+À§rÀ§¾À§ÊÀ§ûÀ¨À¨9À¨ZÀ¨~À¨À¨ĞÀ¨ÖÀ©%À©hÀ©nÀ©®À©ÜÀªÀªÀªcÀª²ÀªæÀ«À«#À«DÀ«JÀ«KÀ«–À«²À«óÀ¬À¬/À¬5À¬6À¬qÀ¬wÀ¬¸À­À­À­SÀ­œÀ­«À­±À®À®8À®]À®—À®˜À®äÀ¯0À¯zÀ¯À¯¼À¯çÀ¯íÀ¯ïÀ¯ğÀ°>À°yÀ°¡À°íÀ±=À±À±ÚÀ±óÀ±ùÀ²BÀ²bÀ²dÀ²eÀ²›À²ŸÀ²İÀ²ùÀ³À³À³8À³9À³_À³`À³wÀ³ŸÀ³ÄÀ³óÀ³õ    €Ø      *   N     	wƒÔ‚o‚o€ñ/// Information supplied by the client to [TypeAnalyzer.analyzeSwitchExpression]
+/// or [TypeAnalyzer.analyzeSwitchStatement] about a single case head or
+/// `default` clause.
+///
+/// The client is free to `implement` or `extend` this class.‚…‚…‚…‚š‚š‚š‚·‚·‚·„äe„ä „ä„ù  … ……  ……*…)  …8
+…>…=   ‚Ôaƒ.ƒ.K/// For a `case` clause, the case pattern.  For a `default` clause, `null`. ƒ:„M„M€î/// The pattern variables declared in [pattern]. Some of them are joins of
+/// individual pattern variable declarations. We don't know their types
+/// until we do type analysis. So, some of these variables might become
+/// not consistent. „[€„„Ú„Úh/// For a `case` clause that has a guard clause, the expression following
+/// `when`.  Otherwise `null`.    ‹"€Æ‹(‹( ‹8‹8‹8‹S‹S‹S‹ŸG‹Ÿ ‹Ÿ‹®  ‹µ‹Ä‹Ã  ‹Ì‹Û‹Ú   ‹o‹€‹€  ‹‡‹•‹•     ‹ê‚Ï"/// Information supplied by the client to [TypeAnalyzer.analyzeObjectPattern],
+/// [TypeAnalyzer.analyzeRecordPattern], or
+/// [TypeAnalyzer.analyzeRecordPatternSchema] about a single field in a record
+/// or object pattern.
+///
+/// The client is free to `implement` or `extend` this class.&&&;;;ReR Rd  kzy  ƒ’‘  ›ª©   W}ĞĞi/// The client specific node from which this object was created.  It can be
+/// used for error reporting. Ù[00F/// If not `null` then the field is named, otherwise it is positional. 8FF     Åøø,/// Information about a relational operator.8å{å å‘  ‘‘‘  ‘ ‘/‘.  ‘A‘P‘O   X!uu  }1¡¡  ².ÖÖ     ‘d‚V’1’1€Æ/// Information supplied by the client to [TypeAnalyzer.analyzeSwitchExpression]
+/// about an individual `case` or `default` clause.
+///
+/// The client is free to `implement` or `extend` this class.’L’L’L’a’a’a’~’~’~“mK“m “m“‡  “‰“˜“—  ““¬“«   ’›{““</// The [CaseHeadOrDefaultInfo] associated with this clause. “M“^“^//// The body of the `case` or `default` clause.    “¼†3”ˆ”ˆ€Å/// Information supplied by the client to [TypeAnalyzer.analyzeSwitchStatement]
+/// about an individual `case` or `default` clause.
+///
+/// The client is free to `implement` or `extend` this class.”¢”¢”¢”·”·”·”Ó”Ó”Ó”ì”ì”ì™]€™] ™]™v  ™™™  ™š™©™¨  ™´™Ã™Â  ™Ó™â™á   •	–	–	€¹/// The list of case heads for this case.
+///
+/// The reason this is a list rather than a single head is because the front
+/// end merges together cases that share a body at parse time. –^–h–hG/// Is `true` if the group of `case` and `default` clauses has a label. –v—Œ—Œ€÷/// The statements following this `case` or `default` clause.  If this list is
+/// empty, and this is not the last `case` or `default` clause, this clause
+/// will be considered to share a body with the `case` or `default` clause
+/// that follows. —•Ã™O™O‘/// The merged set of pattern variables from [heads]. If there is more than
+/// one element in [heads], these variables are joins of individual pattern
+/// variable declarations. Some of these variables might be already not
+/// consistent, because they are present not in every head. We don't know
+/// their types until we do type analysis. So, some of these variables
+/// might become not consistent.    Àšƒ•kÀ›#À›#€/// Interface used by the shared [TypeAnalyzer] logic to report error conditions
+/// up to the client during the "visit" phase of type analysis.À›;À›;À›;À›TÀ›TÀ›TÀ›pÀ›pÀ›pÀ›À›À›À›ªÀ›ªÀ›ªÀ›ÃÀ›ÃÀ›ÃÀ›İÀ›İÀ›İ   Àœ
+mÀœ˜Àœ˜€ƒ/// Called if pattern support is disabled and a case constant's static type
+/// doesn't properly match the scrutinee's static type. Àœ»ÀœĞÀœÏ  Àœà"ÀœõÀœô  À
+ÀÀ  À- À<À;  ÀUÀdÀc   À{ÀÀz/// Called for variable that is assigned more than once.
+///
+/// Returns an error object that is passed on the the caller. À+À>À=  ÀKÀ]À\  ÀjÀ|À{   ÀÀÑÀÑ9/// Called for a pair of named fields have the same name. Àó&ÀŸÀŸ  ÀŸÀŸ0ÀŸ/  ÀŸ93ÀŸeÀŸd  ÀŸr4ÀŸÀŸ   ÀŸ±€ÌÀ À G/// Called for a duplicate rest pattern found in a list or map pattern. À !À .À -  À CÀ RÀ Q  À _À nÀ m   À €›À çÀ çY/// Called if a map pattern does not have elements.
+///
+/// [pattern] is the map pattern. À ıÀ¡À¡   À¡ )À¡ßÀ¡ß€³/// Called when both branches have variables with the same name, but these
+/// variables either don't have the same finality, or their `NORM` types
+/// are not structurally equal. À¢À¢À¢  À¢'À¢:À¢9   À¢M	À¢ñÀ¢ñ€˜/// Called when a null-assert or null-check pattern is used with the matched
+/// type that is strictly non-nullable, so the null check is not necessary. À£À£*À£)  À£6À£EÀ£D   À£ZÀ£ÛÀ£Ûw/// Called when the matched type of a cast pattern is a subtype of the
+/// required type, so the cast is not necessary. À¤ À¤À¤  À¤À¤-À¤,  À¤=À¤LÀ¤K   À¤b€‚À¤´À¤´I/// Called if the static type of a condition is not assignable to `bool`. À¤ÉÀ¤ŞÀ¤İ   À¤èbÀ¥ÁÀ¥Á€Ê/// Called if in a pattern `for-in` statement or element, the [expression]
+/// that should be an `Iterable` (or dynamic) is actually not.
+///
+/// [expressionType] is the actual type of the [expression]. À¥ëÀ¥úÀ¥ù  À¦À¦À¦  À¦'À¦6À¦5   À¦N‚/À§ÒÀ§Òo/// Called if, for a pattern in an irrefutable context, the matched type of
+/// the pattern is not assignable to the required type.
+///
+/// [pattern] is the AST node of the pattern with the type error, [context] is
+/// the containing AST node that established an irrefutable context,
+/// [matchedType] is the matched type, and [requiredType] is the required
+/// type. À¨À¨À¨  À¨"À¨1À¨0  À¨?À¨NÀ¨M  À¨`À¨oÀ¨n   À¨‘À©¶À©¶"/// Called if a refutable pattern is illegally used in an irrefutable context.
+///
+/// [pattern] is the AST node of the refutable pattern, and [context] is the
+/// containing AST node that established an irrefutable context.
+///
+/// TODO(paulberry): move this error reporting to the parser. À©ãÀ©òÀ©ñ  À©úÀª	Àª   Àª3ÀªºÀªº€™/// Called if the operand of the [pattern] has the type [operandType], which
+/// is not assignable to [parameterType] of the invoked relational operator. ÀªêÀªüÀªû  À«À«À«  À«'À«6À«5   À«M€çÀ«ºÀ«ºb/// Called if the [returnType] of the invoked relational operator is not
+/// assignable to `bool`. À«÷À¬	À¬  À¬À¬$À¬#   À¬8€ÉÀ¬ÀÀ¬À{/// Called if a rest pattern found inside a map pattern.
+///
+/// [node] is the map pattern.  [element] is the rest pattern. À¬ÒÀ¬äÀ¬ã  À¬éÀ¬øÀ¬÷   À­‘À®@À®@(/// Called if one of the case bodies of a switch statement completes normally
+/// (other than the last case body), and the "patterns" feature is not
+/// enabled.
+///
+/// [node] is the AST node of the switch statement.  [caseIndex] is the index
+/// of the merged case with the erroneous case body. À®dÀ®xÀ®w  À®}À®‹À®Š   À®šRÀ¯À¯€Û/// Called when a wildcard pattern appears in the context where it is not
+/// necessary, e.g. `0 && var _` vs. `[var _]`, and does not add anything
+/// to type promotion, e.g. `final x = 0; if (x case int _ && > 0) {}`. À¯¢À¯´À¯³  À¯À%À¯âÀ¯á    À¯ğ‚sÀ°ˆÀ°ˆ€ˆ/// Base class for error reporting callbacks that might be reported either in
+/// the "pre-visit" or the "visit" phase of type analysis.    À°£¾À²IÀ²I’/// Called when the [TypeAnalyzer] encounters a condition which should be
+/// impossible if the user's code is free from static errors, but which might
+/// arise as a result of error recovery.  To verify this invariant, the client
+/// should double check (preferably using an assertion) that at least one
+/// error is reported.
+///
+/// Note that the error might be reported after this method is called.    À²eÀ²ãÀ²ãw/// Options affecting the behavior of [TypeAnalyzer].
+///
+/// The client is free to `implement` or `extend` this class. À³b€À³b À³bÀ³u  À³~À³À³Œ  À³¥À³´À³³  À³Ê%À³ÙÀ³Ø   À²ûÀ³À³  À³À³'À³'  À³;"À³FÀ³F      …M„Ë…‹…‹8/// The kind of inconsistency identified for a variable. ‡9‡“ ‡“‡µ  ‡¶‡¼‡»   …²…Ê…Ê/// No inconsistency.…Ï…ÖL††=/// Only one branch of a logical-or pattern has the variable.† †'Q†e†e;/// Not every case of a shared case scope has the variable.†v†}P†¸†¸8/// The shared case scope has a label or `default` case.†Ë†Ò€‡V‡V/// The finality or type of the variable components is not the same.
+/// This is reported for both logical-or and shared cases.‡n‡u‡‡   ‡Ê€Şˆ1ˆ1A/// Returns the most serious inconsistency for `this` or [other]. ˆ>(ˆbˆa   ˆ¬j‰‰B/// Returns the most serious inconsistency for `this` or [others]. ‰$3‰R‰Q    ŠŠ^Š^>/// The location where the join of a pattern variable happens.  Š€AŠ´Š´1/// A single pattern, from `logical-or` patterns. ŠÆW‹‹E/// A shared `case` scope, when multiple `case`s share the same body.    »X/// Kinds of relational pattern operators that shared analysis needs to
+/// distinguish.  4LL/// The operator `==` W!oo/// The operator `!=` }C»»;/// Any relational pattern operator other than `==` or `!=`          ™ñÀ€©s©s{/// Type analysis logic to be shared between the analyzer and front end.  The
+/// intention is that the client's main type inference visitor class can include
+/// this mix-in and call shared analysis logic as needed.
+///
+/// Concrete methods in this mixin, typically named `analyzeX` for some `X`,
+/// are intended to be called by the client in order to analyze an AST node (or
+/// equivalent) of type `X`; a client's `visit` method shouldn't have to do much
+/// than call the corresponding `analyze` method, passing in AST node's children
+/// and other properties, possibly take some client-specific actions with the
+/// returned value (such as storing intermediate inference results), and then
+/// return the returned value up the call stack.
+///
+/// Abstract methods in this mixin are intended to be implemented by the client;
+/// these are called by the `analyzeX` methods to report analysis results, to
+/// query the client-specific information (e.g. to obtain the client's
+/// representation of core types), and to trigger recursive analysis of child
+/// AST nodes.
+///
+/// Note that calling an `analyzeX` method is guaranteed to call `dispatch` on
+/// all its subexpressions.  However, we don't specify the precise order in
+/// which this will happen, nor do we always specify which callbacks will be
+/// invoked during analysis, because these details are considered part of the
+/// implementation of type analysis, not its API.  Instead, we specify the
+/// effect that each method has on a conceptual "stack" of entities.
+///
+/// In documentation, the entities in the stack are listed in low-to-high order.
+/// So, for example, if the documentation says the stack contains "(K, L)", then
+/// an entity of kind L is on the top of the stack, with an entity of kind K
+/// under it.  This low-to-high order is used when describing pushes and pops
+/// too, so, for example a method documented with "pushes (K, L)" pushes K
+/// first, then L, whereas a method documented with "pops (K, L)" pops L first,
+/// then K.
+///
+/// In the paragraph above, "K" and "L" are just variables for illustrating the
+/// conventions.  The actual kinds used by the analyzer are concepts from the
+/// language itself such as "Statement", "Expression", "Pattern", etc.  See the
+/// `Kind` enum in `test/mini_ir.dart` for a discussion of all possible kinds of
+/// stack entries.
+///
+/// If multiple stack entries share a kind, we will sometimes add a name to
+/// clarify which stack entry is which, e.g. analyzeIfStatement pushes
+/// "(Expression condition, Statement ifTrue, Statement ifFalse)".
+///
+/// We'll also use the convention that "n * K" represents n consecutive entities
+/// in the stack, each with kind K.
+///
+/// The kind associated with all pushes and pops is statically known (and
+/// documented, and unit tested), and entities never change from one kind to
+/// another.  This fact gives the client considerable freedom in how to actually
+/// represent the stack in practice; for example, they might choose to ignore
+/// some kinds entirely, or represent certain kinds with a block of multiple
+/// stack entries instead of just one.  Or they might choose to multiple stacks,
+/// one for each kind.  It's also possible that some clients won't need to keep
+/// a stack at all.
+///
+/// Reasons a client might want to actually have a stack include:
+/// - Constructing a lowered intermediate representation of the code as a side
+///   effect of analysis,
+/// - Building up a symbolic representation of the program's runtime behavior,
+/// - Or keeping track of AST nodes that need to be replaced (e.g. replacing an
+///   `integer literal` node with a `double literal` node when int->double
+///   conversion happens).
+///
+/// The unit tests in the `_fe_analyzer_shared` package associate a simple
+/// intermediate representation with each stack entry, and also record the kind
+/// of each entry in order to verify that when an entity is popped, it has the
+/// expected kind.
+©…8©…©…©Ã©Ã©Ã©Ü©Ü©Ü©ø©ø©øªªªª2ª2ª2ªLªLªLªWJªWªWª§"ª§ª§ªÏªÏªÏ  ªóz«f«f    «q€”¬ ¬ //// Returns the client's [FlowAnalysis] object.   ¬	€î¬ì¬ìf/// The [TypeAnalyzerOperations], used to access types, check subtyping, and
+/// query variable types.   ¬ûX­K­K5/// Options affecting the behavior of [TypeAnalyzer].   T­WŠ“¯€¯€Ô/// Analyzes a non-wildcard variable pattern appearing in an assignment
+/// context.  [node] is the pattern itself, and [variable] is the variable
+/// being referenced.
+///
+/// Returns an [AssignedVariablePatternResult] with information about reported
+/// errors.
+///
+/// See [dispatchPattern] for the meaning of [context].
+///
+/// For wildcard patterns in an assignment context,
+/// [analyzeDeclaredVariablePattern] should be used instead.
+///
+/// Stack effect: none. ¯ªx°°  °.°7°6  °F°P°O   ·îc¸ ¸ €‰/// Computes the type schema for a variable pattern appearing in an assignment
+/// context.  [variable] is the variable being referenced. ¸Ğ¸Ú¸Ù   ¹U†º_º_€à/// Analyzes a cast pattern.  [innerPattern] is the sub-pattern] and
+/// [requiredType] is the type to cast to.
+///
+/// See [dispatchPattern] for the meaning of [context].
+///
+/// Stack effect: pushes (Pattern innerPattern). ºxuºçºæ  ºó»»  »»#»"  »43»\»[   ¿æ€²À @]À @]L/// Computes the type schema for a cast pattern.
+///
+/// Stack effect: none.   À @œ‰ÚÀ B–À B–¹/// Analyzes a constant pattern.  [node] is the pattern itself, and
+/// [expression] is the constant expression.  Depending on the client's
+/// representation, [node] and [expression] might or might not be identical.
+///
+/// See [dispatchPattern] for the meaning of [context].
+///
+/// Returns a [ConstantPatternResult] with the static type of [expression]
+/// and information about reported errors.
+///
+/// Stack effect: pushes (Expression). À B´pÀ CÀ C  À C,	À C2À C1  À C=À CIÀ CH   À JzÇÀ JõÀ JõP/// Computes the type schema for a constant pattern.
+///
+/// Stack effect: none.   À LE‹øÀ OÀ O‚{/// Analyzes a variable pattern in a non-assignment context.  [node] is the
+/// pattern itself, [variable] is the variable, [declaredType] is the
+/// explicitly declared type (if present).  [variableName] is the name of the
+/// variable; this is used to match up corresponding variables in the
+/// different branches of logical-or patterns, as well as different switch
+/// cases that share a body.
+///
+/// See [dispatchPattern] for the meaning of [context].
+///
+/// Returns a [DeclaredVariablePatternResult] with the static type of the
+/// variable (possibly inferred) and information about reported errors.
+///
+/// Stack effect: none. À O9lÀ OŸÀ O  À O«À O´À O³  À O½À OÇÀ OÆ  À OÔÀ OÜÀ OÛ  À Oí+À PÀ P   À XAÉÀ Y:À Y:€Ê/// Computes the type schema for a variable pattern in a non-assignment
+/// context (or a wildcard pattern).  [declaredType] is the explicitly
+/// declared type (if present).
+///
+/// Stack effect: none. À Yf+À Y†À Y…   À Z‚±À ZîÀ Zî€¹/// Analyzes an expression.  [node] is the expression to analyze, and
+/// [schema] is the type schema which should be used for type inference.
+///
+/// Stack effect: pushes (Expression). À [À [À [  À [*À [=À [<   À \Ã‹·À aEÀ aE„-/// Analyzes a collection element of the form
+/// `if (expression case pattern) ifTrue` or
+/// `if (expression case pattern) ifTrue else ifFalse`.
+///
+/// [node] should be the AST node for the entire element, [expression] for
+/// the expression, [pattern] for the pattern to match, [ifTrue] for the
+/// "then" branch, and [ifFalse] for the "else" branch (if present).
+///
+/// [variables] should be a map from variable name to the variable the client
+/// wishes to use to represent that variable.  This is used to join together
+/// variables that appear in different branches of logical-or patterns.
+///
+/// Returns a [IfCaseStatementResult] with the static type of [expression] and
+/// information about reported errors.
+///
+/// Stack effect: pushes (Expression scrutinee, Pattern, Expression guard,
+/// CollectionElement ifTrue, CollectionElement ifFalse).  If there is no
+/// `else` clause, the representation for `ifFalse` will be pushed by
+/// [handleNoCollectionElement].  If there is no guard, the representation
+/// for `guard` will be pushed by [handleNoGuard]. À a`À aoÀ an  À axÀ aÀ aŒ  À aœÀ a®À a­  À aº(À aÚÀ aÙ  À aèÀ aşÀ aı  À bÀ bÀ b  À b"À b2À b1  À b>À bPÀ bO   À h~ŠŠÀ kìÀ kìƒ#/// Analyzes a statement of the form `if (expression case pattern) ifTrue` or
+/// `if (expression case pattern) ifTrue else ifFalse`.
+///
+/// [node] should be the AST node for the entire statement, [expression] for
+/// the expression, [pattern] for the pattern to match, [ifTrue] for the
+/// "then" branch, and [ifFalse] for the "else" branch (if present).
+///
+/// Returns a [IfCaseStatementResult] with the static type of [expression] and
+/// information about reported errors.
+///
+/// Stack effect: pushes (Expression scrutinee, Pattern, Expression guard,
+/// Statement ifTrue, Statement ifFalse).  If there is no `else` clause, the
+/// representation for `ifFalse` will be pushed by [handleNoStatement].  If
+/// there is no guard, the representation for `guard` will be pushed by
+/// [handleNoGuard]. À lÀ lÀ l  À lÀ l(À l'  À l7À l@À l?  À lLÀ lYÀ lX  À lcÀ lnÀ lm  À lyÀ l…À l„  À l‘À l¨À l§   À s„/À uKÀ uK‚#/// Analyzes a collection element of the form `if (condition) ifTrue` or
+/// `if (condition) ifTrue else ifFalse`.
+///
+/// [node] should be the AST node for the entire element, [condition] for
+/// the condition expression, [ifTrue] for the "then" branch, and [ifFalse]
+/// for the "else" branch (if present).
+///
+/// Stack effect: pushes (Expression condition, CollectionElement ifTrue,
+/// CollectionElement ifFalse).  Note that if there is no `else` clause, the
+/// representation for `ifFalse` will be pushed by
+/// [handleNoCollectionElement]. À ubÀ uqÀ up  À uzÀ uÀ u  À uÀ u¬À u«  À u·À uÇÀ uÆ  À uÓÀ uåÀ uä   À w?ƒºÀ yYÀ yY‚ /// Analyzes a statement of the form `if (condition) ifTrue` or
+/// `if (condition) ifTrue else ifFalse`.
+///
+/// [node] should be the AST node for the entire statement, [condition] for
+/// the condition expression, [ifTrue] for the "then" branch, and [ifFalse]
+/// for the "else" branch (if present).
+///
+/// Stack effect: pushes (Expression condition, Statement ifTrue, Statement
+/// ifFalse).  Note that if there is no `else` clause, the representation for
+/// `ifFalse` will be pushed by [handleNoStatement]. À ylÀ ywÀ yv  À y|À yˆÀ y‡  À y˜À y£À y¢  À yªÀ y¶À yµ   À zı‚’À {…À {…\/// Analyzes an integer literal, given the type schema [schema].
+///
+/// Stack effect: none. À {*À {ÃÀ {Â   À }“UÀ iÀ i™/// Analyzes a list pattern.  [node] is the pattern itself, [elementType] is
+/// the list element type (if explicitly supplied), and [elements] is the
+/// list of subpatterns.
+///
+/// Returns a [ListPatternResult] with the required type and information about
+/// reported errors.
+///
+/// See [dispatchPattern] for the meaning of [context].
+///
+/// Stack effect: pushes (n * Pattern) where n = elements.length. À ƒpÀ íÀ ì  À ûÀ €À €  À €*À €0À €/  À €BÀ €WÀ €V   À ‹ì…©À ŒÜÀ ŒÜ€Á/// Computes the type schema for a list pattern.  [elementType] is the list
+/// element type (if explicitly supplied), and [elements] is the list of
+/// subpatterns.
+///
+/// Stack effect: none. À Œû3À $À #  À 4À IÀ H   À ‘™„À ’ÇÀ ’Ç/// Analyzes a logical-and pattern.  [node] is the pattern itself, and [lhs]
+/// and [rhs] are the left and right sides of the `&&` operator.
+///
+/// See [dispatchPattern] for the meaning of [context].
+///
+/// Stack effect: pushes (Pattern left, Pattern right) À ’çpÀ “QÀ “P  À “_À “hÀ “g  À “sÀ “yÀ “x  À “ƒÀ “‰À “ˆ   À •­mÀ –uÀ –u€›/// Computes the type schema for a logical-and pattern.  [lhs] and [rhs] are
+/// the left and right sides of the `&&` operator.
+///
+/// Stack effect: none. À –›À –¡À –   À –¥À –«À –ª   À —æÀ ˜²À ˜²V/// Analyzes a logical-or pattern.  [node] is the pattern itself, and [lhs]
+/// and [rhs] are the left and right sides of the `||` operator.
+///
+/// Returns a [LogicalOrPatternResult] with information about reported errors.
+///
+/// See [dispatchPattern] for the meaning of [context].
+///
+/// Stack effect: pushes (Pattern left, Pattern right) À ˜ÑpÀ ™;À ™:  À ™IÀ ™RÀ ™Q  À ™]À ™cÀ ™b  À ™mÀ ™sÀ ™r   À ¥‚4À ¥ÕÀ ¥Õ€ /// Computes the type schema for a logical-or pattern.  [lhs] and [rhs] are
+/// the left and right sides of the `|` or `&` operator.
+///
+/// Stack effect: none. À ¥úÀ ¦ À ¥ÿ  À ¦À ¦
+À ¦	   À §@‘ØÀ ©À © /// Analyzes a map pattern.  [node] is the pattern itself, [typeArguments]
+/// contain explicit type arguments (if specified), and [elements] is the
+/// list of subpatterns.
+///
+/// Returns a [MapPatternResult] with the required type and information about
+/// reported errors.
+///
+/// See [dispatchPattern] for the meaning of [context].
+///
+/// Stack effect: pushes (n * MapPatternElement) where n = elements.length. À ©3lÀ ©™À ©˜  À ©¥À ©®À ©­  À ©¹|À ª)À ª(  À ª;À ªPÀ ªO   À ¹„÷À º
+À º
+€¿/// Computes the type schema for a map pattern.  [typeArguments] contain
+/// explicit type arguments (if specified), and [elements] is the list of
+/// subpatterns.
+///
+/// Stack effect: none. À º(|À º˜À º—  À ºªÀ º¿À º¾   À ¾ˆTÀ ÀÀ À›/// Analyzes a null-check or null-assert pattern.  [node] is the pattern
+/// itself, [innerPattern] is the sub-pattern, and [isAssert] indicates
+/// whether this is a null-check or a null-assert pattern.
+///
+/// Returns a [NullCheckOrAssertPatternResult] with information about
+/// reported errors.
+///
+/// See [dispatchPattern] for the meaning of [context].
+///
+/// Stack effect: pushes (Pattern innerPattern). À À-xÀ ÀŸÀ À  À À±À ÀºÀ À¹  À ÀÉÀ ÀÒÀ ÀÑ  À ÀêÀ ÀùÀ Àø   À Æoƒ,À ÇyÀ Çy€Û/// Computes the type schema for a null-check or null-assert pattern.
+/// [innerPattern] is the sub-pattern and [isAssert] indicates whether this is
+/// a null-check or a null-assert pattern.
+///
+/// Stack effect: none. À Ç¦À Ç¯À Ç®  À ÇÃÀ ÇÒÀ ÇÑ   À ÉŸcÀ Ë1À Ë1U/// Analyzes an object pattern.  [node] is the pattern itself, and [fields]
+/// is the list of subpatterns.
+///
+/// Returns a [ObjectPatternResult] with the required type and information
+/// about reported errors.
+///
+/// See [dispatchPattern] for the meaning of [context].
+///
+/// Stack effect: pushes (n * Pattern) where n = fields.length. À ËKlÀ Ë±À Ë°  À Ë½À ËÆÀ ËÅ  À ËÑ7À ÌÀ Ì   À ×NÀ ×ßÀ ×ß€¬/// Computes the type schema for an object pattern.  [type] is the type
+/// specified with the object name, and with the type arguments applied.
+///
+/// Stack effect: none. À Ø"À Ø À Ø   À ØX†'À Ù“À Ù“€ÿ/// Analyzes a patternAssignment expression of the form `pattern = rhs`.
+///
+/// [node] should be the AST node for the entire expression, [pattern] for
+/// the pattern, and [rhs] for the right hand side.
+///
+/// Stack effect: pushes (Expression, Pattern). À Ù³À Ù¿À Ù¾  À ÙÄÀ ÙÍÀ ÙÌ  À ÙÕÀ ÙáÀ Ùà   À ŞƒŠêÀ à¨À à¨ß/// Analyzes a `pattern-for-in` statement or element.
+///
+/// Statement:
+/// `for (<keyword> <pattern> in <expression>) <statement>`
+///
+/// Element:
+/// `for (<keyword> <pattern> in <expression>) <body>`
+///
+/// Stack effect: pushes (Expression, Pattern).
+///
+/// Returns a [PatternForInResult] containing information on reported errors.
+///
+/// Note, however, that the caller is responsible for reporting an error if
+/// the static type of [expression] is potentially nullable. À àÂÀ àÑÀ àĞ  À àÚÀ àéÀ àè  À àöÀ áÀ á  À áÀ á)À á(  À á8%À áRÀ áQ   À éq‡gÀ ëÎÀ ëÎ‚/// Analyzes a patternVariableDeclaration node of the form
+/// `var pattern = initializer` or `final pattern = initializer`.
+///
+/// [node] should be the AST node for the entire declaration, [pattern] for
+/// the pattern, and [initializer] for the initializer.  [isFinal] indicates
+/// whether this is a final declaration.
+///
+/// Returns a [PatternVariableDeclarationAnalysisResult] holding the static
+/// type of the initializer and the type schema of the [pattern].
+///
+/// Stack effect: pushes (Expression, Pattern). À ëû	À ìÀ ì   À ìÀ ìÀ ì  À ìÀ ì#À ì"  À ì:À ìIÀ ìH   À ğÜ’VÀ òmÀ òmT/// Analyzes a record pattern.  [node] is the pattern itself, and [fields]
+/// is the list of subpatterns.
+///
+/// Returns a [RecordPatternResult] with the required type and information
+/// about reported errors.
+///
+/// See [dispatchPattern] for the meaning of [context].
+///
+/// Stack effect: pushes (n * Pattern) where n = fields.length. À ò‡lÀ òíÀ òì  À òùÀ óÀ ó  À ó7À ó?À ó>   À6‚óÀ¯À¯N/// Computes the type schema for a record pattern.
+///
+/// Stack effect: none. ÀĞ7ÀÀ   À-ÀdÀdî/// Analyzes a relational pattern.  [node] is the pattern itself, and
+/// [operand] is a constant expression that will be passed to the relational
+/// operator.
+///
+/// This method will invoke [resolveRelationalPatternOperator] to obtain
+/// information about the operator.
+///
+/// Returns a [RelationalPatternResult] with the type of the [operand] and
+/// information about reported errors.
+///
+/// See [dispatchPattern] for the meaning of [context].
+///
+/// Stack effect: pushes (Expression). À„pÀîÀí  ÀüÀ	À	  À	À	À	   ÀEÍÀÂÀÂR/// Computes the type schema for a relational pattern.
+///
+/// Stack effect: none.   À•jÀ€À€./// Analyzes an expression of the form `switch (expression) { cases }`.
+///
+/// Returns a [SwitchExpressionResult] with the static type of the switch
+/// expression and information about reported errors.
+///
+/// Stack effect: pushes (Expression, n * ExpressionCase), where n is the
+/// number of cases. ÀŸÀ«Àª  À¶ÀÂÀÁ  ÀÒÀ×ÀÖ  Àæ*ÀÀ
+   À*„™À+¡À+¡€Ö/// Analyzes a statement of the form `switch (expression) { cases }`.
+///
+/// Stack effect: pushes (Expression, n * StatementCase), where n is the
+/// number of cases after merging together cases that share a body. À+ÃÀ+ÎÀ+Í  À+ÓÀ+ßÀ+Ş  À+éÀ+ôÀ+ó   ÀCœƒ,ÀEEÀEEv/// Analyzes a variable declaration of the form `type variable;` or
+/// `var variable;`.
+///
+/// [node] should be the AST node for the entire declaration, [variable] for
+/// the variable, and [declaredType] for the type (if present).  [isFinal]
+/// indicates whether this is a final declaration.
+///
+/// Stack effect: none.
+///
+/// Returns the inferred type of the variable. ÀEt	ÀEzÀEy  ÀEÀE‰ÀEˆ  ÀE’+ÀE²ÀE±  ÀEÆÀEÕÀEÔ   ÀFÌ‡1ÀGéÀGé€â/// Analyzes a wildcard pattern.  [node] is the pattern.
+///
+/// Returns a [WildcardPatternResult] with information about reported errors.
+///
+/// See [dispatchPattern] for the meaning of [context].
+///
+/// Stack effect: none. ÀHuÀHuÀHt  ÀHÀH“ÀH’  ÀHœ4ÀHÅÀHÄ   ÀN”ÀNÀÀNÀ€’/// Computes the type schema for a wildcard pattern.  [declaredType] is the
+/// explicitly declared type (if present).
+///
+/// Stack effect: none. ÀNã4ÀOÀO   ÀO™•ÀPõÀPõH/// Calls the appropriate `analyze` method according to the form of
+/// collection [element], and then adjusts the stack as needed to combine
+/// any sub-structures into a single collection element.
+///
+/// For example, if [element] is an `if` element, calls [analyzeIfElement].
+///
+/// Stack effect: pushes (CollectionElement). ÀQÀQÀQ  ÀQÀQ&ÀQ%   ÀQ2ËÀR¦ÀR¦7/// Calls the appropriate `analyze` method according to the form of
+/// [node], and then adjusts the stack as needed to combine any
+/// sub-structures into a single expression.
+///
+/// For example, if [node] is a switch expression, calls
+/// [analyzeSwitchExpression].
+///
+/// Stack effect: pushes (Expression). ÀRÀÀRÌÀRË  ÀRÑ*ÀRöÀRõ   ÀS‚!ÀT…ÀT…X/// Calls the appropriate `analyze` method according to the form of [pattern].
+///
+/// [context] keeps track of other contextual information pertinent to the
+/// matching of the [pattern], such as the context of the top-level pattern,
+/// and the information accumulated while matching previous patterns.
+///
+/// Stack effect: pushes (Pattern). ÀTœpÀUÀU  ÀUÀUÀU   ÀU&€ÈÀUÊÀUÊw/// Calls the appropriate `analyze...Schema` method according to the form of
+/// [pattern].
+///
+/// Stack effect: none. ÀUàÀUæÀUå   ÀUòzÀWEÀWE=/// Calls the appropriate `analyze` method according to the form of
+/// [statement], and then adjusts the stack as needed to combine any
+/// sub-structures into a single statement.
+///
+/// For example, if [statement] is a switch statement, calls
+/// [analyzeSwitchStatement].
+///
+/// Stack effect: pushes (Statement). ÀWWÀWbÀWa   ÀWp€ñÀWİÀWİL/// Infers the type for the [pattern], should be a subtype of [matchedType]. ÀX
+2ÀX2ÀX1  ÀXBÀXTÀXS   ÀXeOÀYÀY/// Called after visiting an expression case.
+///
+/// [node] is the enclosing switch expression, and [caseIndex] is the index of
+/// this code path within the switch expression's cases.
+///
+/// Stack effect: pops (CaseHead, Expression) and pushes (ExpressionCase). ÀY”ÀY ÀYŸ  ÀY¥ÀYªÀY©   ÀY¸ ÀY½ÀY½  ÀYŞÀYèÀYç  ÀY÷/ÀZÀZ  ÀZ,9ÀZYÀZX  ÀZkÀZzÀZy  ÀZ†+ÀZ®ÀZ­   ÀZ¼€‚À[À[8/// If the [element] is a map pattern entry, returns it. À[0À[6À[5   À[BzÀ[”À[”F/// If [node] is [isRestPatternElement], returns its optional pattern. À[±	À[·À[¶   À[À‚À]¡À]¡“/// Returns an [SwitchExpressionMemberInfo] object describing the [index]th
+/// `case` or `default` clause in the switch expression [node].
+///
+/// Note: it is allowed for the client's AST nodes for `case` and `default`
+/// clauses to implement [SwitchExpressionMemberInfo], in which case this
+/// method can simply return the [index]th `case` or `default` clause.
+///
+/// See [analyzeSwitchExpression]. À]¿À]ËÀ]Ê  À]Ğ	À]ÕÀ]Ô   À]ß‚*À_ÍÀ_Í–/// Returns a [SwitchStatementMemberInfo] object describing the [caseIndex]th
+/// `case` or `default` clause in the switch statement [node].
+///
+/// Note: it is allowed for the client's AST nodes for `case` and `default`
+/// clauses to implement [SwitchStatementMemberInfo], in which case this
+/// method can simply return the [caseIndex]th `case` or `default` clause.
+///
+/// See [analyzeSwitchStatement]. À_êÀ_õÀ_ô  À_úÀ_ÿÀ_ş   À`€†À`RÀ`R=/// Called after visiting the pattern in `if-case` statement. À`wÀ`‹À`Š   À`—oÀ`ÛÀ`Û</// Called after visiting the expression of an `if` element. À`ù	À`ÿÀ`ş   Àa
+|ÀaRÀaR@/// Called after visiting the `else` element of an `if` element. Àak	ÀaqÀap  ÀavÀa|Àa{   ÀaŠ{ÀaÒÀaÒ@/// Called after visiting the `then` element of an `if` element. Àaë	ÀañÀağ  ÀaöÀaüÀaû   Àb	xÀbOÀbO>/// Called after visiting the expression of an `if` statement. ÀboÀbzÀby   Àb…€ŒÀbÑÀbÑD/// Called after visiting the `else` statement of an `if` statement. ÀbìÀb÷Àbö  ÀbüÀcÀc   Àc€‹ÀcaÀcaD/// Called after visiting the `then` statement of an `if` statement. Àc|Àc‡Àc†  ÀcŒÀc—Àc–   Àc¤€…ÀcøÀcøL/// Called after visiting the left hand side of a logical-or (`||`) pattern. ÀdÀd"Àd!   Àd-vÀeEÀeE/// Called after visiting a merged set of `case` / `default` clauses.
+///
+/// [node] is the enclosing switch statement, [caseIndex] is the index of the
+/// merged `case` or `default` group.
+///
+/// Stack effect: pops (numHeads * CaseHead) and pushes (CaseHeads). ÀefÀeqÀep  ÀevÀe{Àez  Àe…Àe™Àe˜   Àe§¿ÀgÀgX/// Called after visiting a single `case` clause, consisting of a pattern and
+/// an optional guard.
+///
+/// [node] is the enclosing switch statement or switch expression,
+/// [caseIndex] is the index of the `case` clause, and [subIndex] is the index
+/// of the case head.
+///
+/// Stack effect: pops (Pattern, Expression) and pushes (CaseHead). Àg$	Àg*Àg)  Àg6ÀgDÀgC  ÀgNÀg\Àg[   ÀgjtÀh‚Àh‚/// Called after visiting a `default` clause.
+///
+/// [node] is the enclosing switch statement or switch expression and
+/// [caseIndex] is the index of the `default` clause.
+/// [subIndex] is the index of the case head.
+///
+/// Stack effect: pushes (CaseHead). Àh•	Àh›Àhš  Àh¦Àh´Àh³  ÀhÂÀhĞÀhÏ   Àhâ€±ÀiQÀiQc/// Called after visiting a rest element in a list pattern.
+///
+/// Stack effect: pushes (Pattern). ÀinÀiwÀiv  ÀiÀi‡Ài†   Ài—€ãÀjÀjn/// Called after visiting an entry element in a map pattern.
+///
+/// Stack effect: pushes (MapPatternElement). Àj'Àj0Àj/  Àj:Àj@Àj?  ÀjS%ÀjrÀjq   Àj~€¹ÀjöÀjöl/// Called after visiting a rest element in a map pattern.
+///
+/// Stack effect: pushes (MapPatternElement). ÀkÀkÀk  Àk%Àk+Àk*   Àk;‚ÇÀm›Àm›‚B/// Called after visiting a merged statement case.
+///
+/// [node] is enclosing switch statement, [caseIndex] is the index of the
+/// merged `case` or `default` group.
+///
+/// If [isTerminating] is `true`, then flow analysis has determined that the
+/// case ends in a construct that doesn't complete normally (e.g. a `break`,
+/// `return`, `continue`, `throw`, or infinite loop); the client can use this
+/// to determine whether a jump is needed to the end of the switch statement.
+///
+/// Stack effect: pops (CaseHeads, numStatements * Statement) and pushes
+/// (StatementCase). ÀmµÀmÀÀm¿  ÀmÌÀmÚÀmÙ  ÀmäÀmóÀmò   ÀnCÀo$Ào$/// Called when visiting a syntactic construct where there is an implicit
+/// no-op collection element.  For example, this is called in place of the
+/// missing `else` part of an `if` element that lacks an `else` clause.
+///
+/// Stack effect: pushes (CollectionElement). Ào>	ÀoDÀoC   ÀoMÒÀp÷Àp÷”/// Called when visiting a `case` that lacks a guard clause.  Since the lack
+/// of a guard clause is semantically equivalent to `when true`, this method
+/// should behave similarly to visiting the boolean literal `true`.
+///
+/// [node] is the enclosing switch statement, switch expression, or `if`, and
+/// [caseIndex] is the index of the `case` within [node].
+///
+/// Stack effect: pushes (Expression). Àq	ÀqÀq
+  ÀqÀqÀq   Àq#1Àr2Àr2€ÿ/// Called when visiting a syntactic construct where there is an implicit
+/// no-op statement.  For example, this is called in place of the missing
+/// `else` part of an `if` statement that lacks an `else` clause.
+///
+/// Stack effect: pushes (Statement). ÀrDÀrOÀrN   ÀrXgÀs_Às_€÷/// Called before visiting a single `case` or `default` clause.
+///
+/// [node] is the enclosing switch statement or switch expression and
+/// [caseIndex] is the index of the `case` or `default` clause.
+/// [subIndex] is the index of the case head. Às}	ÀsƒÀs‚  ÀsÀsÀsœ  Às§ÀsµÀs´   ÀsÃ¿ÀuHÀuHk/// Called after visiting the scrutinee part of a switch statement or switch
+/// expression.  This is a hook to allow the client to start exhaustiveness
+/// analysis.
+///
+/// [type] is the static type of the scrutinee expression.
+///
+/// TODO(paulberry): move exhaustiveness analysis into the shared code and
+/// eliminate this method.
+///
+/// Stack effect: none. Àu^"Àu}Àu|   Àu†‚Àv¯Àv¯/// Queries whether the switch statement or expression represented by [node]
+/// was exhaustive.  [expressionType] is the static type of the scrutinee.
+///
+/// Will only be called if the switch statement or expression lacks a
+/// `default` clause, and patterns support is disabled. ÀvÏ	ÀvÕÀvÔ  ÀvÚ,ÀvùÀvø   ÀwnÀwZÀwZF/// Returns whether [node] is a rest element in a list or map pattern. Àwo	ÀwuÀwt   Àw~\ÀwºÀwº4/// Queries whether [pattern] is a variable pattern. ÀwÌÀwÒÀwÑ   ÀwŞÀÀxäÀxä€Ö/// Returns the type of the property in [receiverType] that corresponds to
+/// the name of the [field].  If the property cannot be resolved, the client
+/// should report an error, and return `dynamic` for recovery. Ày
+ÀyÀy  Ày.3ÀyVÀyU  Àyg0Ày“Ày’   Ày¢ÆÀ{À{&/// Resolves the relational operator for [node] assuming that the value being
+/// matched has static type [matchedValueType].
+///
+/// If no operator is found, `null` should be returned.  (This could happen
+/// either because the code is invalid, or because [matchedValueType] is
+/// `dynamic`). À{*À{3À{2  À{8.À{WÀ{V   À{lÀ|,À|,€´/// Records that type inference has assigned a [type] to a [variable].  This
+/// is called once per variable, regardless of whether the variable's type is
+/// explicit or inferred. À|<À|FÀ|E  À|O"À|nÀ|m   À|w€õÀ}!À}!€‡/// Computes the type that should be inferred for an implicitly typed variable
+/// whose initializer expression has static type [type]. À}H"À}gÀ}f   À}p‚³À~À~€/// Common functionality shared by [analyzeIfStatement] and
+/// [analyzeIfCaseStatement].
+///
+/// Stack effect: pushes (Statement ifTrue, Statement ifFalse). À~,À~7À~6  À~<À~GÀ~F  À~NÀ~ZÀ~Y   À€'ƒÀ€äÀ€ä€­/// Common functionality shared by [analyzeIfElement] and
+/// [analyzeIfCaseElement].
+///
+/// Stack effect: pushes (CollectionElement ifTrue,
+/// CollectionElement ifFalse). À	À	À  ÀÀÀ  ÀÀ"À!  À*À3À2   Àƒ>òÀƒEÀƒE  Àƒ\ÀƒhÀƒg  Àƒs"Àƒ’Àƒ‘   À…4ŠÖÀ…9À…9  À…\À…sÀ…r  À….À…À…  À…µ-À…ÇÀ…Æ  À…ê/À†À†   À…¡ÀãÀã€©/// If the shape described by [fields] is the same as the shape of the
+/// [matchedType], returns matched types for each field in [fields].
+/// Otherwise returns `null`. Àş.À‘'À‘&  À‘2/À‘WÀ‘V   À•³ƒnÀ•üÀ•ü5/// Reports errors for duplicate named record fields. À–'À–0À–/  À–8.À–aÀ–`   À™%ZÀ™*À™*  À™K#À™jÀ™i  À™v#À™•À™”       ŠÙ M€›€×€Ø*NvwÈ‚‚'‚+‚i‚³‚Òƒ ƒ7ƒ8ƒ…ƒÏ„„/„X„Y„¥„Æ„á„â„ü……4…D…J…L…M…†…°…È…Ó…Ô††$†%†c†z†{†¶†Ï†Ğ‡‡T‡r‡s‡Š‡‹‡Ç‡Èˆˆ:ˆhˆnˆ¥ˆ©ˆªˆï‰ ‰Y‰_‰•‰Ô‰úŠ ŠŠŠŠŠYŠ~Š²ŠÃŠÄ‹‹‹!‹"‹m‹…‹œ‹‹±‹È‹á‹ç‹é‹êŒ9ŒeŒ´ŒËŒÏU£ÃÖ× 6OPg—²¸º»2JTUmz{¹ÂÄÅòV{°âã‘‘‘=‘[‘a‘c‘d‘µ‘é‘í’+’z’™’Ø“““K“j“k“¹“»“¼””@”D”‚”Ï••3•9•ˆ•É–––[–s–t–Å——`—t—’—“—á˜/˜y˜Å™™1™Z™[™x™”™®™Í™î™ğ™ñš?ššÊšÎ››k›¼œœ[œ©œÚœŞ/}Ä!%tÀŸŸ[Ÿ¦ŸëŸï @ ‘ Ş¡,¡w¡Ç¡Ó¡×¢'¢u¢Å££)£-£y£À¤¤¤X¤|¤€¤Ê¥¥h¥¶¦¦T¦¤¦¸¦¼¦ş§M§g§¶¨¨Q¨l¨p¨»©©Z©m©©¿©Ø©ôªª.ªHªSª£ªËªñ«-«n«o«¡«×¬¬¬V¬r¬¼¬ø¬ù­1­T­U­Ÿ­ì®®
+®[®i®o®©®¯®å¯$¯*¯D¯z¯ ¯ñ°°$°<°[°¬°à±+±P±‡±¥±Ñ±à²²I²g²…² ²«²³²¹²º²ó³³Y³€³Ğ´	´/´j´¥´ğµ%µ_µ|µ§µÔ¶¶¶)¶r¶¶¶ä··J·€·º·ç·ë·ì¸=¸z¸Æ¸æ¹¹R¹S¹š¹Ç¹Íººº@ºtº©ºŞºï»»0»i»p»Á»İ¼¼%¼L¼¼Å¼ò½½3½W½`½f½²½ÿ¾M¾¾é¾ö¿¿k¿ƒ¿¿ß¿ã¿äÀ @À @À @7À @{À @™À @šÀ @àÀ A*À AyÀ AÀ A¹À A¿À BÀ B9À B?À BhÀ B®À BûÀ CÀ C&À C7À CVÀ C§À C¸À CóÀ D)À DOÀ DÀ D¸À DóÀ DùÀ E?À EÀ E¸À EêÀ FÀ F2À F^À F‚À F¿À FäÀ G À GIÀ GÀ GÛÀ GóÀ HBÀ HlÀ H–À HÈÀ H÷À I,À I6À I>À IDÀ IjÀ I’À IÅÀ IüÀ JFÀ JsÀ JwÀ JxÀ J¯À JµÀ JÏÀ KÀ KeÀ K°À K÷À LÀ L>À LBÀ LCÀ L‘À LÙÀ M)À MqÀ M¾À MİÀ MãÀ NÀ N#À NoÀ N¹À N¿À NÙÀ OÀ O5À O€À O–À O§À O¹À OĞÀ OéÀ PÀ P À PqÀ P À PëÀ Q&À Q_À Q…À QÀÀ QûÀ R<À RqÀ R«À RÈÀ RóÀ S À SIÀ SOÀ SkÀ SªÀ SöÀ TBÀ TyÀ T¯À TÓÀ UÀ UBÀ UÀ U´À UàÀ VÀ VRÀ VmÀ V À VËÀ WÀ WOÀ W}À WÀ WÓÀ XÀ X:À X>À X?À X‰À XÒÀ XôÀ XúÀ YÀ Y`À Y•À YµÀ YÖÀ ZÀ ZÀ ZÀ ZTÀ ZŸÀ Z¥À ZÎÀ [À [FÀ [WÀ [—À [¾À [ÄÀ [ıÀ \'À \BÀ \xÀ \‘À \—À \¼À \ÀÀ \ÁÀ \ñÀ ] À ]ZÀ ]`À ]­À ]øÀ ^?À ^EÀ ^•À ^äÀ _.À _4À _…À _®À _´À `À `MÀ `•À `âÀ aÀ a\À atÀ a˜À a¶À aäÀ bÀ bÀ b:À bXÀ b_À bpÀ b’À bÆÀ cÀ cLÀ cgÀ c À cØÀ dÀ d À dqÀ d†À dÀ dÎÀ eÀ eÀ e*À e1À eUÀ exÀ e½À eıÀ fÀ fLÀ feÀ fŠÀ fÊÀ g
+À gÀ g5À g;À gfÀ g‘À gÎÀ gôÀ h$À hXÀ hwÀ h{À h|À hÌÀ iÀ iÀ i[À i¦À iíÀ ióÀ jDÀ jmÀ jsÀ jÀÀ kÀ k]À k§À k¾À lÀ lÀ l3À lHÀ l_À luÀ lÀ l²À l¸À lÉÀ lëÀ mÀ m^À m¥À mÀÀ mùÀ n1À ndÀ nyÀ nÊÀ nßÀ n÷À o'À okÀ otÀ oƒÀ oŠÀ o‹À o®À o¿À oÙÀ oıÀ p:À pAÀ pBÀ pwÀ p›À p¼À pêÀ qÀ q(À qhÀ q¨À qµÀ qÓÀ qÙÀ rÀ r/À r\À r‚À r²À ræÀ sÀ s	À s
+À sUÀ sÀ s‡À sÓÀ t!À tKÀ tQÀ tÀ tìÀ u!À uDÀ u^À uvÀ u™À u³À uÏÀ uíÀ uôÀ vÀ v,À v|À v¥À vÊÀ vûÀ w8À w<À w=À wÀ w«À w±À wÿÀ xMÀ xwÀ x}À xËÀ yÀ yRÀ y’À yÀÀ yÑÀ yøÀ zHÀ zsÀ z˜À zÉÀ zöÀ zúÀ zûÀ {>À {DÀ {^À {˜À {ÌÀ |
+À |GÀ |qÀ |¯À |ØÀ }À }SÀ }ŒÀ }À }‘À }àÀ ~,À ~GÀ ~MÀ ~À ~µÀ ~»À ~õÀ ~ûÀ ?À }À ÊÀ âÀ õÀ €	À €<À €cÀ €´À €áÀ  À À ,À cÀ ™À ¾À ãÀ ‚&À ‚RÀ ‚•À ‚¿À ‚ÎÀ ƒÀ ƒ	À ƒÀ ƒ`À ƒ|À ƒ£À ƒÄÀ ƒëÀ „6À „GÀ „fÀ „—À „ÇÀ „éÀ …À …?À …À …³À …ŞÀ …şÀ †À †À †<À †À †£À †ñÀ ‡'À ‡BÀ ‡ˆÀ ‡¨À ‡²À ‡çÀ ‡öÀ ˆÀ ˆkÀ ˆ‰À ˆ‘À ˆ—À ˆÍÀ ‰À ‰AÀ ‰gÀ ‰­À ‰âÀ ŠÀ Š9À ŠdÀ Š‘À Š¼À ŠÂÀ ŠäÀ ‹À ‹HÀ ‹~À ‹¸À ‹åÀ ‹éÀ ‹êÀ Œ8À ŒƒÀ Œ–À ŒœÀ Œ¶À Œ÷À 0À RÀ YÀ xÀ ÆÀ ÌÀ ÍÀ éÀ )À /À 0À eÀ ŠÀ ÀÀ ëÀ 0À RÀ ‘À ÂÀ À À %À YÀ aÀ €À ¢À ÄÀ ÕÀ ‘À ‘'À ‘/À ‘5À ‘`À ‘’À ‘–À ‘—À ‘æÀ ’)À ’/À ’iÀ ’oÀ ’¨À ’áÀ “.À “FÀ “YÀ “mÀ “}À “À “àÀ “ñÀ ”À ”1À ”kÀ ”tÀ ”À ”†À ”£À ”¸À ”ãÀ •À •&À •1À •8À •dÀ •¦À •ªÀ •«À •úÀ –/À –5À –OÀ –•À –±À –ÖÀ —À —À —À —jÀ —­À —³À ˜À ˜
+À ˜DÀ ˜JÀ ˜ƒÀ ˜ËÀ ™À ™0À ™CÀ ™WÀ ™gÀ ™yÀ ™ÊÀ šÀ š;À šaÀ š“À šÊÀ ›À ›%À ›NÀ ›TÀ ›eÀ ›ˆÀ ›µÀ ›ÊÀ ›ØÀ œÀ œ6À œAÀ œHÀ œeÀ œ³À œËÀ À 7À ]À ¬À õÀ ûÀ !À MÀ {À À À ÏÀ ıÀ ŸÀ ŸÀ Ÿ;À ŸÀ Ÿ¨À ŸÓÀ  À  <À  ‹À  ÙÀ ¡	À ¡VÀ ¡¡À ¡ÚÀ ¢
+À ¢[À ¢¬À ¢»À ¢öÀ £À £eÀ £mÀ £sÀ £ÀÀ ¤À ¤"À ¤CÀ ¤jÀ ¤À ¤ÔÀ ¥À ¥À ¥À ¥TÀ ¥À ¥•À ¥¯À ¥ôÀ ¦À ¦WÀ ¦£À ¦òÀ §À §9À §=À §>À §‹À §×À §òÀ §øÀ ¨HÀ ¨_À ¨eÀ ¨ŸÀ ¨¥À ¨óÀ ©/À ©zÀ ©À ©¡À ©µÀ ©ÅÀ ©òÀ ª À ª7À ªYÀ ª`À ª±À ªÜÀ «	À «<À «]À «„À «¯À «ãÀ «ğÀ ¬1À ¬TÀ ¬}À ¬ªÀ ¬àÀ ­#À ­MÀ ­yÀ ­¥À ­èÀ ®À ®:À ®fÀ ®uÀ ®¦À ®ÙÀ ¯À ¯À ¯À ¯XÀ ¯pÀ ¯ŒÀ ¯“À ¯¯À ¯ÖÀ ¯÷À °%À °6À °7À °_À °À °±À °ÜÀ ±À ±GÀ ±OÀ ±UÀ ±VÀ ±†À ±¨À ±ùÀ ²À ²DÀ ²yÀ ²¡À ²ºÀ ²ïÀ ³À ³À ³HÀ ³fÀ ³uÀ ³¤À ³éÀ ´À ´BÀ ´]À ´”À ´¬À ´¹À ´ÙÀ ´ãÀ µÀ µÀ µ%À µeÀ µ À µÙÀ µÿÀ ¶EÀ ¶zÀ ¶´À ¶ËÀ ¶ğÀ ·À ·;À ·DÀ ·JÀ ·kÀ ·‡À ·ËÀ ·ÑÀ ·òÀ ¸À ¸LÀ ¸†À ¸ºÀ ¸èÀ ¹À ¹À ¹À ¹eÀ ¹±À ¹ÄÀ ¹ÊÀ ¹äÀ º$À º4À ºaÀ ºÀ º¦À ºÈÀ ºÏÀ ºğÀ »)À »QÀ »}À »‡À »À »À »ÂÀ »çÀ ¼8À ¼SÀ ¼À ¼ÀÀ ¼áÀ ½À ½À ½cÀ ½mÀ ½uÀ ½{À ½ À ½ÍÀ ¾	À ¾À ¾À ¾À ¾`À ¾ªÀ ¾çÀ ¾íÀ ¿5À ¿LÀ ¿RÀ ¿ŒÀ ¿’À ¿ÅÀ ¿üÀ À#À ÀtÀ ÀÀ À§À À¿À ÀßÀ ÁÀ ÁVÀ ÁgÀ ÁÀ ÁÏÀ Â
+À Â[À ÂœÀ ÂÏÀ ÃÀ Ã8À ÃsÀ Ã“À Ã¼À ÃïÀ ÄÀ ÄPÀ ÄgÀ ÄÀ Ä—À ÄÀ Ä²À ÄãÀ Ä÷À ÄşÀ ÅÀ Å?À Å@À ÅoÀ Å¢À ÅÙÀ ÆÀ Æ;À ÆhÀ ÆlÀ ÆmÀ ÆµÀ ÇÀ Ç3À Ç9À ÇSÀ Ç À Ç¼À ÇŞÀ ÇòÀ È
+À ÈRÀ È_À È¨À ÈöÀ ÉGÀ ÉmÀ É’À É˜À ÉœÀ ÉÀ ÉëÀ ÊÀ ÊÀ Ê`À Ê}À ÊƒÀ Ê½À ÊÃÀ ËÀ ËGÀ Ë’À Ë¨À Ë¹À ËÍÀ Ì
+À ÌÀ ÌbÀ Ì›À ÌÖÀ Ì×À ÍÀ Í8À Í]À ÍrÀ ÍyÀ Í•À ÍÖÀ Í×À Î!À ÎIÀ ÎÀ ÎÆÀ ÎüÀ Ï(À Ï^À ÏdÀ ÏeÀ Ï À ÏÙÀ ÏÿÀ ĞEÀ ĞzÀ Ğ´À ĞËÀ ĞğÀ ÑÀ Ñ;À ÑDÀ ÑJÀ ÑKÀ Ñ\À ÑšÀ Ñ¦À ÑÆÀ ÒÀ Ò(À ÒSÀ ÒtÀ ÒœÀ Ò¶À ÒÃÀ ÓÀ ÓdÀ Ó©À Ó×À ÔÀ Ô9À Ô„À ÔªÀ ÔàÀ ÔûÀ ÕÀ ÕÀ ÕMÀ ÕdÀ ÕmÀ Õ‘À Õ—À ÕËÀ ÕÌÀ ÕğÀ ÖÀ ÖbÀ Ö˜À ÖÒÀ ÖÿÀ ×À ×À ×NÀ ×™À ×ŸÀ ×¹À ×ûÀ Ø'À ØQÀ ØUÀ ØVÀ Ø¡À Ø§À ØôÀ Ù*À Ù0À ÙbÀ Ù­À ÙçÀ ÙøÀ Ú0À ÚXÀ Ú„À Ú³À ÚÎÀ ÛÀ Û:À ÛrÀ Û‡À ÛØÀ ÛíÀ ÜÀ Ü'À ÜYÀ Ü‰À ÜÍÀ ÜÖÀ ÜåÀ ÜìÀ İÀ İeÀ İ‹À İ±À İ·À İÙÀ İıÀ Ş<À Ş`À ŞuÀ Ş|À Ş€À ŞÀ Ş¹À Ş¿À ŞĞÀ ßÀ ßÀ ß#À ß\À ßbÀ ß”À ßšÀ ßêÀ ßğÀ à>À à}À à¾À àÖÀ àòÀ áÀ á4À á_À áfÀ áwÀ á³À áÛÀ â#À â\À â˜À âËÀ ãÀ ã#À ã$À ãYÀ ã“À ãÈÀ ä À äÀ äYÀ ä‡À äÈÀ äôÀ åÀ å6À ånÀ å„À å¦À åĞÀ åÛÀ æÀ æÀ æÀ æIÀ æJÀ æƒÀ æ»À æĞÀ ç!À ç6À çNÀ çpÀ ç À çäÀ çíÀ çüÀ èÀ è'À è(À èJÀ è^À èvÀ è“À è”À è·À èÙÀ éÀ é3À éjÀ énÀ éoÀ é¬À éğÀ éöÀ êDÀ ê“À ê¾À êÄÀ ëÀ ëVÀ ë\À ëÀ ëÈÀ ëñÀ ì/À ìTÀ ìeÀ ìÀ ìÅÀ ìùÀ í0À íKÀ íÀ í¨À íáÀ îÀ î.À îÀ î”À î®À îĞÀ ï À ïDÀ ïMÀ ï\À ïcÀ ï†À ïÄÀ ğÀ ğ/À ğSÀ ğŒÀ ğÕÀ ğÙÀ ğÚÀ ñ'À ñIÀ ñOÀ ñœÀ ñ¹À ñ¿À ñùÀ ñÿÀ òAÀ òƒÀ òÎÀ òäÀ òõÀ ó	À óFÀ óMÀ óÀ óèÀ ô7À ô8À ôqÀ ô¬À ô­À ôøÀ õ3À õ[À õrÀ õ¥À õ¼À õÅÀ õüÀ ö"À öCÀ ö]À ö˜À öÖÀ ÷À ÷SÀ ÷[À ÷wÀ ÷}À ÷~À ÷ÃÀ ÷óÀ øÀ ø"À ø(À ø)À øIÀ ørÀ øÁÀ øïÀ ù*À ùKÀ ùeÀ ùŒÀ ùÊÀ ú	À ú-À ú^À úiÀ úqÀ úwÀ ú¿À úâÀ ûÀ û.À û7À û\À ûcÀ ûÀ ûÀÀ ûÁÀ ûÒÀ üÀ üMÀ üˆÀ ü¨À üÜÀ ıÀ ı9À ıCÀ ıRÀ ı‰À ı‘À ıÒÀ ş À şAÀ şmÀ şzÀ ş¯À şµÀ şéÀ şêÀ ÿ%À ÿ^À ÿ„À ÿÊÀ ÿÿÀ 9À PÀ uÀ œÀ ÀÀ ÉÀ ÏÀ ĞÀÀmÀ‰À°ÀÕÀüÀ ÀDÀ’ÀÈÀÀ/À3À4ÀiÀoÀ‰ÀÌÀ	ÀÀOÀ“ÀÑÀÀ7ÀXÀrÀ˜À§ÀÊÀÒÀØÀ&À*À+ÀsÀÂÀÒÀØÀ#ÀIÀOÀœÀÅÀËÀÀÀ4À~ÀËÀãÀöÀ	
+À	&À	wÀ	ˆÀ	¾À	ùÀ
+À
+QÀ
+ˆÀ
+ÃÀ
+ÉÀÀGÀ“ÀÃÀğÀ À1À8ÀgÀ¥À«ÀîÀÿÀÀBÀyÀÀÎÀÀEÀRÀÀ‡À¢ÀÍÀÀ ÀCÀ‡À°ÀîÀÀ+À\ÀgÀoÀ•ÀÌÀÀLÀeÀÀ›À£À©ÀÑÀóÀ&À]À‘ÀÉÀÀ>ÀBÀCÀ|À‚ÀœÀåÀ6ÀÀÈÀìÀÀÀÀ^ÀdÀ°ÀèÀîÀ:ÀQÀ™À°ÀÌÀàÀÀ%À&ÀvÀÃÀÓÀÚÀ!ÀTÀ’À­ÀØÀ!À"ÀnÀšÀÓÀÀÀCÀPÀÀÈÀÀ0ÀcÀ‹À×ÀÀ,À_À«ÀßÀÀBÀŠÀ»ÀÖÀõÀ4ÀrÀÀÅÀÿÀÀGÀ}ÀÇÀÖÀëÀøÀ !À HÀ hÀ ’À ÕÀ âÀ! À!IÀ!rÀ!ŒÀ!ÕÀ"À"hÀ"˜À"ÈÀ#À#À#jÀ#}À#¡À#íÀ#ùÀ$4À$EÀ$À$‰À$ÁÀ%À%DÀ%oÀ%­À%õÀ&À&)À&SÀ&œÀ&µÀ&ÇÀ&ØÀ&ıÀ'À'.À'gÀ'oÀ'»À'îÀ(À(À(IÀ(tÀ(ŒÀ(™À(æÀ)
+À)"À)/À)]À)eÀ)}À)…À)‹À)ÁÀ)åÀ*À*&À*\À*}À*À*‚À*ÊÀ*ĞÀ+À+aÀ+›À+¹À+ÿÀ,À,BÀ,€À,›À,ÅÀ-À-*À-NÀ-†À-¼À-ÿÀ.@À.€À.°À.ğÀ/À/]À/£À/éÀ0À0LÀ0À0«À0ÑÀ1À1.À1fÀ1À1 À1ßÀ2À28À2pÀ2ªÀ2ÈÀ2òÀ3(À3rÀ3À3–À3£À3ÌÀ3èÀ4À42À4uÀ4‚À4ÆÀ4úÀ5À57À5€À5ÆÀ6À6_À6À6İÀ7À7À7YÀ7›À7®À7ÚÀ7æÀ81À8BÀ8_À8©À8³À8õÀ9À9bÀ9jÀ9ªÀ9ĞÀ:
+À:?À:oÀ:­À:ãÀ;
+À;À;QÀ;À;ĞÀ;ÛÀ;ãÀ<'À<rÀ<¨À<İÀ=À=À=VÀ=À=ËÀ=ñÀ>À>>À>_À>¦À>òÀ>úÀ? À?dÀ?ªÀ?°À?îÀ@À@0À@FÀ@aÀ@‘À@»À@äÀA/ÀA<ÀA€ÀA°ÀA¶ÀAâÀBÀB2ÀBTÀB‚ÀBÌÀBğÀC<ÀCpÀCÀC•ÀC™ÀCšÀCàÀC÷ÀCıÀDLÀD™ÀDÎÀDÔÀDîÀDôÀE%ÀEnÀE¿ÀEàÀFÀFAÀFnÀF¬ÀFÅÀFÉÀFÊÀGÀGÀG[ÀGaÀG›ÀG¡ÀG»ÀHÀH7ÀHlÀH}ÀH˜ÀHÒÀHÙÀI*ÀIeÀIÀIÜÀJ$ÀJ[ÀJ—ÀJ°ÀJ×ÀK ÀK&ÀK1ÀK9ÀK?ÀK@ÀK[ÀK{ÀK¬ÀKïÀKüÀLÀL!ÀL"ÀLYÀL‚ÀLÁÀLêÀMÀM(ÀM1ÀM7ÀM]ÀM“ÀMÍÀMúÀMşÀMÿÀNMÀNzÀN€ÀNšÀNßÀOÀO ÀO@ÀOaÀO’ÀO–ÀO—ÀOİÀP)ÀPdÀPjÀP¸ÀP¾ÀPîÀQ/ÀQ0ÀQvÀQ¸ÀQçÀQíÀR(ÀRIÀROÀRxÀRºÀRşÀRÿÀSPÀSVÀS£ÀSòÀT:ÀT@ÀTfÀT–ÀTãÀTûÀUÀU#ÀU$ÀUsÀU„ÀUŠÀU¤ÀUïÀUğÀV6ÀV}ÀV«ÀV±ÀVğÀWÀWÀW>ÀWmÀWnÀW½ÀXÀX>ÀX\ÀXbÀXcÀX“ÀX™ÀXêÀY%ÀY+ÀYxÀYµÀY¶ÀYÚÀYóÀZ(ÀZgÀZ‚ÀZ³ÀZ¹ÀZºÀZõÀ[?À[@À[‰À[½À[¾À\À\NÀ\TÀ\¢À\îÀ]7À]=À]bÀ]›À]ÜÀ]İÀ^-À^nÀ^tÀ^ÂÀ_À_ZÀ_`À_„À_ÇÀ`
+À`À`KÀ`”À`•À`ÔÀaÀaÀaKÀa‡ÀaˆÀaËÀbÀbÀbHÀb‚ÀbƒÀbÊÀcÀcÀcZÀc¡Àc¢ÀcñÀd*Àd+ÀdsÀdyÀdÉÀdñÀd÷Àe>Àe`Àe¤Àe¥ÀeõÀfÀfÀfYÀfªÀfÂÀfÈÀgÀg/ÀggÀghÀg˜ÀgÀgæÀhÀhNÀhTÀh{Àh‘Àh¢Àh¾ÀhÙÀhßÀhàÀiÀi$ÀiJÀi”Ài•ÀiÔÀiÚÀj
+ÀjMÀj{Àj|Àj¹Àj¿ÀjïÀk8Àk9ÀknÀktÀkÀÀkèÀkîÀl=ÀlŒÀlÜÀm,Àm2Àm}Àm”ÀmÅÀnÀnÀnPÀnÀnçÀníÀoÀoJÀoKÀošÀoéÀp/Àp5Àp…ÀpÁÀpÇÀpğÀq Àq!ÀqmÀq¹ÀqıÀrÀr+ÀrUÀrVÀr˜ÀrÀræÀs(ÀsXÀsˆÀsÀÀsÁÀtÀt^ÀtnÀttÀt±Àt·ÀuÀu!Àu'ÀuAÀuƒÀu„ÀuÓÀv Àv&ÀvnÀv¨ÀvÉÀw	Àw
+ÀwSÀw{Àw|Àw³ÀwÛÀwÜÀx)ÀxxÀx¹ÀyÀy*ÀycÀy™ÀyŸÀy ÀyğÀz"Àz(ÀzvÀzÁÀzÓÀ{$À{iÀ{jÀ{¹À|	À|%À|tÀ|uÀ|ÆÀ}À}BÀ}mÀ}nÀ}¬À}ÌÀ}ÒÀ~À~dÀ~uÀ~”À~ÂÀ~ãÀ~şÀÀ@ÀMÀqÀ“ÀµÀæÀìÀ€ À€$À€%À€aÀ€À€…À€»À€İÀ€ıÀ=ÀNÀ~ÀªÀÓÀîÀ‚À‚8À‚EÀ‚iÀ‚œÀ‚¾À‚íÀ‚óÀƒ7Àƒ;Àƒ<ÀƒVÀƒ™ÀƒêÀ„8À„‡À„šÀ„ÛÀ…À…À…-À…1À…2À…XÀ…}À…±À…æÀ†À†"À†2À†}À†±À†ùÀ‡À‡À‡À‡nÀ‡•À‡»À‡ïÀˆ9ÀˆTÀˆ‹Àˆ¬Àˆ×À‰À‰4À‰]À‰gÀ‰À‰ÍÀŠÀŠ+ÀŠWÀŠ‰ÀŠ¤ÀŠµÀŠàÀ‹
+À‹;À‹qÀ‹–À‹½À‹ÉÀ‹öÀŒ/ÀŒWÀŒ~ÀŒŠÀŒ®ÀŒ÷ÀÀOÀŠÀ–À À¨ÀÆÀíÀÀ?ÀxÀªÀæÀ6ÀkÀªÀïÀùÀÀÀÀÀUÀœÀ¼ÀúÀ‘.À‘cÀ‘iÀ‘¯À‘íÀ’À’7À’=À’>À’sÀ’‹À’ÌÀ’úÀ“8À“hÀ“‰À“£À“ÏÀ“ğÀ”À”À”'À”6À”dÀ”{À”…À”µÀ”½À”ÚÀ”àÀ•	À•À•"À•SÀ•fÀ•lÀ•mÀ•™À•¬À•°À•±À•éÀ–!À–jÀ–À–ÒÀ— À—;À—\À—vÀ—¿À—ßÀ˜(À˜TÀ˜lÀ˜ŒÀ˜ªÀ˜·À˜ÈÀ˜íÀ˜÷À˜ÿÀ™À™À™"À™#À™pÀ™À™äÀš+Àš|Àš€Àš‚ÀšƒÀšÔÀ›À›7À›PÀ›lÀ›‰À›¦À›¿À›ÙÀœÀœVÀœÀœ´ÀœÚÀÀ'ÀOÀxÀyÀ´ÀºÀúÀ'ÀGÀfÀ†ÀŒÀÀÉÀïÀŸÀŸ5ÀŸnÀŸ¨ÀŸ®ÀŸ¯ÀŸùÀ À ?À [À xÀ ~À À µÀ »À ßÀ ùÀ¡À¡À¡À¡kÀ¡¶À¡ØÀ¢À¢#À¢DÀ¢JÀ¢KÀ¢šÀ¢èÀ£À£2À£QÀ£WÀ£XÀ£¡À£ÔÀ£üÀ¤À¤9À¤YÀ¤_À¤`À¤¬À¤åÀ¤æÀ¥3À¥tÀ¥zÀ¥¹À¥çÀ¥ÿÀ¦#À¦EÀ¦KÀ¦LÀ¦šÀ¦ÔÀ¦ÚÀ§+À§rÀ§¾À§ÊÀ§ûÀ¨À¨9À¨ZÀ¨~À¨À¨ĞÀ¨ÖÀ©%À©hÀ©nÀ©®À©ÜÀªÀªÀªcÀª²ÀªæÀ«À«#À«DÀ«JÀ«KÀ«–À«²À«óÀ¬À¬/À¬5À¬6À¬qÀ¬wÀ¬¸À­À­À­SÀ­œÀ­«À­±À®À®8À®]À®—À®˜À®äÀ¯0À¯zÀ¯À¯¼À¯çÀ¯íÀ¯ïÀ¯ğÀ°>À°yÀ°¡À°íÀ±=À±À±ÚÀ±óÀ±ùÀ²BÀ²bÀ²dÀ²eÀ²›À²ŸÀ²İÀ²ùÀ³À³À³8À³9À³_À³`À³wÀ³ŸÀ³ÄÀ³óÀ³õ    CaseHeadOrDefaultInfo"JoinedPatternVariableInconsistencyJoinedPatternVariableLocationMapPatternEntryRecordPatternFieldRelationalOperatorKindRelationalOperatorResolutionSwitchExpressionMemberInfoSwitchStatementMemberInfoTypeAnalyzerTypeAnalyzerErrorsTypeAnalyzerErrorsBaseTypeAnalyzerOptions  Õ

@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "86040217249",
+    "project_id": "studentapp-37358",
+    "storage_bucket": "studentapp-37358.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:86040217249:android:ca6633d8bf45aabc0792e0",
+        "android_client_info": {
+          "package_name": "com.example.campus_event_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAlZJ_BKvG7OLq_I8isQT6lH4c2RZligXc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:86040217249:android:01c6ba4bdb2814490792e0",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAlZJ_BKvG7OLq_I8isQT6lH4c2RZligXc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,361 @@
+€ÆDATA_VERSIONallowedNumberOfContextsToWrite
+_scheduler_logger_resourceProvider
+_byteStore_infoDeclarationStore_externalSummaries_fileContentCache_unlinkedUnitStore_fileContentStrategy	_packages_sourceFactorymacroSupport
+ownedFilesdeclaredVariablesanalysisContext_saltForUnlinked_saltForElements_saltForResolution_priorityFiles_pendingFileChanges_accumulatedAffected_pendingFileChangesCompleters_requestedFiles_requestedLibraries_resolveForCompletionRequests_hasAvailableFilesDiscovered _definingClassMemberNameRequests_referencingNameRequests_errorsRequestedFiles_indexRequestedFiles_unitElementRequestedFiles_disposeRequests_lastProducedSignatures_priorityResults_resolvedLibraryCache_exceptionController_searchtestView_fsState_fileTrackerenableIndex)shouldReportInconsistentAnalysisException_libraryContext_hasDartCoreDiscovered_hasLibrariesDiscoveredtestingData	_disposedanalysisOptionsMap
+addedFilesaddedFiles2analysisOptionscurrentSessionenabledLegacyPluginNames
+exceptionsfsStatehasPendingFileChanges
+knownFileslibraryContextnamenumberOfFilesToAnalyzepriorityFilespriorityFiles2resourceProvider	schedulersearchsourceFactoryworkPriority_hasFilesToAnalyzeaddFileaddFile2afterPerformWorkapplyPendingFileChangesbuildPackageBundle
+changeFilechangeFile2clearLibraryContextdiscoverAvailableFilesdispose2getAnalysisOptionsForFilegetCachedResolvedUnitgetCachedResolvedUnit2	getErrorsgetFilesDefiningClassMemberNamegetFilesReferencingNamegetFileSyncgetFileSync2getIndex	getIndex2getLibraryByUrigetParsedLibrarygetParsedLibrary2getParsedLibraryByUrigetResolvedLibrarygetResolvedLibraryByUrigetResolvedUnitgetResolvedUnit2getUnitElementgetUnitElement2parseFileSyncparseFileSync2performWork
+removeFileremoveFile2resolveForCompletion _addDeclaredVariablesToSignature_analyzeFile_analyzeFileImpl_applyPendingFileChanges"_clearLibraryContextAfterException_createErrorsResultFromBytes_createErrorsResultImpl_createFileTracker_createResolvedUnitImpl_discoverDartCore_discoverLibraries_ensureMacroGeneratedFiles	_fillSalt_fillSaltForElements_fillSaltForResolution_fillSaltForUnlinked
+_getErrors_getErrorsFromSerialized _getFilesDefiningClassMemberName_getFilesReferencingName	_getIndex_getResolvedLibrary_getResolvedUnitKey_getResolvedUnitSignature_getUnitElement_hasLibraryByUri_isAbsolutePath_isLibraryWithPriorityFile_maybeDispose_newMissingDartLibraryResult
+_onNewFile_produceErrors#_removePotentiallyAffectedLibraries_reportException_resolveForCompletion_storeExceptionContext_throwIfNotAbsolutePath_updateHasErrorOrWarningFlagnothinggeneralgeneralWithErrorsgeneralImportChangedgeneralChangedchangedFilespriorityinteractive
+completion_MS_BEFORE_PUMPING_EVENT_QUEUE_NUMBER_OF_EVENT_QUEUE_PUMPINGSdriverWatchereventsController_events_drivers_hasWork_statusSupport_startedoutOfBandWorkeraccumulatedPerformanceevents	isStarted	isWorkingaddnotifyremovestartwaitForIdle_run_pumpEventQueue
+fileSystemdrivernumOfAnalyzedLibrariesfileTrackerloadedLibraryUriSetpriorityResultsaddedDriverremovedDriverdecodeencode_lintCodeByUniqueNamefilePathfileContentMap	exception
+contextKeyaddAddedaddKnownpathkindtoStringchange	completeroffsetperformanceAnalysisDriverAnalysisDriverPriorityAnalysisDriverSchedulerAnalysisDriverTestViewDriverWatcherErrorEncodingExceptionResult
+OwnedFilesSchedulerWorker_FileChange_FileChangeKind'_GetFilesDefiningClassMemberNameRequest_GetFilesReferencingNameRequest_ResolveForCompletionRequestµAnalysisContextAnalysisEngineAnalysisOptionsAnalysisOptionsImplSourceFactoryAnalysisResultintPerformanceLogResourceProvider	ByteStoreInfoDeclarationStoreSummaryDataStoreContentCacheFileContentCacheUnlinkedUnitStoreStoredFileContentStrategyPackagesMacroSupportDeclaredVariablesDriverBasedAnalysisContext
+Uint32ListStringList_applyFileChangesSynchronouslySet	CompleterSomeResolvedUnitResultSomeResolvedLibraryResultboolSomeErrorsResultAnalysisDriverUnitIndexSomeUnitElementResultvoidMapResolvedUnitResultResolvedLibraryResultImplStreamControllerSearchFileSystemStateFileTrackerLibraryContextTestingDataAnalysisOptionsMap
+Deprecated	byteStorefileContentCache	ephemeralunlinkedUnitStoreUnlinkedUnitStoreImplinfoDeclarationStoreNoOpInfoDeclarationStoreloggerpackagesexternalSummariesretainDataForTestingdriverAssertionErroranalysisOptionsMapforSharedOptionsadd
+addedFilesFilemapgetFiletoSetfirstOrDefaultAnalysisSessionImplelementFactoryanalysisSessioncontextRootoptionsFileenabledLegacyPluginNamesStreamstream
+isNotEmpty	FileState
+knownFilestestDatalibraryContextdeclaredVariablessourceFactorymacroSupportpackagesFilefileSystemStaterootpathnumberOfPendingFilestoListgrowablekeys
+differenceforEachremoveclearaddAllnotifyeinteractive
+completionisFilePendingprioritygeneralhasChangedFileschangedFileshasPendingChangedFilesgeneralChangedhasPendingImportFilesgeneralImportChangedhasPendingErrorFilesgeneralWithErrorshasPendingFilesnothinghasUriisDartpathContextparsedFileStateCacheFutureDisposedAnalysisContextResultfuturevalueuriListPackageBundleReader	Uint8ListUriPackageBundleSdkBundleWriter
+dynamicRefPackageBundleBuilderuritoStringLibraryElementResultelementLibraryElementImplwriteLibraryElement
+addLibraryunitssourcefinishresolutionBytessdkpackageBundleSdkchangedisposegetFileForPathdartSdksdkLibraries
+mapDartUri
+sdkLibrary	shortNamefullNameFoldergetChildrenchild
+packageMapvaluesflattenedToListfoldercompleterListcompletecompleteErrorexperimental
+getOptionsErrorsResultInvalidPathResultNotPathOfUriResultlibraryForMacroaddKeylibrary	completer
+FileResultSomeFileResultFileResultImplsession	fileStateArgumentErrorSomeLibraryElementResulturiCacheparseisEmptyrootReferencegetChildLibraryElementResultImplgetFileForUriCannotResolveUriResultUriResolutionFilefilekindLibraryFileKindPartFileKindNotLibraryButPartResultUnimplementedErrorruntimeType
+unitResultUnitElementResultInvalidResultUnspecifiedInvalidResultUriResolutionExternalLibrarygetLibraryElementParsedLibraryResultSomeParsedLibraryResultParsedUnitResultfilesunitFileParsedLibraryResultImplUriOfExternalLibraryResultResolvedLibraryResultcachedsendCachedToStreameventsControllerSomeParsedUnitResultRecordingErrorListenerCompilationUniterrorListenerperformanceOperationPerformanceImplParsedUnitResultImpluniterrorsremoveLastOrNullrequest	exception
+stackTracefirstKeyanyPendingFileResolvedForCompletionResultImploffsetApiSignaturevariableNamesaddIntlengthget	addStringaccumulatedPerformancerunAsyncfileWasAnalyzed	asLibrarywritelnnumOfAnalyzedLibrariesAnalyzeFilecompleteAllloadtargetLibrary
+docImportsimportLibraryImportWithFileimportedLibrarylibraryFileKindanalysisOptionslibraryOfUri2TypeSystemOperations
+typeSystemstrictCastsLibraryAnalyzerinheritanceManagertestingDatatypeSystemOperationsanalyzeResolvedUnitResultImpl	indexUnitAnalysisDriverUnitIndexBuilder!AnalysisDriverResolvedUnitBuilderencodeerrorindextoBufferputGetfirstlibraryElement
+fileChangeaddFile
+changeFile
+removeFileverifyChangedFilesIfNeededErrorsResultImplGetErrorsFromBytesAnalysisDriverResolvedUnit
+fromBufferAnalysisErrorresourcecontentlineInfo	isLibraryisMacroPartisPartFeatureSetProviderbuildresourceProvider	workspacefileContentStrategyprefetchFilesisGenerated	onNewFile
+fileSystemUnitAnalysisResultdiscoverReferencedFileslibraryKindlibraryCycleimportsMacroClasshasMacroFilesCreatedtoUint32ListaddBoolenableDebugResolutionMarkerscontributeToResolutionSaltAnalysisDriverUnitErrordecodedefinedClassMemberNamescontainsnamereferencedNamesaddUint32ListworkspacePackage
+PubPackage
+pubPackagepubspecContentanalyzerUseNewElementsContenturiStrapiSignature	signaturecontentHashtoHexcomputeUnitElementUnitElementResultImplexists
+isAbsolutetmp	errorCodeCompileTimeErrorCodeMISSING_DART_LIBRARY	arguments
+ownedFilesaddAddedaddKnownbytescollectAffecteddisposeLibraryCyclereplaceAnalysisSessionObject
+StackTraceCaughtExceptionCaughtExceptionWithFilesfileContentMapentriesnestedkeyfilePath
+contextKeyanalysisContextgetAnalysisOptionsForFileanalyzeForCompletionunitElement
+parsedUnitresolvedNodes"AnalysisDriverExceptionFileBuildersorta	compareTob%AnalysisDriverExceptionContextBuilderDateTimenowmonthdayhourminutesecondmillisecondyearhasErrorOrWarningErrorSeverityerrorSeverityERRORMonitorStatusSupportAnalysisStatusWorkingAnalysisStatusIdlepriorityFilesgetResolvedUnitgetResolvedLibrarycurrentStatus	isWorking_hasFilesToAnalyzeaddedDrivertransitionToWorkingremovedDriver
+StateErrorwaitForIdle	StopwatchstartPerformanceLogSectionelapsedMillisecondsresetsignal_maybeDispose_applyPendingFileChangesenterworkPriorityperformWorktransitionToIdleexitafterPerformWorkdelayedDurationzeroFileSystemTestDataLibraryContextTestDatafileSystemTestData_fileTrackerchildren_priorityResultsSource
+uniqueName	ErrorCodeerrorCodeByUniqueNameinstanceinstrumentationServicelogErrorDiagnosticMessageImplcontextMessagesmessageurl	forValuescorrectionMessage
+correctionAnalysisDriverUnitErrorBuilderDiagnosticMessageBuildermessageText
+includeUrlRegistryruleRegistrycodeForUniqueNamecontainsKeyoverrideKVremoveSuffix	noExtPathprovider ÚLŠ›n¾íL%Z@.Õ  7  €Ù   
+dart:async  €î   dart:typed_data  	   6package:analyzer/dart/analysis/declared_variables.dart  J   +package:analyzer/dart/analysis/results.dart  €   "package:analyzer/dart/ast/ast.dart  ­   !package:analyzer/error/error.dart  Ù   $package:analyzer/error/listener.dart  ‚   )package:analyzer/exception/exception.dart  ‚<   -package:analyzer/file_system/file_system.dart  ‚t   #package:analyzer/source/source.dart  ‚¢   *package:analyzer/src/context/packages.dart  ‚×   <package:analyzer/src/dart/analysis/analysis_options_map.dart  ƒ   2package:analyzer/src/dart/analysis/byte_store.dart  ƒ[   Epackage:analyzer/src/dart/analysis/driver_based_analysis_context.dart  ƒ«   ƒèƒëeventsƒë4package:analyzer/src/dart/analysis/driver_event.dart  ƒô   <package:analyzer/src/dart/analysis/feature_set_provider.dart  „;   :package:analyzer/src/dart/analysis/file_content_cache.dart  „€   2package:analyzer/src/dart/analysis/file_state.dart  „½   4package:analyzer/src/dart/analysis/file_tracker.dart  „ü   -package:analyzer/src/dart/analysis/index.dart  …4   >package:analyzer/src/dart/analysis/info_declaration_store.dart  …}   8package:analyzer/src/dart/analysis/library_analyzer.dart  …À   7package:analyzer/src/dart/analysis/library_context.dart  †   :package:analyzer/src/dart/analysis/performance_logger.dart  †G   /package:analyzer/src/dart/analysis/results.dart  †   .package:analyzer/src/dart/analysis/search.dart  †º   /package:analyzer/src/dart/analysis/session.dart  †ô   .package:analyzer/src/dart/analysis/status.dart  ‡-   4package:analyzer/src/dart/analysis/testing_data.dart  ‡l   ;package:analyzer/src/dart/analysis/unlinked_unit_store.dart  ‡²   .package:analyzer/src/dart/element/element.dart  ‡ë   =package:analyzer/src/dart/resolver/flow_analysis_visitor.dart  ˆ3   /package:analyzer/src/diagnostic/diagnostic.dart  ˆm   %package:analyzer/src/error/codes.dart  ˆ   -package:analyzer/src/exception/exception.dart‰‰VAnalysisContextAnalysisEngineAnalysisOptionsAnalysisOptionsImpl ˆÕ   *package:analyzer/src/generated/engine.dart‰Œ‰SourceFactory ‰Y   *package:analyzer/src/generated/source.dart  ‰¡   ‰Ñ‰Ôlinter‰Ô'package:analyzer/src/lint/registry.dart  ‰İ   /package:analyzer/src/summary/api_signature.dart  Š   (package:analyzer/src/summary/format.dart  ŠJ   %package:analyzer/src/summary/idl.dart  Šz   7package:analyzer/src/summary/package_bundle_reader.dart  Š¼   3package:analyzer/src/summary2/ast_binary_flags.dart  Šú   0package:analyzer/src/summary2/bundle_writer.dart  ‹5   (package:analyzer/src/summary2/macro.dart  ‹h   8package:analyzer/src/summary2/package_bundle_format.dart  ‹«   ‹İ‹à
+file_paths‹à)package:analyzer/src/util/file_paths.dart  ‹í   @package:analyzer/src/util/performance/operation_performance.dart  Œ8   4package:analyzer/src/utilities/extensions/async.dart  Œw   9package:analyzer/src/utilities/extensions/collection.dart  Œ»   5package:analyzer/src/utilities/extensions/string.dart  Œû   -package:analyzer/src/utilities/uri_cache.dart  3   'package:analyzer/src/workspace/pub.dart  e   "package:collection/collection.dart  ’   package:meta/meta.dartÀ ˜ À_"Šˆ M€›€×€Ø€íI¬Ø‚‚;‚s‚¡‚ÖƒƒZƒªƒó„:„„¼„û…3…|…¿††F†€†¹†ó‡,‡k‡±‡êˆ2ˆlˆœˆÔ‰‰X‰ ‰ÜŠŠIŠyŠ»Šù‹4‹g‹ª‹ìŒ7ŒvŒºŒú2d‘²³ìğAÜ)xÈTˆŒÙ‘‘‘=‘A‘‘Á‘Å’’Y’¦’Ş’â“4“…“º“¾”	”X”ª”®”ñ••X••€•Ì––F–G–”–¬–Ø–Ù——<—=—q———Õ—Û˜˜.˜/˜q˜w˜¬˜à˜á™.™|™‘™¿™Àš	š*šVšWš š·šåšæ›#›$›k›‡›ˆ›Ô›ëœœœ:œ^œ_œªœßœÿ *WX—ÆÇ<=~­®òŸ#Ÿ$ŸeŸŠŸ‹ŸÕ 	 
+ T l • – à¡%¡&¡n¡°¡ÿ¢ ¢H¢¢«¢é¢ê££e£f£ £Í£Î¤¤D¤w¤x¤°¤ø¤ù¥@¥|¥Ë¥Ì¦¦P¦o¦¬¦­¦ı§>§c§§§ì¨:¨o¨p¨½¨÷¨ø©#©b©c©‘©Ü©İªªPª{ª|ª§ªÄªÅªïªğ«««?«`«a«‘«««¬«ñ¬)¬*¬c¬†¬‡¬Ã¬ê¬ë­4­~­›­Ã­Ä®®B®d®e®®€®Å®ù®ú¯+¯1¯€¯Ê¯İ°°1°a°ƒ°­°Í°ä°ù±±G±q±±Å±ï²²=²x²¡²Ë²ò³³%³S³s³³İ´(´H´ˆ´¢´À´èµµ^µ¢µÆµãµä¶¶^¶•¶Ö¶ò·H·N·q·‘·Ñ·Ş¸T¸‰¸¸¸Ù¸Ú¸ô¹¹*¹.¹/¹{¹´¹µ¹Í¹ëº(º,º-ºiº¨ºôºõ» »K»…»‰»Š»Û¼¼V¼£¼Ì½½3½h½½£½·½»½¼½ö¾?¾@¾e¾¾‘¾Õ¾Ö¿%¿u¿¨¿à¿áÀ @!À @GÀ @vÀ @ À @ÒÀ @éÀ AÀ A9À AgÀ A“À A¸À AÚÀ BÀ BFÀ BgÀ BnÀ BrÀ BsÀ B³À BöÀ B÷À C0À CwÀ CxÀ CÅÀ DÀ DÀ D\À DbÀ D À D¦À DñÀ E9À E„À E¶À EĞÀ EáÀ FÀ F7À FSÀ F}À F–À FšÀ F›À F¶À FßÀ GÀ GÀ GÀ GgÀ G¥À G¦À GİÀ GŞÀ HÀ H.À H/À H~À H•À HÊÀ HËÀ IÀ I;À IbÀ I“À I™À IÍÀ IıÀ JÀ J)À JZÀ J`À JŠÀ J»À JÁÀ JøÀ K)À K/À K^À KÀ K•À KÁÀ KòÀ KøÀ L#À LTÀ LZÀ L‹À L¼À LÂÀ LçÀ MÀ MCÀ MuÀ MÀ M‡À MÀ M·À MäÀ MêÀ NÀ NDÀ NJÀ NyÀ N­À N³À NáÀ OÀ O!À ONÀ O…À O‹À O³À OàÀ OæÀ PÀ PGÀ PMÀ PxÀ P|À P}À P­À PÍÀ PñÀ QÀ QAÀ QkÀ Q‘À Q½À QôÀ R#À RNÀ RÀ R¤À R¨À R©À RúÀ SÀ SÀ SHÀ SNÀ SœÀ SºÀ SİÀ SÿÀ TÀ TÀ TTÀ TtÀ T™À T¸À TèÀ TñÀ UÀ UÀ UÀ UÀ U,À UIÀ UaÀ UeÀ UfÀ U‚À U­À U±À U²À VÀ V@À VFÀ VÀ VŞÀ W*À WvÀ WÁÀ X
+À X=À XgÀ X£À XÔÀ YÀ Y'À Y4À YsÀ Y”À YÄÀ YÊÀ YÎÀ YÏÀ ZÀ ZNÀ ZTÀ Z†À Z¯À ZÏÀ Z÷À [À [<À [=À [bÀ [ƒÀ [ŠÀ [ÁÀ [ÂÀ [áÀ \À \=À \pÀ \ºÀ \ôÀ \õÀ ]À ]0À ]YÀ ]…À ]œÀ ]§À ]¯À ]µÀ ]¶À ]éÀ ]êÀ ^À ^LÀ ^iÀ ^pÀ ^tÀ ^uÀ ^ÁÀ _À _À _HÀ _NÀ _ À _¦À _òÀ `?À `‹À `¨À `®À `øÀ aEÀ a’À a±À aÒÀ aõÀ bÀ b%À b+À blÀ bŒÀ b±À bĞÀ cÀ cÀ c'À c-À c1À c2À cJÀ cjÀ c…À c‰À cŠÀ cØÀ d$À dsÀ dÃÀ d×À döÀ eÀ e2À e6À e7À eƒÀ eÓÀ fÀ f+À f9À f?À fhÀ fiÀ f†À f©À fÎÀ fÔÀ fÕÀ fôÀ g(À g]À gœÀ gÁÀ gèÀ gğÀ göÀ g÷À h%À h1À hiÀ h›À hºÀ hİÀ iÀ iBÀ iPÀ ixÀ i À i¬À i¶À iËÀ iÑÀ iÒÀ j À j:À jqÀ j•À jºÀ jÂÀ jÈÀ jÌÀ jÍÀ kÀ k2À kYÀ koÀ k”À k•À k½À kùÀ l&À lcÀ lkÀ lqÀ l’À l“À lËÀ løÀ m5À m=À mCÀ m`À maÀ m¤À mÑÀ nÀ nÀ nÀ nDÀ nEÀ nƒÀ n°À níÀ nõÀ nûÀ oÀ oÀ oZÀ ošÀ o À oËÀ oÌÀ oåÀ pÀ pÀ pÀ pNÀ pÀ p­À pëÀ qÀ qÀ qeÀ qµÀ qÙÀ qßÀ rÀ rÀ riÀ r¤À rÇÀ rêÀ rîÀ rïÀ sÀ sLÀ stÀ sxÀ syÀ sÅÀ sçÀ síÀ tÀ t%À tqÀ tµÀ tïÀ uÀ u,À uIÀ uRÀ uXÀ uYÀ u{À u–À u´À u½À uÃÀ uÄÀ uÙÀ uôÀ vÀ v&À v,À v-À vlÀ v›À vÍÀ vÿÀ wÀ wÀ w À wSÀ wƒÀ wœÀ w¹À w½À w¾À xÀ xTÀ xxÀ x¹À xìÀ yÀ y*À y.À y/À ytÀ y»À yßÀ zÀ zCÀ z\À zÀ z…À z†À zÍÀ zÓÀ {À {1À {SÀ {uÀ {{À {|À {°À {ËÀ {êÀ |À |À |À |À |&À |QÀ |tÀ |xÀ |yÀ |ÇÀ }À }"À }]À }€À }˜À }ÏÀ }ÕÀ }÷À ~À ~À ~À ~ZÀ ~‰À ~»À ~ìÀ ~òÀ ~óÀ À HÀ wÀ À ­À ±À ²À ÈÀ €À €"À €&À €'À €xÀ €ÆÀ À TÀ zÀ {À ¬À ÓÀ ‚À ‚SÀ ‚zÀ ‚¥À ‚×À ‚ßÀ ‚åÀ ‚æÀ ƒÀ ƒ-À ƒ>À ƒgÀ ƒÀ ƒ®À ƒÕÀ „ À „,À „=À „€À „ŠÀ „‹À „ÅÀ „ôÀ …;À …EÀ …FÀ …ŒÀ …ÂÀ …íÀ †#À †\À †fÀ †gÀ †…À †°À †æÀ ‡À ‡GÀ ‡„À ‡¶À ‡¼À ‡ÀÀ ‡ÁÀ ˆÀ ˆÀ ˆEÀ ˆÀ ˆ¡À ˆÃÀ ˆÉÀ ˆÊÀ ˆìÀ ‰À ‰À ‰À ‰DÀ ‰^À ‰À ‰¨À ‰ĞÀ ‰İÀ ŠÀ Š"À Š#À ŠIÀ ŠpÀ Š”À ŠÄÀ ŠñÀ ‹À ‹$À ‹AÀ ‹GÀ ‹HÀ ‹lÀ ‹‹À ‹ŸÀ ‹¦À ‹ªÀ ‹«À ‹ÉÀ ŒÀ Œ*À Œ.À Œ/À ŒzÀ ŒµÀ ŒãÀ ŒùÀ 
+À 3À \À ˆÀ ³À àÀ æÀ êÀ ëÀ 9À ‰À ¿À ÅÀ ÷À ıÀ OÀ UÀ  À îÀ <À …À ĞÀ áÀ ‘-À ‘OÀ ‘qÀ ‘wÀ ‘xÀ ‘šÀ ‘½À ‘ÃÀ ‘ÄÀ ‘ÙÀ ‘ôÀ ’À ’&À ’,À ’-À ’eÀ ’zÀ ’€À ’À ’½À ’ëÀ “À “!À “%À “&À “tÀ “ÃÀ “ùÀ “ÿÀ ”JÀ ”˜À ”æÀ •/À •zÀ •‹À •ØÀ –À –À –-À –VÀ –À –­À –ØÀ —À —À —À —À —_À —§À —İÀ —ãÀ ˜À ˜À ˜mÀ ˜sÀ ˜ÄÀ ™À ™SÀ ™YÀ ™¨À ™úÀ šJÀ š˜À šÍÀ ›À ›6À ›XÀ ›sÀ ›À ›™À ›ŸÀ › À ›ÂÀ ›İÀ ›ûÀ œÀ œ
+À œÀ œ,À œ2À œrÀ œÀ œ°À œãÀ œíÀ À À  À !À 6À QÀ zÀ ƒÀ ‰À ŠÀ ÉÀ øÀ *À VÀ \À ]À wÀ °À ÚÀ óÀ ŸÀ ŸÀ ŸÀ Ÿ2À ŸoÀ ŸšÀ Ÿ¶À ŸÇÀ ŸõÀ ŸüÀ   À  À  IÀ  sÀ  ±À  ÓÀ  îÀ ¡À ¡À ¡À ¡À ¡=À ¡XÀ ¡vÀ ¡À ¡…À ¡†À ¡›À ¡¶À ¡ßÀ ¡èÀ ¡îÀ ¡ïÀ ¢&À ¢lÀ ¢›À ¢ÍÀ £À £
+À £À £%À £]À £’À £«À £ÈÀ £ÌÀ £ÍÀ £éÀ ¤&À ¤LÀ ¤PÀ ¤QÀ ¤—À ¤À ¤ÏÀ ¤ÕÀ ¥'À ¥-À ¥xÀ ¥ÃÀ ¥ÙÀ ¦À ¦/À ¦QÀ ¦WÀ ¦XÀ ¦ŒÀ ¦ÌÀ ¦óÀ §À §IÀ §PÀ §qÀ §À §§À §¹À §ØÀ §ßÀ §ãÀ §äÀ §ÿÀ ¨2À ¨WÀ ¨[À ¨\À ¨—À ¨¼À ¨ÕÀ ¨ïÀ ¨ğÀ ©>À ©JÀ ©…À ©±À ©ÙÀ ªÀ ª^À ªŒÀ ª”À ª¢À ª¨À ª©À ªÊÀ ªıÀ «À «+À «1À «2À «VÀ «À «´À «ÂÀ «ÈÀ «ÉÀ «êÀ ¬#À ¬AÀ ¬OÀ ¬UÀ ¬VÀ ¬wÀ ¬¯À ¬ÌÀ ¬ÚÀ ¬àÀ ¬áÀ ­À ­FÀ ­iÀ ­wÀ ­}À ­~À ­¬À ­ıÀ ®4À ®BÀ ®HÀ ®IÀ ®rÀ ®»À ®êÀ ®øÀ ®şÀ ®ÿÀ ¯À ¯FÀ ¯tÀ ¯–À ¯¦À ¯®À ¯´À ¯µÀ ¯ÔÀ °
+À °,À °:À °@À °DÀ °EÀ °”À °šÀ °ÌÀ °ÒÀ ±À ±gÀ ±ŠÀ ±«À ±ÎÀ ±ğÀ ±şÀ ²À ²EÀ ²qÀ ²‘À ²¶À ²ÕÀ ³À ³À ³,À ³2À ³6À ³7À ³OÀ ³oÀ ³ŠÀ ³À ³À ³ÑÀ ³ëÀ ´À ´7À ´DÀ ´tÀ ´†À ´œÀ ´¼À ´ÃÀ ´óÀ µÀ µ1À µ5À µ6À µuÀ µ®À µ×À µØÀ µşÀ ¶-À ¶KÀ ¶kÀ ¶qÀ ¶uÀ ¶vÀ ¶§À ¶ÜÀ ¶ñÀ ·À ·-À ·CÀ ·gÀ ·rÀ ·{À ·‚À ·†À ·‡À ·©À ·ÃÀ ·öÀ ¸À ¸>À ¸rÀ ¸šÀ ¸›À ¸ÉÀ ¸ÊÀ ¹À ¹(À ¹ZÀ ¹[À ¹ À ¹ìÀ ºÀ º À ºLÀ ºuÀ º“À º«À ºÉÀ ºÖÀ ºáÀ ºâÀ »À »=À »OÀ »ŒÀ »™À »«À »µÀ »¶À »åÀ ¼À ¼$À ¼bÀ ¼oÀ ¼À ¼‹À ¼ŒÀ ¼°À ¼ÌÀ ¼ìÀ ½À ½9À ½aÀ ½pÀ ½}À ½ˆÀ ½‰À ½ºÀ ½ëÀ ¾/À ¾XÀ ¾ˆÀ ¾ÉÀ ¾ÚÀ ¾èÀ ¾ôÀ ¾şÀ ¾ÿÀ ¿3À ¿PÀ ¿›À ¿ÔÀ ¿ûÀ À2À À3À ÀZÀ ÀuÀ À’À À¬À ÀøÀ ÁÀ Á/À ÁeÀ ÁzÀ Á{À ÁÈÀ ÁÉÀ ÂÀ Â+À ÂUÀ ÂVÀ ÂxÀ Â£À ÂÕÀ ÂÖÀ ÃÀ Ã(À ÃLÀ ÃYÀ Ã„À Ã…À Ã¤À ÃèÀ ÃéÀ ÄÀ Ä/À ÄJÀ ÄoÀ ÄÀ Ä¶À ÄÅÀ ÄÒÀ ÄÓÀ ÄëÀ Å-À Å.À ÅzÀ Å†À ÅÄÀ ÆÀ Æ9À ÆmÀ ÆˆÀ Æ¤À Æ¾À ÆñÀ ÆıÀ ÆşÀ Ç5À ÇnÀ Ç§À Ç¨À ÇÓÀ ÈÀ ÈÀ ÈÀ ÈcÀ ÈmÀ ÈnÀ È¥À ÈÈÀ ÈÿÀ ÉÀ É*À É+À ÉTÀ É˜À É¢À É£À ÉÃÀ ÊÀ ÊÀ Ê>À ÊxÀ Ê’À ÊºÀ ÊÓÀ ËÀ Ë`À ËaÀ Ë™À ËİÀ ÌÀ Ì1À ÌoÀ Ì}À Ì‰À Ì“À Ì”À Ì»À ÌåÀ ÍÀ Í!À ÍPÀ Í]À ÍvÀ Í“À ÍÈÀ ÍÕÀ ÍßÀ ÍÿÀ ÎÀ ÎSÀ Î^À ÎŒÀ Î”À ÎœÀ Î À Î¡À ÎÅÀ ÎïÀ Ï!À ÏCÀ Ï‰À ÏªÀ ÏÌÀ ÏòÀ ĞÀ Ğ@À ĞeÀ ĞÀ ĞØÀ ÑÀ Ñ@À ÑHÀ ÑNÀ ÑoÀ ÑpÀ ÑµÀ ÑîÀ ÑïÀ Ò#À ÒbÀ ÒÀ Ò¹À ÒÕÀ ÒıÀ ÓÀ ÓÀ ÓÀ ÓÀ ÓÀ ÓcÀ Ó¯À ÓùÀ ÔCÀ ÔqÀ ÔŒÀ ÔªÀ ÔÍÀ ÔÑÀ ÔÒÀ ÕÀ ÕÀ Õ4À ÕIÀ ÕOÀ ÕtÀ Õ•À Õ©À ÕÃÀ ÕÌÀ ÕÓÀ ÖÀ ÖNÀ Ö~À Ö¨À ÖºÀ ÖĞÀ Ö×À ÖêÀ ÖîÀ ÖïÀ ×À ×9À ×bÀ ×iÀ ×†À ×¥À ×ÀÀ ×İÀ ×üÀ ØÀ Ø@À ØeÀ ØÀ Ø¤À ØÑÀ ØØÀ ØÜÀ ØİÀ ÙÀ Ù"À ÙqÀ Ù€À ÙÀ Ù¯À Ù°À ÙçÀ ÚÀ Ú6À ÚQÀ ÚXÀ ÚYÀ ÚyÀ Ú‹À Ú¤À Ú°À ÚÅÀ ÚóÀ ÛÀ Û$À Û<À ÛVÀ ÛpÀ Û¡À ÛÎÀ ÛéÀ Ü
+À Ü'À ÜMÀ ÜTÀ ÜÀ Ü¡À Ü¢À ÜÕÀ ÜòÀ İÀ İ%À İHÀ İgÀ İ~À İ›À İ¼À İÃÀ İÇÀ İÈÀ ŞÀ ŞTÀ ŞÀ Ş¤À ŞìÀ ß8À ß†À ßÓÀ àÀ àMÀ àSÀ àŸÀ à¯À àÌÀ àîÀ àüÀ áÀ á%À á&À áYÀ á›À áÎÀ â À â3À â9À â=À â>À â\À âÀ âÀ â“À â·À â¸À âèÀ ãÀ ãÀ ãÀ ãÀ ãLÀ ãxÀ ã°À ãåÀ äÀ äGÀ ä}À äÆÀ äíÀ åÀ åVÀ åeÀ åqÀ å{À åƒÀ å‰À åÀ åÀ å£À å¿À åÛÀ åùÀ åıÀ åşÀ æÀ æ?À æ`À æÀ æ¼À æÀÀ æÁÀ æãÀ çÀ ç%À çFÀ çxÀ ç¦À ç§À çãÀ èÀ èÀ èGÀ èKÀ èLÀ èlÀ èÀ è®À èÏÀ èĞÀ èşÀ éÀ éÀ é2À é`À éaÀ é¥À é¿À éñÀ éòÀ êÀ êVÀ ê„À ê…À êªÀ êÃÀ ë
+À ëAÀ ëOÀ ëUÀ ëVÀ ëtÀ ëxÀ ëyÀ ëºÀ ëêÀ ì,À ì`À ì˜À ìÜÀ ìÿÀ í"À í*À í0À íCÀ íGÀ íHÀ íyÀ í®À íºÀ íâÀ íãÀ îÀ î&À îgÀ îÀ î‰À îÀ î·À î»À î¼À îåÀ ïÀ ïÀ ïFÀ ïGÀ ïgÀ ïŠÀ ïÃÀ ïİÀ ïåÀ ïëÀ ğÀ ğÀ ğÀ ğFÀ ğtÀ ğuÀ ğ¹À ğÓÀ ñÀ ñÀ ñ,À ñjÀ ñ˜À ñ™À ñ¾À ñ×À òÀ òQÀ ò_À òeÀ òfÀ ò„À òˆÀ ò‰À ò»À òóÀ ó!À ó;À óOÀ ómÀ ó|À ó—À óÀÀ óĞÀ óõÀ ô À ôÀ ôÀ ô`À ôfÀ ôgÀ ôŸÀ ôÔÀ ôâÀ ôèÀ ôéÀ õÀ õÀ õÀ õVÀ õ‡À õ©À õ­À õ®À õÿÀ ö?À öÀ öºÀ öëÀ ÷'À ÷cÀ ÷®À ÷´À ÷âÀ øÀ øcÀ ø‰À ø´À øÒÀ øÖÀ ø×À ùÀ ù@À ùXÀ ùtÀ ù¬À ù­À ùõÀ úÀ úIÀ úJÀ únÀ úŠÀ úªÀ úÑÀ ú÷À ûÀ û.À û;À ûFÀ ûGÀ ûÀ û»À ûŞÀ ûùÀ üÀ ü À ü!À ü_À ühÀ üoÀ üsÀ ütÀ üÀ üÃÀ üñÀ ıÀ ı#À ıVÀ ı„À ı‹À ıÀ ıÀ ı¶À ıñÀ ıõÀ ıöÀ ş3À şYÀ ş‰À şÀ ş¦À ş¬À ş¾À şÂÀ şÃÀ şêÀ ÿÀ ÿ0À ÿMÀ ÿNÀ ÿ‡À ÿ¥À ÿ­À ÿ³À ÿ·À ÿ¸À  À 7À hÀ “À ÌÀ éÀÀ#À@À_ÀtÀ£ÀÈÀñÀÀÀ;ÀPÀeÀ¥ÀÈÀÓÀÜÀ	ÀÀÀÀ9À_À}À©ÀÖÀåÀÀÀ À$À%ÀXÀ†À‡ÀËÀåÀÀÀKÀjÀˆÀ¿ÀÆÀÇÀÀ@ÀfÀ£ÀÑÀ ÀÀ+À3À4ÀtÀ¤À¥ÀÌÀçÀÀÀÀÀ=ÀoÀuÀvÀµÀÔÀ	À	;À	lÀ	mÀ	¯À	îÀ
+À
+À
+À
+7À
+€À
+¸À
+öÀ'À/ÀaÀoÀuÀvÀ¬ÀÊÀÎÀÏÀûÀ À1À7ÀYÀ‡ÀˆÀªÀŞÀßÀ*ÀKÀgÀŒÀ°À¸ÀâÀèÀéÀ%ÀFÀMÀQÀRÀ À¼ÀÀÀ/À0À:ÀjÀŠÀ´ÀÕÀÀ7ÀAÀPÀrÀ¤À¬À¾À ÀHÀNÀOÀ€À½ÀüÀÀ
+ÀÀ)À@ÀXÀ€À›À»ÀÄÀËÀÏÀĞÀÀ<ÀHÀÀ­ÀÑÀæÀîÀïÀÀ(À0À1ÀaÀbÀ¨ÀÄÀøÀùÀÀ5ÀSÀxÀœÀÂÀÏÀÚÀãÀ-ÀhÀÀ¸ÀÀRÀ‡ÀˆÀ´ÀÍÀèÀ ÀJÀ[À}À±ÀÏÀãÀÀ%ÀGÀPÀQÀÀ¨ÀÁÀÕÀìÀ	À(ÀIÀxÀšÀÏÀØÀàÀäÀåÀ,À]ÀŒÀŸÀ¬ÀÔÀÚÀäÀÀHÀÀ”ÀÑÀÀ?ÀYÀˆÀ¹ÀİÀ
+ÀÀ+ÀMÀcÀkÀlÀÀ±ÀÔÀëÀóÀôÀÀBÀhÀÀºÀåÀ À ZÀ [À €À ’À ¤À ·À ½À ÁÀ ÂÀ!À!@À!nÀ!À!×À!İÀ!áÀ!âÀ"'À"QÀ"vÀ"ªÀ"ÔÀ#À#?À#fÀ#vÀ#~À#„À#¨À#¬À#®À#¯À$ À$PÀ$eÀ$ƒÀ$À$™À$®À$ÆÀ$ØÀ$èÀ$ôÀ%À%À%À%À%cÀ%šÀ%ºÀ%şÀ&À&SÀ&¡À&áÀ'À'À'gÀ'·À(À(/À(5À(€À(ÍÀ)À)VÀ)WÀ)wÀ)xÀ)ÄÀ)êÀ)ëÀ*À*eÀ*fÀ*”À*ÓÀ*ÔÀ+ À+&À+'À+bÀ+ŠÀ+À+À+©À+ªÀ+õÀ,À,"À,[À,À,€À,µÀ,»À-À-LÀ-…À-¹À-èÀ-éÀ.(À.)À.wÀ.…À.‹À.ËÀ.ÑÀ/À/jÀ/»À/ëÀ/ñÀ0>À0€À0ÂÀ1À1/À15À1‚À1­À1³À2À2QÀ2•À2›À2çÀ34À3oÀ3uÀ3˜À3ÙÀ4À4fÀ4¯À4×À4ØÀ4úÀ4ûÀ59À5PÀ5ƒÀ5‡À5ˆÀ5ÉÀ5éÀ6À63À6HÀ6PÀ6VÀ6hÀ6lÀ6mÀ6¯À6ÓÀ6íÀ7À7.À7XÀ7^À7bÀ7cÀ7 À7²À7ÉÀ7óÀ7÷À7øÀ8CÀ8hÀ8À8¹À8ÖÀ8íÀ8ñÀ8òÀ9<À9gÀ9xÀ9ŒÀ9ÏÀ9ÕÀ9êÀ9öÀ9úÀ9ûÀ:JÀ:PÀ:œÀ:¯À:íÀ:îÀ;:À;PÀ;nÀ;¼À;ÌÀ;øÀ<$À<7À<VÀ<À<ŞÀ<õÀ<ıÀ<şÀ=À=À=JÀ=pÀ=xÀ=yÀ=À=ÉÀ=ÑÀ=ÒÀ>À>0À>^À>”À>œÀ>À>ÑÀ>÷À?CÀ?hÀ?§À?ÚÀ?ùÀ@À@&À@.À@/À@TÀ@À@ĞÀAÀA=ÀA\ÀArÀA~ÀAˆÀAÀA‘ÀAÅÀAæÀBÀB2ÀBRÀBZÀB[ÀBˆÀBÄÀBÖÀBŞÀBßÀCÀC9ÀC^ÀC_ÀCÀCšÀC ÀC¤ÀC¥ÀCòÀD	ÀD6ÀDLÀDiÀDoÀD»ÀD¿ÀDÁÀDÂÀDáÀEÀEÀECÀEgÀElÀEmÀE‘ÀE’ÀE´ÀEµÀEëÀEìÀFÀFSÀF–ÀFÏÀFÓÀFÔÀGÀG0ÀG4ÀG6ÀG7ÀG„ÀGˆÀGÄÀGãÀH5ÀH†ÀH±ÀH²ÀHúÀI'ÀI)ÀI*ÀI@ÀI`ÀIsÀI–ÀIœÀIÅÀIàÀJ.ÀJKÀJ˜ÀJçÀKÀK:ÀKzÀKÀK“ÀK”ÀKÉÀKúÀLÀL2ÀLQÀLwÀL™ÀL½ÀLßÀMÀMÀMÀM"ÀM#ÀMGÀM]ÀMyÀM•ÀM±ÀMÏÀNÀNDÀNKÀNOÀNPÀN–ÀNÎÀNÿÀOÀO<ÀObÀO„ÀO¿ÀOáÀOıÀPÀPÀPÀPÀPCÀP_ÀP{ÀP©ÀPÇÀPñÀQÀQ ÀQ$ÀQ%ÀQuÀQ›ÀQÙÀRÀR#ÀR%ÀR&ÀRSÀRkÀR·ÀR½ÀRÜÀRõÀRöÀS&ÀSRÀSSÀS˜ÀS»ÀS¼ÀTÀT[ÀT©ÀTÜÀTøÀTùÀUÀU)ÀUKÀUhÀU†ÀUŒÀUÀUÀU¾ÀUÑÀUóÀV'ÀVYÀVZÀV|ÀVÄÀWÀW:ÀW;ÀWuÀWÀW¹ÀW½ÀW¾ÀWøÀX ÀXHÀXNÀXRÀXTÀXUÀX~ÀXŸÀXäÀYÀYÀY6ÀYTÀYVÀYWÀYkÀY€ÀYÀYŸÀYÄÀYÅÀYÑÀYçÀZÀZÀZÀZÀZDÀZEÀZuÀZŠÀZ¼ÀZ½ÀZóÀZõÀZöÀ[À[3À[eÀ[fÀ[”À[–À[—À[¼À[ÑÀ[åÀ\À\`À\aÀ\‚À\šÀ\´À\ÓÀ\ÙÀ\ÛÀ\ÜÀ]À]1À]VÀ]ZÀ]\À]]À]À]À]İÀ^À^4À^:À^KÀ^OÀ^PÀ^nÀ^¨À^ÙÀ_À_À_À_ À_"    7€Ø   €í      I      ¬   Ø   ‚   ‚;   ‚s   ‚¡   ‚Ö   ƒ   ƒZ   ƒªƒìƒë ƒó   „:   „   „¼   „û   …3   …|   …¿   †   †F   †€   †¹   †ó   ‡,   ‡k   ‡±   ‡ê   ˆ2   ˆl   ˆœ   ˆÔ  ‰‰V‰X  ‰Œ‰‰ ‰Õ‰Ô ‰Ü   Š   ŠI   Šy   Š»   Šù   ‹4   ‹g   ‹ª‹á‹à ‹ì   Œ7   Œv   Œº   Œú   2   d   ‘     ³Àú”÷”÷†ú/// This class computes analysis results for Dart files.
+///
+/// Let the set of "explicitly analyzed files" denote the set of paths that have
+/// been passed to [addFile] but not subsequently passed to [removeFile]. Let
+/// the "current analysis results" denote the map from the set of explicitly
+/// analyzed files to the most recent [AnalysisResult] delivered to `events`
+/// for each file. Let the "current file state" represent a map from file path
+/// to the file contents most recently read from that file, or fetched from the
+/// content cache (considering all possible file paths, regardless of
+/// whether they're in the set of explicitly analyzed files). Let the
+/// "analysis state" be either "working" or "idle".
+///
+/// (These are theoretical constructs; they may not necessarily reflect data
+/// structures maintained explicitly by the driver).
+///
+/// Then we make the following guarantees:
+///
+///    - Whenever the analysis state is idle, the current analysis results are
+///      consistent with the current file state.
+///
+///    - A call to [addFile] or [changeFile] causes the analysis state to
+///      transition to "working", and schedules the contents of the given
+///      files to be read into the current file state prior to the next time
+///      the analysis state transitions back to "idle".
+///
+///    - If at any time the client stops making calls to [addFile], [changeFile],
+///      and [removeFile], the analysis state will eventually transition back to
+///      "idle" after a finite amount of processing.
+///
+/// As a result of these guarantees, a client may ensure that the analysis
+/// results are "eventually consistent" with the file system by simply calling
+/// [changeFile] any time the contents of a file on the file system have changed.
+/// ®üŠ1¯Ì ¯Ì¯Ú €Ç/// Create a new instance of [AnalysisDriver].
+///
+/// The given [SourceFactory] is cloned to ensure that it does not contain a
+/// reference to an [AnalysisContext] in which it could have been used.¯á*°°  °°*°)  °5*°P°O  °e°y°x  °‡$°Ÿ°  °±°Ä°Ã  °Ñ°×°Ö  °è°î°í  °ı±±  ±X±a±`  ±u&±Š±‰  ±¡"±´±³  ±É$±İ±Ü  ±ó*²
+²	  ²#²)²(  ²A5²G²F  ²|#²²  ²¥$²¹²¸  ²Ï!²Õ²Ô  ²ö²ü²û  E±±±"±E±#²6²r²ë³³³³?³-³A³f³[³h³³{³¬³›³¯³¿³À³É³Ú³Ê³ø³å´³ú´´$´%´F´0´i´T´l´„´…´˜´´š´´´ª´¶´×´È´Ùµ´ğµµ2µ µFµ4µIµZµ[µrµfµ‰µ™µtµ‹µ–µ—µ›2•
+s•k•kM/// The version of data format, should be incremented on every format change.•z•‚€Â–!–!€/// The number of exception contexts allowed to write. Once this field is
+/// zero, we stop writing any new exception contexts in this process.–B–I€–Ì–Ì`/// The scheduler that schedules analysis work in this, and possibly other
+/// analysis drivers. –Û_—3—3@/// The logger to write performed operations and performance to. —?\—Š—Š1/// The resource provider for working with files. — €Œ˜"˜"k/// The byte storage to get and put serialized data.
+///
+/// It can be shared with other [AnalysisDriver]s. ˜1€­˜É˜Év/// The cache of deserialized data read from SummaryDataReader.
+///
+/// It can be shared with other [AnalysisDriver]s. ˜ã€Ú™«™«€©/// The optional store with externally provided unlinked and corresponding
+/// linked summaries. These summaries are always added to the store for any
+/// file analysis. ™Â€’šCšCe/// This [ContentCache] is consulted for a file content before reading
+/// the content from the file. šY€ŠšÑšÑ[/// The already loaded unlinked units,  consulted before deserializing
+/// from file again. šè9››  ›&_›|›|D/// The [Packages] object with packages and their language versions. ›Š€…œœ^/// The [SourceFactory] is used to resolve URIs to paths and restore URIs
+/// from file paths. œHœPœP%/// The support for executing macros. œa€œœóœó{/// The container, shared with other drivers within the same collection,
+/// into which all drivers record files ownership. SDD'/// The declared environment variables. Zjµµ</// The analysis context that created this driver / session. ÉqC/// The salt to mix into all hashes used as keys for unlinked data.-798?l‹‹>/// The salt to mix into all hashes used as keys for elements.¨ª©°qÿÿA/// The salt to mix into all hashes used as keys for linked data.ŸŸŸ ŸŸ&bŸmŸm>/// The set of priority files, that should be analyzed sooner.Ÿ†Ÿ‡Ÿ~Ÿ…ŸŸzŸïŸïG/// The file changes that should be applied before processing requests.   €‡ z z]/// When [_applyFileChangesSynchronously] is `true`, affected files are
+/// accumulated here. ‘ ’ ˜€‹ è èG/// The completers to complete after [_pendingFileChanges] are applied.¡!¡"¡¡ ¡	¡¡¡¡¡¡¡(€Õ¡¸¡¸€…/// The mapping from the files for which analysis was requested using
+/// [getResolvedUnit] to the [Completer]s to report the result.¡û¡ü¡Ê¡ú¡Ë¡Ó¡×¡ù¡Ø¡á¡ø¡â¢€å¢•¢•€ˆ/// The mapping from the files for which analysis was requested using
+/// [getResolvedLibrary] to the [Completer]s to report the result.¢å¢æ¢±¢ä¢²¢º¢¾¢ã¢¿¢È¢â¢É¢ìw£A£A)/// The queue of requests for completion.£a£b£hc£§£§7/// Set to `true` after first [discoverAvailableFiles].£Æ£Ğ€¥¤!¤!H/// The requests to compute files defining a class member with the name.¤s¤t¤J¤r¤K¤z|¤¸¤¸5/// The requests to compute files referencing a name.¤ô¤õ¤Ó¤ó¤Ô¤û€Î¥„¥„~/// The mapping from the files for which errors were requested using
+/// [getErrors] to the [Completer]s to report the result.¥Ç¥È¥œ¥Æ¥¥¥¥©¥Å¥ª¥³¥Ä¥´¥Î€Ü¦X¦X/// The mapping from the files for which the index was requested using
+/// [getIndex] to the [Completer]s to report the result.¦¨¦©¦u¦§¦v¦~¦‚¦¦¦ƒ¦Œ¦¥¦¦¤¦¯€ì§F§F€Œ/// The mapping from the files for which the unit element was requested using
+/// [getUnitElement] to the [Completer]s to report the result.§™§š§i§˜§j§r§v§—§w§€§–§§ €Í¨X¨X€—/// The list of dispose requests, added in [dispose2], almost always empty.
+/// We expect that at most one is added, at the very end of the life cycle.¨k¨l¨r€ƒ¨Ù¨ÙJ/// Resolution signatures of the most recently produced results for files.¨ó¨ô¨úf©K©K(/// Cached results for [_priorityFiles].©^©_©eu©À©À+/// Cached results of [getResolvedLibrary].©Ø©Ù©ß€šª9ª9//// The controller for the [exceptions] stream.ªVªfªvªgªwªxª~Dª»ª»(/// The instance of the [Search] helper. ªÇ&ªåªå  ªò««  «J«R«R*/// The [FileTracker] used by this driver. «cF««-/// Whether resolved units should be indexed. «®y«ş«şB/// Whether analysis sessions should report inconsistent analysis. ¬,X¬u¬u6/// The context in which libraries should be analyzed. ¬‰_¬Ê¬Ê9/// Whether `dart:core` has been transitively discovered.¬ã¬í€Ô­¢­¢€©/// This flag is reset to `false` when a new file is added, because it
+/// might be a library, so that some files that were disconnected parts
+/// could be analyzed now.­¼­Æ€œ®W®Wy/// If testing data is being retained, a pointer to the object that is
+/// retaining the testing data.  Otherwise `null`. ®g®l®l ®x®‚u®å®åB/// A map that associates files to corresponding analysis options. ¹1€‚¹¹I/// Return the set of files explicitly added to analysis using [addFile].   ¹·t¹İ¹İ/// See [addedFiles].   º/€Äº¾º¾9/// Return the analysis options used to control analysis.  ºkºlºvº¦ºwº÷€‘»:»:(/// Return the current analysis session.   »Œ‚.»í»íN/// The set of legacy plugin names enabled in analysis options in this driver.   ½¾€€¾¾7/// Return the stream that produces [ExceptionResult]s.   ¾BM¾{¾{"/// The current file system state.   ¾“A¾œ¾œ    ¾Ø¿½¿½€Ë/// Return the set of files that are known at this moment. This set does not
+/// always include all added files or all implicitly used file. If a file has
+/// not been processed yet, it might be missing.   ¿ã‚À @6À @6=/// Return the context in which libraries should be analyzed.   À Bu€€À BÀÀ BÀ=/// Return the path of the folder at the root of the context.   À Bù}À C:À C:6/// Return the number of files scheduled for analysis.   À Cz€–À CØÀ CØJ/// Return the list of files that the driver should try to analyze sooner.   À D‚…À EŠÀ EŠc/// Set the list of files that the driver should try to analyze sooner.
+///
+/// Every path in the list must be absolute and normalized.
+///
+/// The driver will produce the results through the `events` stream. The
+/// exact order in which results are produced is not defined, neither
+/// between priority files, nor between priority and non-priority files. À E˜À E¦À E¥   À F|À F¼À F¼/// See [priorityFiles]. À FËÀ F×À FÖ   À G€‡À G~À G~I/// Return the [ResourceProvider] that is used to access the file system.   À G¨4À GÄÀ GÄ    À GàMÀ HÀ H-/// Return the search support for the driver.   À H1€˜À H©À H©a/// Return the source factory used to resolve URIs to paths and restore URIs
+/// from file paths.   À HÍ‡®À I,À I,A/// Return the priority of work that the driver needs to perform.   À P‚(À P¸À P¸-/// Whether the driver has a file to analyze.   JÀ R«‚jÀ S£À S£€æ/// Add the file with the given [path] to the set of files that are explicitly
+/// being analyzed.
+///
+/// The [path] must be absolute and normalized.
+///
+/// The results of analysis are eventually produced by the `events` stream. À S«À S³À S²   À UKÀ U3À U3/// See [addFile]. À U<	À UBÀ UA   À UhHÀ UmÀ Um    À U´„À X!À X!‚E/// Return a [Future] that completes after pending file changes are applied,
+/// so that [currentSession] can be used to compute results.
+///
+/// The value is the set of all files that are potentially affected by
+/// the pending changes. This set can be both wider than the set of analyzed
+/// files (because it may include files imported from other packages, and
+/// which are on the import path from a changed file to an analyze file),
+/// and narrower than the set of analyzed files (because only files that
+/// were previously accessed are considered to be known and affected).   À YÑ„¢À ZšÀ Zš€®/// Builds elements for library files from [uriList], and packs them into
+/// a bundle suitable for [PackageBundleReader].
+///
+/// Disconnected non-library files are ignored. À Z³À ZÇÀ ZÆ  À ZÓ"À ZæÀ Zå   À ^w„¹À a¸À a¸ƒ/// The file with the given [path] might have changed - updated, added or
+/// removed. Or not, we don't know. Or it might have, but then changed back.
+///
+/// The [path] must be absolute and normalized.
+///
+/// The [path] can be any file - explicitly or implicitly analyzed, or neither.
+///
+/// Causes the analysis state to transition to "working" (if it is not in
+/// that state already). Schedules the file contents for [path] to be read
+/// into the current file state prior to the next time the analysis state
+/// transitions to "idle".
+///
+/// Invocation of this method will not prevent a [Future] returned from
+/// [getResolvedUnit] from completing with a result, but the result is not
+/// guaranteed to be consistent with the new current file state after this
+/// [changeFile] invocation. À aÃÀ aËÀ aÊ   À c4TÀ cQÀ cQ/// See [changeFile]. À c]	À ccÀ cb   À cŒ©À dŞÀ dŞB/// Clear the library context and any related data structures. Mostly we do
+/// this to reduce memory consumption. The library context holds to every
+/// library that was resynthesized, but after some initial analysis we might
+/// not get again to many of these libraries. So, we should clear the context
+/// periodically.   À e9…’À eâÀ eâ€—/// Return a [Future] that completes when discovery of all files that are
+/// potentially available is done, so that they are included in [knownFiles].   À jÏ…6À kÀ k@/// Notify the driver that the client is going to stop using it.   À p	À pÃÀ pÃ€‘/// NOTE: this API is experimental and subject to change in a future
+/// release (see https://github.com/dart-lang/sdk/issues/53876 for context). À pİ	À pãÀ pâ  À pŸÀ p À qÔÀ rÀ rC/// Return the cached [ResolvedUnitResult] for the Dart file with the given
+/// [path]. If there is no cached result, return `null`. Usually only results
+/// of priority files are cached.
+///
+/// The [path] must be absolute and normalized.
+///
+/// The [path] can be any file - explicitly or implicitly analyzed, or neither. À r•À rÀ rœ   À rñ€†À s(À s( /// See [getCachedResolvedUnit]. À s?	À sEÀ sD   À s{„AÀ tĞÀ tĞ-/// Return a [Future] that completes with the [ErrorsResult] for the Dart
+/// file with the given [path].
+///
+/// The [path] must be absolute and normalized.
+///
+/// This method does not use analysis priorities, and must not be used in
+/// interactive analysis, such as Analysis Server or its plugins. À tÚÀ tâÀ tá   À wÀmÀ xÀ xD/// Completes with files that define a class member with the [name]. À x?À xGÀ xF   À y1SÀ yÀ yB/// Completes with files that reference the given external [name]. À y¦À y®À y­   À zˆƒÀ {À {x/// Return the [FileResult] for the Dart file with the given [path].
+///
+/// The [path] must be absolute and normalized. À {"À {*À {)   À |hÀ |7À |7/// See [getFileSync]. À |D	À |JÀ |I   À |{ƒ5À }EÀ }E€¢/// Return a [Future] that completes with the [AnalysisDriverUnitIndex] for
+/// the file with the given [path], or with `null` if the file cannot be
+/// analyzed. À }NÀ }VÀ }U   À ´qÀ ëÀ ë/// See [getIndex]. À õ	À ûÀ ú   À €)‡–À 0À 0€ß/// Return a [Future] that completes with [LibraryElementResult] for the given
+/// [uri], which is either resynthesized from the provided external summary
+/// store, or built for a file to which the given [uri] is resolved. À @
+À HÀ G   À ‡ÃƒæÀ ˆ_À ˆ_}/// Return a [ParsedLibraryResult] for the library with the given [path].
+///
+/// The [path] must be absolute and normalized. À ˆpÀ ˆxÀ ˆw   À ‹­€€À ‹ãÀ ‹ã/// See [getParsedLibrary]. À ‹õ	À ‹ûÀ ‹ú   À Œ1¸À Œ”À Œ”H/// Return a [ParsedLibraryResult] for the library with the given [uri]. À ŒªÀ Œ¯À Œ®   À í…7À ‘À ‘‚Ù/// Return a [Future] that completes with a [ResolvedLibraryResult] for the
+/// Dart library file with the given [path].  If the file cannot be analyzed,
+/// the [Future] completes with an [InvalidResult].
+///
+/// The [path] must be absolute and normalized.
+///
+/// The [path] can be any file - explicitly or implicitly analyzed, or neither.
+///
+/// Invocation of this method causes the analysis state to transition to
+/// "working" (if it is not in that state already), the driver will produce
+/// the resolution result for it, which is consistent with the current file
+/// state (including new states of the files previously reported using
+/// [changeFile]), prior to the next time the analysis state transitions
+/// to "idle". À ‘À ‘ À ‘   À “(ƒæÀ •¯À •¯‚P/// Return a [Future] that completes with a [ResolvedLibraryResult] for the
+/// Dart library file with the given [uri].  If the file cannot be analyzed,
+/// the [Future] completes with an [InvalidResult].
+///
+/// Invocation of this method causes the analysis state to transition to
+/// "working" (if it is not in that state already), the driver will produce
+/// the resolution result for it, which is consistent with the current file
+/// state (including new states of the files previously reported using
+/// [changeFile]), prior to the next time the analysis state transitions
+/// to "idle". À •ÇÀ •ÌÀ •Ë   À —ˆÀ šîÀ šîƒš/// Return a [Future] that completes with a [SomeResolvedUnitResult] for the
+/// Dart file with the given [path].  If the file cannot be analyzed,
+/// the [Future] completes with an [InvalidResult].
+///
+/// The [path] must be absolute and normalized.
+///
+/// The [path] can be any file - explicitly or implicitly analyzed, or neither.
+///
+/// If the driver has the cached analysis result for the file, it is returned.
+/// If [sendCachedToStream] is `true`, then the result is also reported into
+/// the `events` stream, just as if it were freshly computed.
+///
+/// Otherwise causes the analysis state to transition to "working" (if it is
+/// not in that state already), the driver will produce the analysis result for
+/// it, which is consistent with the current file state (including new states
+/// of the files previously reported using [changeFile]), prior to the next
+/// time the analysis state transitions to "idle". À šşÀ ›À ›  À ›À ›À ›  À ›,À Ÿ€èÀ ŸSÀ ŸS/// See [getResolvedUnit]. À Ÿd	À ŸjÀ Ÿi  À ŸvÀ Ÿ|À Ÿ{  À ŸÀ  ƒÈÀ  “À  “m/// Return a [Future] that completes with the [SomeUnitElementResult]
+/// for the file with the given [path]. À  ¢À  ªÀ  ©   À £Ï€€À ¤	À ¤	/// See [getUnitElement]. À ¤	À ¤À ¤   À ¤SƒÀ ¥ğÀ ¥ğu/// Return a [ParsedUnitResult] for the file with the given [path].
+///
+/// The [path] must be absolute and normalized.
+///
+/// The [path] can be any file - explicitly or implicitly analyzed, or neither.
+///
+/// The parsing is performed in the method itself, and the result is not
+/// produced through the `events` stream (just because it is not a fully
+/// resolved unit). À ¥şÀ ¦À ¦   À §ætÀ ¨À ¨/// See [parseFileSync]. À ¨%	À ¨+À ¨*   À ¨^‡åÀ ¨¦À ¨¦8/// Perform a single chunk of work and produce `events`.   À °G‚îÀ ±‘À ±‘6/// Remove the file with the given [path] from the list of files to analyze.
+///
+/// The [path] must be absolute and normalized.
+///
+/// The results of analysis of the file might still be produced by the
+/// `events` stream. The driver will try to stop producing these results,
+/// but does not guarantee this. À ±œÀ ±¤À ±£   À ³9TÀ ³VÀ ³V/// See [removeFile]. À ³b	À ³hÀ ³g   À ³‘£À ³ºÀ ³º  À ³ÕÀ ³æÀ ³å  À ³ïÀ ³ıÀ ³ü  À ´-À ´+À ´*   À µ8<À µ=À µ=  À µ^À µlÀ µk   À ¶xÀ ¶…À ¶…  À ¶’À ¶šÀ ¶™   À ·‰—À ·–À ·–  À ·­À ·¾À ·½  À ·Ç-À ·êÀ ·é   À Î£„vÀ Î¨À Î¨    À Ó³À ÔJÀ ÔJ/// There was an exception during a file analysis, we don't know why.
+/// But it might have been caused by an inconsistency of files state, and
+/// the library context state. Reset the library context, and hope that
+/// we will solve the inconsistency while loading / building summaries.   À ÔÔ‚À ÔåÀ Ôå  À ÕÀ ÕÀ Õ  À ÕÀ Õ,À Õ+  À Õ8À ÕCÀ ÕB   À ÖñêÀ ×À ×  À × À ×4À ×3  À ×=#À ×[À ×Z   À ØßƒÁÀ Ù‡À Ù‡€š/// Creates new [FileSystemState] and [FileTracker] objects.
+///
+/// This is used both on initial construction and whenever the configuration
+/// changes.   À Ü¤"À Ü»À Ü»  À ÜÙÀ ÜíÀ Üì  À Üö&À İÀ İ   À İÊ„rÀ à¶À à¶‚Ì/// When we look at a part that has a `part of name;` directive, we
+/// usually don't know the library (in contrast to `part of uri;`).
+/// So, we have no choice than to resolve this part as its own library.
+///
+/// But parts of `dart:xyz` libraries are special. The reason is that
+/// `dart:core` is always implicitly imported. So, when we start building
+/// the library cycle of such "part as a library", we discover `dart:core`,
+/// and see that it contains our part. So, we don't add it as a library on
+/// its own. But have already committed that it is a library. This causes
+/// an exception in `LinkedElementFactory`.
+///
+/// The current workaround for this is to discover `dart:core` before any
+/// analysis.   À â@€ÖÀ âEÀ âE    À ã‚rÀ ã'À ã'    À ålÀ å•À å•    À æ €¿À æÀ æ    À æÃ‡À æÈÀ æÈ    À èN€³À èSÀ èS    À é‚rÀ éÀ é  À éÀ é%À é$   À ë{ËÀ ëĞÀ ëĞ>/// Return [AnalysisError]s for the given [serialized] errors. À ëğÀ ëûÀ ëú  À ì (À ìÀ ì   À íJpÀ íWÀ íW  À í}/À í¦À í¥   À î¾XÀ îËÀ îË  À îé'À ï
+À ï	   À ğ‚mÀ ğ'À ğ'  À ğ1À ğ9À ğ8   À ò‹‚À òÊÀ òÊ//// Completes the [getResolvedLibrary] request. À òŞÀ òæÀ òå   À õ€À õ_À õ_G/// Return the key to store fully resolved results for the [signature]. À õsÀ õ{À õz   À õ°ƒ%À öHÀ öH€Œ/// Return the signature that identifies fully resolved results for the [file]
+/// in the [library], e.g. element model, errors, index, etc. À öbÀ ösÀ ör  À ö{À ö†À ö…   À øÙƒ™À øæÀ øæ  À øöÀ øşÀ øı   À üvÀ ü{À ü{  À üŒÀ ü”À ü“   À ı’bÀ ı—À ı—  À ı§À ı¯À ı®   À ıø€ÉÀ ııÀ ıı  À şÀ ş)À ş(   À şÅ€ñÀ şÒÀ şÒ    À ÿºƒYÀ JÀ Jz/// We detected that one of the required `dart` libraries is missing.
+/// Return the empty analysis result with the error. À nÀ yÀ x  À ~À †À …   ÀÀÀ  À'À2À1   À'‡¦À4À4  ÀCÀKÀJ   ÀÑ‚ÀÖÀÖ  ÀÿÀÀ  À$À,À+   ÀT„zÀYÀY  ÀjÀrÀq  ÀwÀÀ~  À‰À•À”  À¦À¯À®   ÀÒˆÀûÀû  À$À4À3   Àç…ÙÀïÀï  ÀÀÀ  ÀÀ$À#  À2À:À9  ÀDÀPÀO   À ÄÀ!GÀ!Gy/// The driver supports only absolute paths, this method is used to validate
+/// any input paths to prevent errors later. À!_À!gÀ!f   À!äÇÀ"XÀ"Xj/// Given the list of [errors] for the [file], update the [file]'s
+/// [FileState.hasErrorOrWarning] flag. À"|À"‡À"†  À"ŒÀ"¡À"     À%Ÿ­À% À% €†/// Instances of this class schedule work in multiple [AnalysisDriver]s so that
+/// work with the highest priority is performed first. À-ë<À-ë À-ëÀ.  À.À.	À.  À.À.À.   À%¼ZÀ&ôÀ&ô/// Time interval in milliseconds before pumping the event queue.
+///
+/// Relinquishing execution flow and running the event loop after every task
+/// has too much overhead. Instead we use a fixed length of time, so we can
+/// spend less time overall and still respond quickly enough.À'À'‚9À)/À)/ò/// Event queue pumping is required to allow IO and other asynchronous data
+/// processing while analysis is active. For example Analysis Server needs to
+/// be able to process `updateContent` or `setPriorityFiles` requests while
+/// background analysis is in progress.
+///
+/// The number of pumpings is arbitrary, might be changed if we see that
+/// analysis or other data processing tasks are starving. Ideally we would
+/// need to run all asynchronous operations using a single global scheduler.À)QÀ)YÀ)nÀ)n  À)znÀ)ÛÀ)ÛI/// The object used to watch as analysis drivers are created and deleted. À)ívÀ*6À*6'/// The controller for [events] stream.À*IÀ*YÀ*`À*ZÀ*aÀ*bÀ*hiÀ*°À*°+/// The cached instance of [events] stream.À*ºÀ*ÊÀ*ËÀ*Ö(À*ñÀ*ñ À*üÀ*ıÀ+"À+À+ À+À+"À+#À+)dÀ+BÀ+B À+SÀ+`À+ŒÀ+vÀ+fÀ+xÀ+’À+—À+— À+¢À+¬€ÑÀ,nÀ,n€¨/// The optional worker that is invoked when its work priority is higher
+/// than work priorities in drivers.
+///
+/// Don't use outside of Analyzer and Analysis Server. À,‚dÀ- À- €ú/// The operations performance accumulated so far.
+///
+/// It is expected that the consumer of this performance operation will
+/// do analysis operations, take the instance to print and otherwise
+/// process, and reset this field with a new instance.À-¿À-×À-åÀ-ØÀ.+†«À4ÄÀ4Ä†E/// The [Stream] that produces analysis results for all drivers, and status
+/// events.
+///
+/// Note that the stream supports only one single subscriber.
+///
+/// Analysis starts when the [AnalysisDriverScheduler] is started and the
+/// driver is added to it. The analysis state transitions to "working" and
+/// an analysis result is produced for every added file prior to the next time
+/// the analysis state transitions to "idle".
+///
+/// [AnalysisStatusWorking] is produced every time when the current status
+/// is [AnalysisStatusIdle], and there is any work to do in any
+/// [AnalysisDriver]. This includes analysis of files passed to
+/// [AnalysisDriver.addFile], any asynchronous `getXyz()` requests, and
+/// [AnalysisDriver.changeFile].
+///
+/// [AnalysisStatusIdle] is produced every time when there is no more work
+/// to do after [AnalysisStatusWorking].
+///
+/// [ErrorsResult]s are produced for files passed to [AnalysisDriver.addFile]
+/// which are not in [AnalysisDriver.priorityFiles]. We can avoid analyzing
+/// a file, if there is already result for it in the [ByteStore].
+///
+/// [ResolvedUnitResult]s are produced for every analyzed file. Currently
+/// to analyze a file of a library, the whole library is analyzed, all its
+/// files - the defining unit, augmentations, and parts.
+///
+/// A file requires analysis if:
+/// 1. It was requested by [AnalysisDriver.getResolvedUnit] or
+///    [AnalysisDriver.getResolvedLibrary], and not cached.
+/// 2. It was [AnalysisDriver.addFile], and either there is no result for it
+///    in the [ByteStore], or it is in [AnalysisDriver.priorityFiles].   À4ÚÀ4ãÀ4ã    À4ı€‰À5DÀ5D;/// Returns `true` if we are currently working on requests.   À5Š€áÀ5ÔÀ5Ô>/// Return `true` if there is a driver with a file to analyze.   À6o€òÀ6¶À6¶?/// Add the given [driver] and schedule it to perform its work. À6ºÀ6ÊÀ6É   À7e€‘À7§À7§:/// Notifies the scheduler that there might be work to do.   À7ú€öÀ8oÀ8ok/// Remove the given [driver] from the scheduler, so that it will not be
+/// asked to perform any new work. À8vÀ8†À8…   À8ôÀ9nÀ9np/// Start the scheduler, so that any [AnalysisDriver] created before or
+/// after will be asked to perform work.   À9ı€ïÀ:¾À:¾€«/// Return a future that will be completed the next time the status is idle.
+///
+/// If the status is currently idle, the returned future will be signaled
+/// immediately.   À:ğˆ³À;_À;_]/// Run infinitely analysis cycle, selecting the drivers with the highest
+/// priority first.   ÀC§ÀDÀD_/// Returns a [Future] that completes after performing [times] pumpings of
+/// the event queue. ÀD)	ÀD.ÀD-    ÀDÂ‚sÀDÈÀDÈ   ÀDã'ÀDéÀDé ÀDöÀEÀE	ÀE[ÀEÀE ÀE+ÀEAÀEiÀEYÀEGÀE[ÀEo ÀE‰ÀE‰  ÀE”ÀE˜ÀE˜ ÀE±ÀE·3ÀEÇÀEÇ    ÀEî€äÀEşÀEş    ÀFÖ]ÀFúÀFú      ÀG7ñÀGÓÀGÓ€Œ/// An object that watches for the creation and removal of analysis drivers.
+///
+/// Clients may not extend, implement or mix-in this class.    ÀGå€ËÀHÀH€/// The context manager has just added the given analysis [driver]. This method
+/// must be called before the driver has been allowed to perform any analysis. ÀH™ÀH©ÀH¨   ÀH´rÀIÀIE/// The context manager has just removed the given analysis [driver]. ÀIÀIÀI    ÀI*ˆúÀI0ÀI0     ÀIB…ÀIXÀIX  ÀIdÀIlÀIk  ÀIwÀIÀI   ÀNR‚ÑÀNxÀNx  ÀNÀNÀN   ÀQ'€ûÀQ¯ÀQ¯q/// Return the lint code with the given [errorName], or `null` if there is no
+/// lint registered with that name. ÀQÅÀQÍÀQÌ    ÀR&ƒgÀRYÀRY,/// Exception that happened during analysis. ÀTû€ÀTû ÀTûÀU
+  ÀUÀU ÀU  ÀU-ÀU<ÀU;  ÀUOÀU^ÀU]  ÀUlÀU{ÀUz   ÀRm€†ÀRëÀRëj/// The path of the library being analyzed when the [exception] happened.
+///
+/// Absolute and normalized. ÀRøXÀSBÀSB-/// The content of the library and its parts. ÀSUdÀS°ÀS°B/// The exception during analysis of the file with the [filePath]. ÀS¾8ÀTìÀTì/// If the exception happened during a file analysis, and the context in which
+/// the exception happened was stored, this field is the key of the context
+/// in the byte store. May be `null` if the context is unknown, the maximum
+/// number of context to store was reached, etc.    ÀU‚ÄÀUÄÀUÄ./// Container that keeps track of file owners.  ÀUÓ€„ÀVHÀVHQ/// Key: the absolute file URI.
+/// Value: the driver to which the file is added.ÀVUÀVVÀV\€ÜÀW)ÀW)€§/// Key: the absolute file URI.
+/// Value: a driver in which this file is available via dependencies.
+/// This map does not contain any files that are in [addedFiles].ÀW6ÀW7 ÀW=ÀWBÀWB  ÀWKÀWPÀWO  ÀWTÀWdÀWc   ÀWÀ€‘ÀWÅÀWÅ  ÀWÎÀWÓÀWÒ  ÀW×ÀWçÀWæ    ÀXU ÀXÀX(/// Worker in [AnalysisDriverScheduler].   ÀX¡mÀYÀYB/// Return the priority of work that this worker needs to perform.   ÀYAÀYEÀYE#/// Perform a single chunk of work.    ÀYW€¾ÀY]ÀY]  ÀY¡"ÀY¡ ÀY¡ÀY¬  ÀY­	ÀY³ÀY²  ÀY¸	ÀY¾ÀY½   ÀYmÀYzÀYz  ÀY‚ÀY˜ÀY˜   ÀYÇLÀYÚÀYÚ   ÀYÇÀYÈ ÀZE€¯ÀZKÀZK  ÀZ¿3ÀZ¿ ÀZ¿ÀZæ  ÀZç	ÀZíÀZì   ÀZwÀZ„ÀZ„  ÀZŒ.ÀZ’ÀZ’ 	ÀZÀZ§ÀZ·ÀZ¨ÀZ¬ÀZ¶ÀZ­ÀZ¸ÀZ¹   ÀZö€ŸÀZüÀZü  À[h+À[h À[hÀ[‡  À[ˆ	À[À[   À[ À[-À[-  À[5.À[;À[; 	À[GÀ[PÀ[`À[QÀ[UÀ[_À[VÀ[aÀ[b   À[—CÀ[À[  À\cuÀ\c À\cÀ\  À\†À\•À\”  À\À\­À\¬  À\¸À\ÇÀ\Æ   À[¾À[ËÀ[Ë  À[ÓÀ[İÀ[İ  À[ç*À\À\  À\IÀ\GÀ\G À\SÀ\\À\]    À#¯bÀ$jÀ$j€µ/// Priorities of [AnalysisDriver] work. The farther a priority to the beginning
+/// of the list, the earlier the corresponding [AnalysisDriver] should be asked
+/// to perform work.  	À$…À$…À$…  À$À$À$  À$›À$›À$›  À$°À$°À$°  À$ÈÀ$ÈÀ$È  À$ÚÀ$ÚÀ$Ú  À$êÀ$êÀ$ê  À$öÀ$öÀ$ö  À%
+À%À%     ÀZ,ÀZÀZ   ÀZ.ÀZ.ÀZ.  ÀZ3ÀZ3ÀZ3  ÀZ;ÀZ;ÀZ;     À\Ü   À\æÀ\æÀ\æÀ\éÀ\éÀ\é   À]KÀ]À]  À]À]"À]!  À]&À])À](    À]]ÄÀ]hÀ]g    À]€ÍÀ]‹À]‹    À^R€ÍÀ^\À^\               Šˆ M€›€×€Ø€íI¬Ø‚‚;‚s‚¡‚ÖƒƒZƒªƒó„:„„¼„û…3…|…¿††F†€†¹†ó‡,‡k‡±‡êˆ2ˆlˆœˆÔ‰‰X‰ ‰ÜŠŠIŠyŠ»Šù‹4‹g‹ª‹ìŒ7ŒvŒºŒú2d‘²³ìğAÜ)xÈTˆŒÙ‘‘‘=‘A‘‘Á‘Å’’Y’¦’Ş’â“4“…“º“¾”	”X”ª”®”ñ••X••€•Ì––F–G–”–¬–Ø–Ù——<—=—q———Õ—Û˜˜.˜/˜q˜w˜¬˜à˜á™.™|™‘™¿™Àš	š*šVšWš š·šåšæ›#›$›k›‡›ˆ›Ô›ëœœœ:œ^œ_œªœßœÿ *WX—ÆÇ<=~­®òŸ#Ÿ$ŸeŸŠŸ‹ŸÕ 	 
+ T l • – à¡%¡&¡n¡°¡ÿ¢ ¢H¢¢«¢é¢ê££e£f£ £Í£Î¤¤D¤w¤x¤°¤ø¤ù¥@¥|¥Ë¥Ì¦¦P¦o¦¬¦­¦ı§>§c§§§ì¨:¨o¨p¨½¨÷¨ø©#©b©c©‘©Ü©İªªPª{ª|ª§ªÄªÅªïªğ«««?«`«a«‘«««¬«ñ¬)¬*¬c¬†¬‡¬Ã¬ê¬ë­4­~­›­Ã­Ä®®B®d®e®®€®Å®ù®ú¯+¯1¯€¯Ê¯İ°°1°a°ƒ°­°Í°ä°ù±±G±q±±Å±ï²²=²x²¡²Ë²ò³³%³S³s³³İ´(´H´ˆ´¢´À´èµµ^µ¢µÆµãµä¶¶^¶•¶Ö¶ò·H·N·q·‘·Ñ·Ş¸T¸‰¸¸¸Ù¸Ú¸ô¹¹*¹.¹/¹{¹´¹µ¹Í¹ëº(º,º-ºiº¨ºôºõ» »K»…»‰»Š»Û¼¼V¼£¼Ì½½3½h½½£½·½»½¼½ö¾?¾@¾e¾¾‘¾Õ¾Ö¿%¿u¿¨¿à¿áÀ @!À @GÀ @vÀ @ À @ÒÀ @éÀ AÀ A9À AgÀ A“À A¸À AÚÀ BÀ BFÀ BgÀ BnÀ BrÀ BsÀ B³À BöÀ B÷À C0À CwÀ CxÀ CÅÀ DÀ DÀ D\À DbÀ D À D¦À DñÀ E9À E„À E¶À EĞÀ EáÀ FÀ F7À FSÀ F}À F–À FšÀ F›À F¶À FßÀ GÀ GÀ GÀ GgÀ G¥À G¦À GİÀ GŞÀ HÀ H.À H/À H~À H•À HÊÀ HËÀ IÀ I;À IbÀ I“À I™À IÍÀ IıÀ JÀ J)À JZÀ J`À JŠÀ J»À JÁÀ JøÀ K)À K/À K^À KÀ K•À KÁÀ KòÀ KøÀ L#À LTÀ LZÀ L‹À L¼À LÂÀ LçÀ MÀ MCÀ MuÀ MÀ M‡À MÀ M·À MäÀ MêÀ NÀ NDÀ NJÀ NyÀ N­À N³À NáÀ OÀ O!À ONÀ O…À O‹À O³À OàÀ OæÀ PÀ PGÀ PMÀ PxÀ P|À P}À P­À PÍÀ PñÀ QÀ QAÀ QkÀ Q‘À Q½À QôÀ R#À RNÀ RÀ R¤À R¨À R©À RúÀ SÀ SÀ SHÀ SNÀ SœÀ SºÀ SİÀ SÿÀ TÀ TÀ TTÀ TtÀ T™À T¸À TèÀ TñÀ UÀ UÀ UÀ UÀ U,À UIÀ UaÀ UeÀ UfÀ U‚À U­À U±À U²À VÀ V@À VFÀ VÀ VŞÀ W*À WvÀ WÁÀ X
+À X=À XgÀ X£À XÔÀ YÀ Y'À Y4À YsÀ Y”À YÄÀ YÊÀ YÎÀ YÏÀ ZÀ ZNÀ ZTÀ Z†À Z¯À ZÏÀ Z÷À [À [<À [=À [bÀ [ƒÀ [ŠÀ [ÁÀ [ÂÀ [áÀ \À \=À \pÀ \ºÀ \ôÀ \õÀ ]À ]0À ]YÀ ]…À ]œÀ ]§À ]¯À ]µÀ ]¶À ]éÀ ]êÀ ^À ^LÀ ^iÀ ^pÀ ^tÀ ^uÀ ^ÁÀ _À _À _HÀ _NÀ _ À _¦À _òÀ `?À `‹À `¨À `®À `øÀ aEÀ a’À a±À aÒÀ aõÀ bÀ b%À b+À blÀ bŒÀ b±À bĞÀ cÀ cÀ c'À c-À c1À c2À cJÀ cjÀ c…À c‰À cŠÀ cØÀ d$À dsÀ dÃÀ d×À döÀ eÀ e2À e6À e7À eƒÀ eÓÀ fÀ f+À f9À f?À fhÀ fiÀ f†À f©À fÎÀ fÔÀ fÕÀ fôÀ g(À g]À gœÀ gÁÀ gèÀ gğÀ göÀ g÷À h%À h1À hiÀ h›À hºÀ hİÀ iÀ iBÀ iPÀ ixÀ i À i¬À i¶À iËÀ iÑÀ iÒÀ j À j:À jqÀ j•À jºÀ jÂÀ jÈÀ jÌÀ jÍÀ kÀ k2À kYÀ koÀ k”À k•À k½À kùÀ l&À lcÀ lkÀ lqÀ l’À l“À lËÀ løÀ m5À m=À mCÀ m`À maÀ m¤À mÑÀ nÀ nÀ nÀ nDÀ nEÀ nƒÀ n°À níÀ nõÀ nûÀ oÀ oÀ oZÀ ošÀ o À oËÀ oÌÀ oåÀ pÀ pÀ pÀ pNÀ pÀ p­À pëÀ qÀ qÀ qeÀ qµÀ qÙÀ qßÀ rÀ rÀ riÀ r¤À rÇÀ rêÀ rîÀ rïÀ sÀ sLÀ stÀ sxÀ syÀ sÅÀ sçÀ síÀ tÀ t%À tqÀ tµÀ tïÀ uÀ u,À uIÀ uRÀ uXÀ uYÀ u{À u–À u´À u½À uÃÀ uÄÀ uÙÀ uôÀ vÀ v&À v,À v-À vlÀ v›À vÍÀ vÿÀ wÀ wÀ w À wSÀ wƒÀ wœÀ w¹À w½À w¾À xÀ xTÀ xxÀ x¹À xìÀ yÀ y*À y.À y/À ytÀ y»À yßÀ zÀ zCÀ z\À zÀ z…À z†À zÍÀ zÓÀ {À {1À {SÀ {uÀ {{À {|À {°À {ËÀ {êÀ |À |À |À |À |&À |QÀ |tÀ |xÀ |yÀ |ÇÀ }À }"À }]À }€À }˜À }ÏÀ }ÕÀ }÷À ~À ~À ~À ~ZÀ ~‰À ~»À ~ìÀ ~òÀ ~óÀ À HÀ wÀ À ­À ±À ²À ÈÀ €À €"À €&À €'À €xÀ €ÆÀ À TÀ zÀ {À ¬À ÓÀ ‚À ‚SÀ ‚zÀ ‚¥À ‚×À ‚ßÀ ‚åÀ ‚æÀ ƒÀ ƒ-À ƒ>À ƒgÀ ƒÀ ƒ®À ƒÕÀ „ À „,À „=À „€À „ŠÀ „‹À „ÅÀ „ôÀ …;À …EÀ …FÀ …ŒÀ …ÂÀ …íÀ †#À †\À †fÀ †gÀ †…À †°À †æÀ ‡À ‡GÀ ‡„À ‡¶À ‡¼À ‡ÀÀ ‡ÁÀ ˆÀ ˆÀ ˆEÀ ˆÀ ˆ¡À ˆÃÀ ˆÉÀ ˆÊÀ ˆìÀ ‰À ‰À ‰À ‰DÀ ‰^À ‰À ‰¨À ‰ĞÀ ‰İÀ ŠÀ Š"À Š#À ŠIÀ ŠpÀ Š”À ŠÄÀ ŠñÀ ‹À ‹$À ‹AÀ ‹GÀ ‹HÀ ‹lÀ ‹‹À ‹ŸÀ ‹¦À ‹ªÀ ‹«À ‹ÉÀ ŒÀ Œ*À Œ.À Œ/À ŒzÀ ŒµÀ ŒãÀ ŒùÀ 
+À 3À \À ˆÀ ³À àÀ æÀ êÀ ëÀ 9À ‰À ¿À ÅÀ ÷À ıÀ OÀ UÀ  À îÀ <À …À ĞÀ áÀ ‘-À ‘OÀ ‘qÀ ‘wÀ ‘xÀ ‘šÀ ‘½À ‘ÃÀ ‘ÄÀ ‘ÙÀ ‘ôÀ ’À ’&À ’,À ’-À ’eÀ ’zÀ ’€À ’À ’½À ’ëÀ “À “!À “%À “&À “tÀ “ÃÀ “ùÀ “ÿÀ ”JÀ ”˜À ”æÀ •/À •zÀ •‹À •ØÀ –À –À –-À –VÀ –À –­À –ØÀ —À —À —À —À —_À —§À —İÀ —ãÀ ˜À ˜À ˜mÀ ˜sÀ ˜ÄÀ ™À ™SÀ ™YÀ ™¨À ™úÀ šJÀ š˜À šÍÀ ›À ›6À ›XÀ ›sÀ ›À ›™À ›ŸÀ › À ›ÂÀ ›İÀ ›ûÀ œÀ œ
+À œÀ œ,À œ2À œrÀ œÀ œ°À œãÀ œíÀ À À  À !À 6À QÀ zÀ ƒÀ ‰À ŠÀ ÉÀ øÀ *À VÀ \À ]À wÀ °À ÚÀ óÀ ŸÀ ŸÀ ŸÀ Ÿ2À ŸoÀ ŸšÀ Ÿ¶À ŸÇÀ ŸõÀ ŸüÀ   À  À  IÀ  sÀ  ±À  ÓÀ  îÀ ¡À ¡À ¡À ¡À ¡=À ¡XÀ ¡vÀ ¡À ¡…À ¡†À ¡›À ¡¶À ¡ßÀ ¡èÀ ¡îÀ ¡ïÀ ¢&À ¢lÀ ¢›À ¢ÍÀ £À £
+À £À £%À £]À £’À £«À £ÈÀ £ÌÀ £ÍÀ £éÀ ¤&À ¤LÀ ¤PÀ ¤QÀ ¤—À ¤À ¤ÏÀ ¤ÕÀ ¥'À ¥-À ¥xÀ ¥ÃÀ ¥ÙÀ ¦À ¦/À ¦QÀ ¦WÀ ¦XÀ ¦ŒÀ ¦ÌÀ ¦óÀ §À §IÀ §PÀ §qÀ §À §§À §¹À §ØÀ §ßÀ §ãÀ §äÀ §ÿÀ ¨2À ¨WÀ ¨[À ¨\À ¨—À ¨¼À ¨ÕÀ ¨ïÀ ¨ğÀ ©>À ©JÀ ©…À ©±À ©ÙÀ ªÀ ª^À ªŒÀ ª”À ª¢À ª¨À ª©À ªÊÀ ªıÀ «À «+À «1À «2À «VÀ «À «´À «ÂÀ «ÈÀ «ÉÀ «êÀ ¬#À ¬AÀ ¬OÀ ¬UÀ ¬VÀ ¬wÀ ¬¯À ¬ÌÀ ¬ÚÀ ¬àÀ ¬áÀ ­À ­FÀ ­iÀ ­wÀ ­}À ­~À ­¬À ­ıÀ ®4À ®BÀ ®HÀ ®IÀ ®rÀ ®»À ®êÀ ®øÀ ®şÀ ®ÿÀ ¯À ¯FÀ ¯tÀ ¯–À ¯¦À ¯®À ¯´À ¯µÀ ¯ÔÀ °
+À °,À °:À °@À °DÀ °EÀ °”À °šÀ °ÌÀ °ÒÀ ±À ±gÀ ±ŠÀ ±«À ±ÎÀ ±ğÀ ±şÀ ²À ²EÀ ²qÀ ²‘À ²¶À ²ÕÀ ³À ³À ³,À ³2À ³6À ³7À ³OÀ ³oÀ ³ŠÀ ³À ³À ³ÑÀ ³ëÀ ´À ´7À ´DÀ ´tÀ ´†À ´œÀ ´¼À ´ÃÀ ´óÀ µÀ µ1À µ5À µ6À µuÀ µ®À µ×À µØÀ µşÀ ¶-À ¶KÀ ¶kÀ ¶qÀ ¶uÀ ¶vÀ ¶§À ¶ÜÀ ¶ñÀ ·À ·-À ·CÀ ·gÀ ·rÀ ·{À ·‚À ·†À ·‡À ·©À ·ÃÀ ·öÀ ¸À ¸>À ¸rÀ ¸šÀ ¸›À ¸ÉÀ ¸ÊÀ ¹À ¹(À ¹ZÀ ¹[À ¹ À ¹ìÀ ºÀ º À ºLÀ ºuÀ º“À º«À ºÉÀ ºÖÀ ºáÀ ºâÀ »À »=À »OÀ »ŒÀ »™À »«À »µÀ »¶À »åÀ ¼À ¼$À ¼bÀ ¼oÀ ¼À ¼‹À ¼ŒÀ ¼°À ¼ÌÀ ¼ìÀ ½À ½9À ½aÀ ½pÀ ½}À ½ˆÀ ½‰À ½ºÀ ½ëÀ ¾/À ¾XÀ ¾ˆÀ ¾ÉÀ ¾ÚÀ ¾èÀ ¾ôÀ ¾şÀ ¾ÿÀ ¿3À ¿PÀ ¿›À ¿ÔÀ ¿ûÀ À2À À3À ÀZÀ ÀuÀ À’À À¬À ÀøÀ ÁÀ Á/À ÁeÀ ÁzÀ Á{À ÁÈÀ ÁÉÀ ÂÀ Â+À ÂUÀ ÂVÀ ÂxÀ Â£À ÂÕÀ ÂÖÀ ÃÀ Ã(À ÃLÀ ÃYÀ Ã„À Ã…À Ã¤À ÃèÀ ÃéÀ ÄÀ Ä/À ÄJÀ ÄoÀ ÄÀ Ä¶À ÄÅÀ ÄÒÀ ÄÓÀ ÄëÀ Å-À Å.À ÅzÀ Å†À ÅÄÀ ÆÀ Æ9À ÆmÀ ÆˆÀ Æ¤À Æ¾À ÆñÀ ÆıÀ ÆşÀ Ç5À ÇnÀ Ç§À Ç¨À ÇÓÀ ÈÀ ÈÀ ÈÀ ÈcÀ ÈmÀ ÈnÀ È¥À ÈÈÀ ÈÿÀ ÉÀ É*À É+À ÉTÀ É˜À É¢À É£À ÉÃÀ ÊÀ ÊÀ Ê>À ÊxÀ Ê’À ÊºÀ ÊÓÀ ËÀ Ë`À ËaÀ Ë™À ËİÀ ÌÀ Ì1À ÌoÀ Ì}À Ì‰À Ì“À Ì”À Ì»À ÌåÀ ÍÀ Í!À ÍPÀ Í]À ÍvÀ Í“À ÍÈÀ ÍÕÀ ÍßÀ ÍÿÀ ÎÀ ÎSÀ Î^À ÎŒÀ Î”À ÎœÀ Î À Î¡À ÎÅÀ ÎïÀ Ï!À ÏCÀ Ï‰À ÏªÀ ÏÌÀ ÏòÀ ĞÀ Ğ@À ĞeÀ ĞÀ ĞØÀ ÑÀ Ñ@À ÑHÀ ÑNÀ ÑoÀ ÑpÀ ÑµÀ ÑîÀ ÑïÀ Ò#À ÒbÀ ÒÀ Ò¹À ÒÕÀ ÒıÀ ÓÀ ÓÀ ÓÀ ÓÀ ÓÀ ÓcÀ Ó¯À ÓùÀ ÔCÀ ÔqÀ ÔŒÀ ÔªÀ ÔÍÀ ÔÑÀ ÔÒÀ ÕÀ ÕÀ Õ4À ÕIÀ ÕOÀ ÕtÀ Õ•À Õ©À ÕÃÀ ÕÌÀ ÕÓÀ ÖÀ ÖNÀ Ö~À Ö¨À ÖºÀ ÖĞÀ Ö×À ÖêÀ ÖîÀ ÖïÀ ×À ×9À ×bÀ ×iÀ ×†À ×¥À ×ÀÀ ×İÀ ×üÀ ØÀ Ø@À ØeÀ ØÀ Ø¤À ØÑÀ ØØÀ ØÜÀ ØİÀ ÙÀ Ù"À ÙqÀ Ù€À ÙÀ Ù¯À Ù°À ÙçÀ ÚÀ Ú6À ÚQÀ ÚXÀ ÚYÀ ÚyÀ Ú‹À Ú¤À Ú°À ÚÅÀ ÚóÀ ÛÀ Û$À Û<À ÛVÀ ÛpÀ Û¡À ÛÎÀ ÛéÀ Ü
+À Ü'À ÜMÀ ÜTÀ ÜÀ Ü¡À Ü¢À ÜÕÀ ÜòÀ İÀ İ%À İHÀ İgÀ İ~À İ›À İ¼À İÃÀ İÇÀ İÈÀ ŞÀ ŞTÀ ŞÀ Ş¤À ŞìÀ ß8À ß†À ßÓÀ àÀ àMÀ àSÀ àŸÀ à¯À àÌÀ àîÀ àüÀ áÀ á%À á&À áYÀ á›À áÎÀ â À â3À â9À â=À â>À â\À âÀ âÀ â“À â·À â¸À âèÀ ãÀ ãÀ ãÀ ãÀ ãLÀ ãxÀ ã°À ãåÀ äÀ äGÀ ä}À äÆÀ äíÀ åÀ åVÀ åeÀ åqÀ å{À åƒÀ å‰À åÀ åÀ å£À å¿À åÛÀ åùÀ åıÀ åşÀ æÀ æ?À æ`À æÀ æ¼À æÀÀ æÁÀ æãÀ çÀ ç%À çFÀ çxÀ ç¦À ç§À çãÀ èÀ èÀ èGÀ èKÀ èLÀ èlÀ èÀ è®À èÏÀ èĞÀ èşÀ éÀ éÀ é2À é`À éaÀ é¥À é¿À éñÀ éòÀ êÀ êVÀ ê„À ê…À êªÀ êÃÀ ë
+À ëAÀ ëOÀ ëUÀ ëVÀ ëtÀ ëxÀ ëyÀ ëºÀ ëêÀ ì,À ì`À ì˜À ìÜÀ ìÿÀ í"À í*À í0À íCÀ íGÀ íHÀ íyÀ í®À íºÀ íâÀ íãÀ îÀ î&À îgÀ îÀ î‰À îÀ î·À î»À î¼À îåÀ ïÀ ïÀ ïFÀ ïGÀ ïgÀ ïŠÀ ïÃÀ ïİÀ ïåÀ ïëÀ ğÀ ğÀ ğÀ ğFÀ ğtÀ ğuÀ ğ¹À ğÓÀ ñÀ ñÀ ñ,À ñjÀ ñ˜À ñ™À ñ¾À ñ×À òÀ òQÀ ò_À òeÀ òfÀ ò„À òˆÀ ò‰À ò»À òóÀ ó!À ó;À óOÀ ómÀ ó|À ó—À óÀÀ óĞÀ óõÀ ô À ôÀ ôÀ ô`À ôfÀ ôgÀ ôŸÀ ôÔÀ ôâÀ ôèÀ ôéÀ õÀ õÀ õÀ õVÀ õ‡À õ©À õ­À õ®À õÿÀ ö?À öÀ öºÀ öëÀ ÷'À ÷cÀ ÷®À ÷´À ÷âÀ øÀ øcÀ ø‰À ø´À øÒÀ øÖÀ ø×À ùÀ ù@À ùXÀ ùtÀ ù¬À ù­À ùõÀ úÀ úIÀ úJÀ únÀ úŠÀ úªÀ úÑÀ ú÷À ûÀ û.À û;À ûFÀ ûGÀ ûÀ û»À ûŞÀ ûùÀ üÀ ü À ü!À ü_À ühÀ üoÀ üsÀ ütÀ üÀ üÃÀ üñÀ ıÀ ı#À ıVÀ ı„À ı‹À ıÀ ıÀ ı¶À ıñÀ ıõÀ ıöÀ ş3À şYÀ ş‰À şÀ ş¦À ş¬À ş¾À şÂÀ şÃÀ şêÀ ÿÀ ÿ0À ÿMÀ ÿNÀ ÿ‡À ÿ¥À ÿ­À ÿ³À ÿ·À ÿ¸À  À 7À hÀ “À ÌÀ éÀÀ#À@À_ÀtÀ£ÀÈÀñÀÀÀ;ÀPÀeÀ¥ÀÈÀÓÀÜÀ	ÀÀÀÀ9À_À}À©ÀÖÀåÀÀÀ À$À%ÀXÀ†À‡ÀËÀåÀÀÀKÀjÀˆÀ¿ÀÆÀÇÀÀ@ÀfÀ£ÀÑÀ ÀÀ+À3À4ÀtÀ¤À¥ÀÌÀçÀÀÀÀÀ=ÀoÀuÀvÀµÀÔÀ	À	;À	lÀ	mÀ	¯À	îÀ
+À
+À
+À
+7À
+€À
+¸À
+öÀ'À/ÀaÀoÀuÀvÀ¬ÀÊÀÎÀÏÀûÀ À1À7ÀYÀ‡ÀˆÀªÀŞÀßÀ*ÀKÀgÀŒÀ°À¸ÀâÀèÀéÀ%ÀFÀMÀQÀRÀ À¼ÀÀÀ/À0À:ÀjÀŠÀ´ÀÕÀÀ7ÀAÀPÀrÀ¤À¬À¾À ÀHÀNÀOÀ€À½ÀüÀÀ
+ÀÀ)À@ÀXÀ€À›À»ÀÄÀËÀÏÀĞÀÀ<ÀHÀÀ­ÀÑÀæÀîÀïÀÀ(À0À1ÀaÀbÀ¨ÀÄÀøÀùÀÀ5ÀSÀxÀœÀÂÀÏÀÚÀãÀ-ÀhÀÀ¸ÀÀRÀ‡ÀˆÀ´ÀÍÀèÀ ÀJÀ[À}À±ÀÏÀãÀÀ%ÀGÀPÀQÀÀ¨ÀÁÀÕÀìÀ	À(ÀIÀxÀšÀÏÀØÀàÀäÀåÀ,À]ÀŒÀŸÀ¬ÀÔÀÚÀäÀÀHÀÀ”ÀÑÀÀ?ÀYÀˆÀ¹ÀİÀ
+ÀÀ+ÀMÀcÀkÀlÀÀ±ÀÔÀëÀóÀôÀÀBÀhÀÀºÀåÀ À ZÀ [À €À ’À ¤À ·À ½À ÁÀ ÂÀ!À!@À!nÀ!À!×À!İÀ!áÀ!âÀ"'À"QÀ"vÀ"ªÀ"ÔÀ#À#?À#fÀ#vÀ#~À#„À#¨À#¬À#®À#¯À$ À$PÀ$eÀ$ƒÀ$À$™À$®À$ÆÀ$ØÀ$èÀ$ôÀ%À%À%À%À%cÀ%šÀ%ºÀ%şÀ&À&SÀ&¡À&áÀ'À'À'gÀ'·À(À(/À(5À(€À(ÍÀ)À)VÀ)WÀ)wÀ)xÀ)ÄÀ)êÀ)ëÀ*À*eÀ*fÀ*”À*ÓÀ*ÔÀ+ À+&À+'À+bÀ+ŠÀ+À+À+©À+ªÀ+õÀ,À,"À,[À,À,€À,µÀ,»À-À-LÀ-…À-¹À-èÀ-éÀ.(À.)À.wÀ.…À.‹À.ËÀ.ÑÀ/À/jÀ/»À/ëÀ/ñÀ0>À0€À0ÂÀ1À1/À15À1‚À1­À1³À2À2QÀ2•À2›À2çÀ34À3oÀ3uÀ3˜À3ÙÀ4À4fÀ4¯À4×À4ØÀ4úÀ4ûÀ59À5PÀ5ƒÀ5‡À5ˆÀ5ÉÀ5éÀ6À63À6HÀ6PÀ6VÀ6hÀ6lÀ6mÀ6¯À6ÓÀ6íÀ7À7.À7XÀ7^À7bÀ7cÀ7 À7²À7ÉÀ7óÀ7÷À7øÀ8CÀ8hÀ8À8¹À8ÖÀ8íÀ8ñÀ8òÀ9<À9gÀ9xÀ9ŒÀ9ÏÀ9ÕÀ9êÀ9öÀ9úÀ9ûÀ:JÀ:PÀ:œÀ:¯À:íÀ:îÀ;:À;PÀ;nÀ;¼À;ÌÀ;øÀ<$À<7À<VÀ<À<ŞÀ<õÀ<ıÀ<şÀ=À=À=JÀ=pÀ=xÀ=yÀ=À=ÉÀ=ÑÀ=ÒÀ>À>0À>^À>”À>œÀ>À>ÑÀ>÷À?CÀ?hÀ?§À?ÚÀ?ùÀ@À@&À@.À@/À@TÀ@À@ĞÀAÀA=ÀA\ÀArÀA~ÀAˆÀAÀA‘ÀAÅÀAæÀBÀB2ÀBRÀBZÀB[ÀBˆÀBÄÀBÖÀBŞÀBßÀCÀC9ÀC^ÀC_ÀCÀCšÀC ÀC¤ÀC¥ÀCòÀD	ÀD6ÀDLÀDiÀDoÀD»ÀD¿ÀDÁÀDÂÀDáÀEÀEÀECÀEgÀElÀEmÀE‘ÀE’ÀE´ÀEµÀEëÀEìÀFÀFSÀF–ÀFÏÀFÓÀFÔÀGÀG0ÀG4ÀG6ÀG7ÀG„ÀGˆÀGÄÀGãÀH5ÀH†ÀH±ÀH²ÀHúÀI'ÀI)ÀI*ÀI@ÀI`ÀIsÀI–ÀIœÀIÅÀIàÀJ.ÀJKÀJ˜ÀJçÀKÀK:ÀKzÀKÀK“ÀK”ÀKÉÀKúÀLÀL2ÀLQÀLwÀL™ÀL½ÀLßÀMÀMÀMÀM"ÀM#ÀMGÀM]ÀMyÀM•ÀM±ÀMÏÀNÀNDÀNKÀNOÀNPÀN–ÀNÎÀNÿÀOÀO<ÀObÀO„ÀO¿ÀOáÀOıÀPÀPÀPÀPÀPCÀP_ÀP{ÀP©ÀPÇÀPñÀQÀQ ÀQ$ÀQ%ÀQuÀQ›ÀQÙÀRÀR#ÀR%ÀR&ÀRSÀRkÀR·ÀR½ÀRÜÀRõÀRöÀS&ÀSRÀSSÀS˜ÀS»ÀS¼ÀTÀT[ÀT©ÀTÜÀTøÀTùÀUÀU)ÀUKÀUhÀU†ÀUŒÀUÀUÀU¾ÀUÑÀUóÀV'ÀVYÀVZÀV|ÀVÄÀWÀW:ÀW;ÀWuÀWÀW¹ÀW½ÀW¾ÀWøÀX ÀXHÀXNÀXRÀXTÀXUÀX~ÀXŸÀXäÀYÀYÀY6ÀYTÀYVÀYWÀYkÀY€ÀYÀYŸÀYÄÀYÅÀYÑÀYçÀZÀZÀZÀZÀZDÀZEÀZuÀZŠÀZ¼ÀZ½ÀZóÀZõÀZöÀ[À[3À[eÀ[fÀ[”À[–À[—À[¼À[ÑÀ[åÀ\À\`À\aÀ\‚À\šÀ\´À\ÓÀ\ÙÀ\ÛÀ\ÜÀ]À]1À]VÀ]ZÀ]\À]]À]À]À]İÀ^À^4À^:À^KÀ^OÀ^PÀ^nÀ^¨À^ÙÀ_À_À_À_ À_"    AnalysisDriverAnalysisDriverPriorityAnalysisDriverSchedulerAnalysisDriverTestViewDriverWatcherErrorEncodingExceptionResult
+OwnedFilesSchedulerWorker_FileChange_FileChangeKind'_GetFilesDefiningClassMemberNameRequest_GetFilesReferencingNameRequest_ResolveForCompletionRequestFileExtension  ƒ?

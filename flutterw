@@ -1,0 +1,10 @@
+#!/bin/sh
+set -eu
+
+ROOT_DIR=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+
+export HOME="$ROOT_DIR"
+export XDG_CONFIG_HOME="$ROOT_DIR/.config"
+export PUB_CACHE="$ROOT_DIR/.pub-cache"
+
+exec "$ROOT_DIR/flutter/bin/flutter" "$@"

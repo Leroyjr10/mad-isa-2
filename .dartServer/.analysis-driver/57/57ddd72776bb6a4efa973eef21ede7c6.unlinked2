@@ -1,0 +1,598 @@
+€–vmServiceUrivmServiceInfoFileargtoJsonfromJsonrestartnamecwdenvadditionalProjectPathsdebugSdkLibrariessendCustomProgressEventsdebugExternalPackageLibrariesshowGettersInDebugViewsevaluateGettersInDebugViewsevaluateToStringInDebugViewssendLogsToClientallowAnsiColorOutputargs_debuggerInitializedCompleter_configurationDoneCompleterisolateManager
+_converter_subscriptions	vmServicedartSdkRootorgDartlangSdkMappings_initializeArgsipv6loggerisAttach_evaluateNamesForInstanceRefIdsprojectPaths_hasSentTerminatedEvent_sendLogsToClientisTerminatingisDetachingpauseIsolatesOnStartSetByDappauseIsolatesOnExitSetByDap_lastOutputEvent_ddsCapabilitiestoolEventStreamIdpreventBreakingAndResumedebuggerInitializedinitializeArgssupportsRestartRequestterminateOnVmServiceClose_subscribeToOutputStreams
+attachImplattachRequestbuildEvaluateNamecombineEvaluateNameconfigurationDoneRequestconnectDebugger_connectDebuggerImpluriConvertersendDebuggerUrisstartProgressNotification_configureIsolateSettings_setVmFlagTo_configureExistingIsolatescontinueRequestcustomRequestdebuggerConnecteddisconnectImpldisconnectRequestevaluateRequestextractEvaluationErrorMessage extractUnhandledExceptionMessagehandleDetachhandleSessionTerminateinitializeRequestisExternalPackageLibraryisInUserProjectisSdkLibrary
+launchImpllaunchRequestlaunchAndRespondlibraryIsDebuggablenextRequestpauseRequestrestartFrameRequestrestartRequestscopesRequestsendConsoleOutput
+sendOutputsendPrefixedOutputsetBreakpointsRequestsetExceptionBreakpointsRequestshutdownconvertOrgDartlangSdkToPathconvertPathToOrgDartlangSdkconvertUriToOrgDartlangSdksourceRequeststackTraceRequeststepInRequeststepOutRequeststoreEvaluateNameterminateImplterminateRequestthreadsRequestvariablesRequest_getFrameGlobalsvmServiceUriToHttpvmServiceUriToWebSocket_buildOutputEvents&_buildOutputEventsWithSourceReferences_evaluateExceptionExpression
+vmEvaluatevmEvaluateInFramehandleDebugEventhandleExtensionEventhandleIsolateEventgetFullStringhandleLoggingEventhandleServiceEventresolveToolEventUrishandleToolEvent_handleStderrEvent_handleStdoutEvent_handleVmServiceClosed_logTraffic_prepareForLaunchOrAttach_sendOutputStreamEvent_sendServiceExtensionAdded_sendServiceRegistration_sendServiceUnregistration_updateDebugOptions_updateSendLogsToClient_vmServiceConnectUri_wrapHandlerWithErrorHandling_waitForPendingOutputEvents_withErrorHandlingclientSupportsUriisSupportedFileSchemetoClientPathOrUrifromClientPathOrUrinoDebugprogramtoolArgsvmAdditionalArgsvmServicePortconsole
+customToolcustomToolReplacesArgsmajorminoremptysupportsCustomStreams
+_isAtLeastdartMimeTypemaxToStringsPerEvaluationthreadExceptionExpression_StreamEventHandler	_noResult_evalErrorMessagePattern_exceptionMessagePattern_trailingSemicolonPatternDartAttachRequestArguments&DartCommonLaunchAttachRequestArgumentsDartDebugAdapterDartLaunchRequestArguments_DdsCapabilities¼FutureOrvoidTRegExpAttachRequestArgumentsStringDebugAdapterArgumentReaderenvreadfromMapoverrideMapObjecttoJsonRequestArgumentsListboolreadOptionalMapreadOptionalListLaunchRequestArgumentsBaseDebugAdapter	FileUtils	CompleterIsolateManagerProtocolConverterStreamSubscriptionEvent	VmServiceUriDartInitializeRequestArgumentsLoggerVariablecwddirnameprogramadditionalProjectPathsnonNullsmapnormalizePathtoListTerminatedEventFuture
+SendOutputemptywaitclearAllBreakpointssetExceptionPauseMode	resumeAllByteStreamServerChannel
+DeprecatedFunctiononErrorclosedthenPlatformresolvedExecutableparsefutureevaluateToStringInDebugViewsInitializeRequestArgumentsRequestargsDebugAdapterExceptionemessage
+showToUserparentInstanceRefIdConfigurationDoneArgumentscompleteerrorstackcalltoStringgetSupportedProtocols	protocolsfirstWhereOrNullprotocolprotocolNamemajorminorsupportsCustomStreams	vmService	unawaitedonDoneaddAllonIsolateEventlistenonDebugEventonLoggingEventonExtensionEventonServiceEventonEventonStdoutEventonStderrEventstreamListenEventStreamskIsolatekDebugkLogging
+kExtensionkServicekStdoutkStderrgetVMnameoperatingSystemUriConverter	sendEventRawEventBody	eventTypeDapProgressReporterstartgetFlagListflagsFlagflagvalueAsStringflagNamerequirePermissionToResumeonPauseStartonPauseExitrequireUserPermissionToResumesetFlagVMisolates
+isolateRefid
+getIsolateIsolateisolaterunnable	EventKindkIsolateRunnablekIsolateStartregisterIsolate
+pauseEventkind
+startsWithhandleEventreadyToResumeIsolatethreadIdContinueArgumentsContinueResponseBodyresumeThreadallThreadsContinuedRawRequestArgumentscommandmethodcallServiceExtensionparamsresponsejsonreloadSourcesareas	whereTypeInvalidatedEventBodystringArearsint	getThread	isolateId
+callMethodcustomRequestDisconnectArgumentsEvaluateArgumentsEvaluateResponseBodyframeId
+ThreadInfogetStoredDatathreaddataFrameindexcontextendsWithtryParseEvaluationExpression
+expressiontrimreplaceFirstformatVariableFormatfromDapValueFormatfromnoQuotesexceptionReferenceResponsethreadsfirstOrNullgetLibraryForFileUriErrorRefSentinelInstanceRef#convertVmInstanceRefToDisplayStringallowCallingToStringallowTruncatedValueisSimpleKind	storeDataVariableDataresultvariablesReferenceruntimeType
+firstMatchgroup
+exitSuffixTerminatedEventBodyCapabilitiesexceptionBreakpointFiltersExceptionBreakpointsFilterfilterlabeldefaultValuesupportsANSIStylingsupportsClipboardContextsupportsConditionalBreakpoints supportsConfigurationDoneRequest supportsDelayedStackTraceLoadingsupportsEvaluateForHoverssupportsValueFormattingOptionssupportsLogPointssupportsRestartRequestsupportsRestartFramesupportsTerminateRequestInitializedEventBodyisSchemeresolveUriToPackageLibPathurireplacescheme
+toFilePathtoLowerCaseprojectPathanyisWithinnoDebugdebugSdkLibrariesdebugExternalPackageLibrariesNextArguments
+StepOptionkOverPauseArgumentspauseThreadRestartFrameArgumentsrewindThread
+frameIndexRestartArgumentsScopesArgumentsScopesResponseBodyScopeaddpresentationHintFrameScopeDataFrameScopeDataKindlocals	expensiveglobalsscopesOutputEventBodyoutputvalueforEachlength	trimRightsplitjoinsourcepathSetBreakpointsArgumentsSetBreakpointsResponseBodybreakpointsnormalizeUriClientBreakpointbpsetBreakpoints
+Breakpointverified SetExceptionBreakpointsArguments#SetExceptionBreakpointsResponseBodyfilterscontains
+nonVirtualdelayedDurationmillisecondsshutdownentriesmappingkeyfilejoinAllpathSegmentsskiprelativehostSourceArgumentsSourceResponseBodysourceReference
+StateError	ScriptRef	getScriptcontentmimeTypeStoppedEventStackTraceArgumentsStackTraceResponseBodytopFrame
+startFramelevelsisInvalidThreadIdstackFramestotalFramespaused
+StackFrameconvertVmToDapStackFrame
+isTopFramegetStacklimitasyncCausalFramesframes	truncated
+indexWhereframe	FrameKindkAsyncSuspensionMarkerlocationscriptresolveUrisToPathsBatchfirstAsyncMarkerIndexsublist
+mapIndexedStepInArgumentskIntoStepOutArgumentskOutTerminateArgumentsThreadsResponseBodyThreadVariablesArgumentsVariablesResponseBodycountvarsBoundVariableconvertVmResponseToVariableevaluateNamesortByvFieldRefconvertFieldRefToVariableInspectDatainstanceWrappedInstanceVariable	getObjectObjRef
+instanceIdoffsetSentinelExceptionsentinelMapAssociationInstance convertVmInstanceToVariablesList	startItemnumItemsVariableGettercreateVariableForGettervariableName
+getterNameparentEvaluateName	variableslibraryLibrary
+isNotEmptylasttakecategorysparseDartStackFramef!resolveUrisToPackageLibPathsBatch
+isUserCodeisResolvableUriresolveUriToPathallowAnsiColorOutputiconvertToRelativePathisEmptySourcelinecolumn	substringcurrentEvaluationZoneIdevaluatedisableBreakpointsidZoneIdevaluateInFrame	protectedmustCallSuper
+kPauseExitkServiceExtensionAdded_sendServiceExtensionAddedextensionRPCInstanceKindkNull	logRecordthreadForIsolate
+loggerName
+stackTracekServiceRegistered_sendServiceRegistrationservicekServiceUnregistered_sendServiceUnregistration
+IsolateReftoUpperCaseextensionData	fieldNameextensionKindsendLogsToClientisCompleted	Directorycurrentdebugbytesutf8decodebase64DecodecontainsKeyapplyDebugOptions	WebSocketconnectStreamControllerloggerstreamlogVmServiceLoggerdisposeHandlerclosestreamClosedRPCErrorcodeRpcErrorCodeskServiceDisappearedkConnectionDisposedSERVER_ERRORsupportsDartUrisOutputEvent&DartCommonLaunchAttachRequestArgumentsAttachRequestArgumentsRequestArgumentsBaseDebugAdapter	FileUtilsLaunchRequestArgumentsFl¶úµÙ–vlK
+2[    €Ú   
+dart:async  €ï   dart:convert     dart:io     "package:collection/collection.dart  F   package:dap/dap.dart  e   :package:dds_service_extensions/dds_service_extensions.dart  ª   ÕØjson_rpc_errorsØ"package:json_rpc_2/error_code.dart  ê   package:meta/meta.dart  ‚   ‚*‚-path‚-package:path/path.dart  ‚4   ‚_‚bvm‚b"package:vm_service/vm_service.dart  ‚h   ../../../dds.dart  ‚„   ../../rpc_error_codes.dart  ‚©   ../base_debug_adapter.dart  ‚Î   ../isolate_manager.dart  ‚ğ   ../logging.dart  ƒ
+   ../progress_reporter.dart  ƒ.   ../protocol_converter.dart  ƒS   ../protocol_stream.dart  ƒu   ../utils.dart  ƒ   ../variables.dart  ƒ©   mixins.dartÀ Ér À¼Ã‹í N€œ€Ø€Ù€îEd©é‚
+‚3‚f‚g‚ƒ‚¨‚Í‚ïƒ	ƒ-ƒRƒtƒŒƒ¨ƒ¾ƒ¿ƒş„„R„˜„œ„ç………X…v…z…Æ††-†.†x†|†Æ‡‡e‡œ‡ ‡ëˆ8ˆGˆˆ€ˆ¶ˆøˆù‰G‰K‰—‰åŠŠ7Š8Š‡Š¿ŠÀ‹‹U‹V‹|‹­‹®‹şŒ+Œ/Œ}ŒÄŒÕŒÙ$/§ÎÔ-.~„ºİŞ'S®Åáô5R{Åí‘	‘4‘T‘b‘¶‘Ë‘Ö‘×’’F’’¨’©’µ’Ú’õ“5“„“““Ø””	”
+”A”†”Î••C•…•†•À––<–U–V–l––‚–¿–á–â——$—t—¾˜˜(˜V˜W˜“˜™˜ç˜ø™™™d™j™µ™İ™Şš'š-šwšÃ››/›\›]›¨›´›Û›Üœ)œ?œEœ•œÎœÔ$t¸¹$uÆŸŸEŸqŸrŸÄ  a  ® ¯ ı¡(¡.¡|¡È¡Ú¡ş¡ÿ¢*¢E¢]¢t¢‹¢µ¢Ú££X£i£‹£Ø£é¤¤7¤g¤‹¤¶¤¼¤½¥¥=¥l¥™¥Ø¥ù¦B¦‰¦±¦ô§§S§y§º§á¨#¨h¨‹¨É©©©<©m©•©º©ßªªGª–ªÉ««@«~«¯«õ¬'¬o¬»¬é­)­S­‹­”­–­—­è®®®i®´®¸¯¯X¯©¯¹¯½°°U°¢°ó±±±K±š±±®±²±ş²L²˜²×³³?³³¶³º´
+´Y´§´÷µDµ‡µÓµè¶"¶]¶–¶—¶æ·%·Q·R·œ·Á·Â·í·ó¸A¸\¸—¸˜¸È¸Î¹¹4¹O¹P¹œ¹½¹¾ººCºIº–ºÃºõºö»?»[»a»¡»Ô»Õ¼
+¼¼¼R¼j¼k¼¹½
+½½8½9½l½r½À¾	¾V¾¤¾ô¿D¿J¿”¿ãÀ @"À @`À @aÀ @°À @ÀÀ @ÆÀ AÀ A_À AŠÀ A˜À AÄÀ BÀ B+À BUÀ BVÀ BÀ B¤À BïÀ C>À CYÀ CÀ C‚À CÒÀ CüÀ D.À DOÀ DPÀ D}À DƒÀ DÔÀ EÀ E0À E6À EvÀ EÆÀ EäÀ FÀ FÀ FNÀ F~À F„À FÕÀ FëÀ GÀ GÀ GVÀ G„À GŠÀ GÓÀ HÀ H>À H?À HŒÀ H¹À H¿À IÀ IFÀ IqÀ IrÀ IÂÀ IÈÀ JÀ J_À JuÀ J‘À J’À JàÀ JæÀ K5À K}À K»À K¼À LÀ LÀ LJÀ LKÀ L“À L£À L©À LøÀ MGÀ MiÀ M›À MÃÀ MşÀ NÀ NFÀ N|À N†À NÏÀ N÷À NÿÀ OÀ OÀ OÀ O?À OVÀ O¡À O¼À PÀ P.À P?À PVÀ P€À P¬À P­À PİÀ QÀ QcÀ QdÀ QÀ Q¹À Q½À Q¾À RÀ R[À R¤À RÏÀ SÀ S À SKÀ S}À S~À SÃÀ SßÀ SåÀ T%À TnÀ ToÀ T°À T¶À UÀ UTÀ U¢À UÕÀ VÀ VÀ VSÀ VhÀ VnÀ V¾À WÀ W[À W”À WšÀ WåÀ X-À X@À XfÀ XgÀ X«À X±À YÀ YDÀ YJÀ Y›À YÇÀ YğÀ YñÀ Z4À ZrÀ ZxÀ ZÄÀ ZÛÀ ZøÀ ZùÀ [EÀ [“À [¸À [ÄÀ [âÀ [÷À \À \&À \2À \<À \~À \•À \½À \¾À \ÕÀ ]À ]À ]@À ]ZÀ ][À ]qÀ ]œÀ ]ìÀ ^À ^BÀ ^HÀ ^LÀ ^MÀ ^™À ^ŸÀ ^ìÀ _À _!À _6À _`À _gÀ _†À _ÄÀ ` À `À `À `?À `EÀ `uÀ `´À `éÀ `íÀ `îÀ a;À a„À a•À a›À aìÀ b:À b†À b’À b»À bĞÀ böÀ cÀ c$À cPÀ cdÀ chÀ ciÀ c®À c´À dÀ dLÀ d–À d³À d¹À eÀ eVÀ erÀ exÀ e½À fÀ f=À fmÀ fwÀ fÀ f»À gÀ g!À g>À g`À grÀ gxÀ g|À g}À gÂÀ gÈÀ hÀ h'À h\À h„À h…À h¹À hôÀ i6À ijÀ i¡À i¢À iÁÀ j	À j>À jˆÀ j§À jÒÀ jùÀ k À k)À k/À kyÀ kzÀ k¢À k½À k¾À kŞÀ kßÀ l&À l'À luÀ l¸À lèÀ mÀ mEÀ m‚À mÃÀ nÀ nIÀ njÀ n¶À nàÀ o"À odÀ omÀ ouÀ oÀ oÅÀ oûÀ p3À pmÀ p¥À pñÀ qÀ qTÀ qÀ q–À qÀ qŸÀ qËÀ rÀ rÀ rcÀ rˆÀ r‰À r¹À r×À sÀ sÀ sÀ sHÀ sLÀ sMÀ sœÀ sÆÀ sçÀ søÀ süÀ sıÀ t À toÀ t½À tÏÀ tŞÀ tóÀ uÀ u%À uKÀ uRÀ uVÀ uWÀ uÀ u£À uñÀ v4À v:À vŠÀ vÀ v£À v¸À v¾À wÀ w7À whÀ wwÀ w‹À w À w§À wğÀ wôÀ wõÀ xÀ x;À xGÀ x–À xæÀ yÀ y2À ypÀ y¬À yöÀ zÀ z<À z`À z±À zñÀ zòÀ {À {PÀ {‚À {À {¿À {ğÀ {üÀ |À |[À |eÀ |mÀ |sÀ |tÀ |~À |ËÀ |÷À }(À }DÀ }_À }hÀ }iÀ }»À }ÚÀ ~À ~DÀ ~wÀ ~€À ~’À ~âÀ À OÀ UÀ YÀ ZÀ wÀ •À ³À ÖÀ ãÀ íÀ €%À €7À €‡À €À €‘À €’À €ÜÀ €ıÀ (À DÀ VÀ bÀ “À ÌÀ üÀ ‚,À ‚BÀ ‚jÀ ‚„À ‚ÁÀ ƒÀ ƒ1À ƒhÀ ƒ’À ƒºÀ ƒÿÀ „ À „HÀ „—À „çÀ …6À …MÀ …‘À …»À …ÚÀ …åÀ †À †NÀ †VÀ †_À †cÀ †dÀ †®À †ÅÀ †ÑÀ †ñÀ ‡À ‡"À ‡XÀ ‡dÀ ‡´À ˆÀ ˆMÀ ˆ]À ˆ­À ˆñÀ ˆõÀ ˆöÀ ‰EÀ ‰XÀ ‰^À ‰¬À ‰ùÀ ŠÀ ŠÀ Š]À Š­À Š³À ‹À ‹ À ‹,À ‹JÀ ‹_À ‹~À ‹§À ‹³À ‹ÒÀ Œ"À ŒqÀ Œ„À Œ©À ŒíÀ À 'À (À pÀ ¦À ÇÀ ãÀ À À >À MÀ NÀ ›À éÀ 8À KÀ pÀ ŒÀ ÀÀ ÊÀ ëÀ úÀ ûÀ JÀ ‚À ¯À ÉÀ ‘À ‘À ‘FÀ ‘ŒÀ ‘™À ‘£À ‘éÀ ’)À ’;À ’SÀ ’^À ’„À ’“À ’”À ’ãÀ “/À “zÀ “ŸÀ “·À “åÀ ”À ”À ”À ”_À ”«À ”÷À •'À •FÀ •’À •áÀ –,À –xÀ –µÀ –÷À —À —ZÀ —†À —§À —¶À —·À —öÀ ˜À ˜OÀ ˜™À ˜´À ˜ÕÀ ˜üÀ ™À ™@À ™MÀ ™WÀ ™XÀ ™„À ™¥À ™´À ™µÀ ™ÄÀ šÀ š
+À šÀ šÀ š\À šxÀ š¨À š©À šëÀ ›(À ›IÀ ›JÀ ›À ›îÀ œÀ œÀ œiÀ œµÀ œÛÀ œáÀ 5À AÀ cÀ xÀ —À ¹À ÅÀ ßÀ àÀ üÀ À À 'À +À ,À {À À ÑÀ Ÿ!À ŸqÀ ŸwÀ Ÿ½À ŸÉÀ ŸéÀ ŸşÀ  À  PÀ  \À  ~À  À  ÌÀ ¡À ¡(À ¡=À ¡XÀ ¡’À ¡¬À ¡ÊÀ ¡şÀ ¢À ¢À ¢À ¢YÀ ¢À ¢²À ¢åÀ £À £8À £XÀ £hÀ £iÀ £¶À ¤À ¤;À ¤<À ¤ŒÀ ¤ÖÀ ¥!À ¥]À ¥§À ¥¨À ¥ÖÀ ¦À ¦À ¦gÀ ¦ŠÀ ¦ĞÀ §À §À §À §RÀ §‰À §ŸÀ §±À ¨À ¨QÀ ¨jÀ ¨¢À ¨©À ¨ÛÀ ©À ©RÀ ©lÀ ©¤À ©¥À ©ÅÀ ©ãÀ ªÀ ªBÀ ªHÀ ªIÀ ª„À ªÕÀ «#À «tÀ «»À «åÀ ¬2À ¬pÀ ¬qÀ ¬ŠÀ ¬”À ¬°À ¬ØÀ ¬ûÀ ­0À ­NÀ ­dÀ ­vÀ ­À ­ºÀ ­äÀ ­öÀ ®À ®"À ®-À ®]À ®¯À ®çÀ ¯*À ¯FÀ ¯–À ¯µÀ ¯÷À °>À °HÀ °IÀ °À °•À °§À °ÆÀ °ÇÀ ±À ±>À ±GÀ ±‡À ²À ²)À ²;À ²DÀ ²“À ²¸À ³À ³À ³À ³@À ³FÀ ³GÀ ³hÀ ³¬À ³ÔÀ ´À ´[À ´¬À ´¼À ´ÌÀ ´êÀ µ3À µKÀ µ†À µÀ µÀ µÖÀ µäÀ ¶ À ¶!À ¶jÀ ¶¢À ¶ÏÀ ¶ĞÀ ¶ùÀ ·À ·GÀ ·QÀ ·^À ·À ·ÅÀ ·ÎÀ ·ÔÀ ·ØÀ ·ÙÀ ¸&À ¸,À ¸vÀ ¸°À ¸ñÀ ¹À ¹<À ¹@À ¹AÀ ¹À ¹“À ¹İÀ ºÀ º[À ºƒÀ º¦À ºªÀ º«À ºõÀ »À »+À »CÀ »iÀ »mÀ »nÀ »°À »¶À »÷À ¼7À ¼`À ¼aÀ ¼„À ¼’À ¼˜À ¼™À ¼³À ¼×À ¼ØÀ ½'À ½7À ½oÀ ½ŸÀ ½ÅÀ ½ÉÀ ½ÊÀ ¾À ¾WÀ ¾xÀ ¾~À ¾µÀ ¿À ¿8À ¿DÀ ¿fÀ ¿{À ¿¤À ¿ÒÀ ¿ŞÀ ÀÀ À1À À2À ÀÀ À À ÀÄÀ ÀèÀ ÁÀ Á$À ÁCÀ ÁNÀ ÁrÀ Á‘À Á¹À Á×À ÁâÀ ÁëÀ ÂÀ Â2À Â^À ÂŒÀ ÂºÀ ÂáÀ ÃÀ Ã,À ÃbÀ Ã„À ÃªÀ Ã²À Ã³À ÃåÀ ÄÀ ÄÀ ÄÀ ÄPÀ ÄVÀ Ä¤À ÄÄÀ ÄÊÀ ÅÀ ÅbÀ Å¯À ÅÕÀ Æ!À ÆEÀ ÆYÀ Æ_À Æ`À Æ­À ÆÓÀ ÆçÀ ÆíÀ ÆîÀ ÇÀ Ç#À Ç$À ÇtÀ ÇÁÀ ÈÀ È,À ÈYÀ ÈmÀ ÈsÀ ÈtÀ ÈÄÀ ÉÀ ÉbÀ É§À É¨À ÉöÀ ÊCÀ Ê’À ÊÄÀ ÊïÀ ÊğÀ ËÀ ËAÀ ËˆÀ ËŒÀ ËÀ ËÀÀ ËöÀ Ë÷À Ì9À Ì~À Ì„À ÌĞÀ ÌçÀ ÍÀ ÍÀ ÍUÀ Í£À ÍÊÀ ÍÖÀ ÍôÀ Î	À ÎÀ Î8À ÎDÀ ÎNÀ ÎÀ Î¨À Î©À ÎÀÀ ÎõÀ ÎöÀ Ï0À Ï\À Ï‡À Ï×À ÏíÀ Ğ-À Ğ3À Ğ7À Ğ8À Ğ‡À Ğ¨À ĞîÀ ÑÀ ÑÀ ÑÀ ÑÀ ÑcÀ ÑiÀ Ñ·À ÑéÀ Ò0À ÒMÀ Ò|À Ò¼À ÒóÀ ÓÀ ÓÀ Ó'À Ó-À Ó1À Ó2À Ó{À Ó’À ÓÀ ÓºÀ ÓÏÀ ÓçÀ Ô	À ÔÀ Ô`À ÔtÀ ÔxÀ ÔyÀ ÔÆÀ ÔÒÀ ÔïÀ ÕÀ ÕÀ Õ?À ÕKÀ Õ€À Õ”À Õ˜À Õ™À ÕÛÀ ÕñÀ ÕıÀ Ö!À Ö6À ÖVÀ ÖxÀ Ö„À ÖÁÀ ÖÙÀ ×À ×À ×À ×À ×8À ×UÀ ×”À ×²À ×ÀÀ ×ÆÀ ×ÇÀ ØÀ Ø+À Ø/À Ø0À Ø{À Ø°À Ø¶À ÙÀ ÙOÀ Ù[À ÙzÀ ÙÀ Ù«À ÙÍÀ ÙÙÀ ÙúÀ Ú0À Ú\À ÚcÀ ÚgÀ ÚhÀ Ú¶À ÚæÀ ÚòÀ ÛÀ Û%À Û?À ÛsÀ ÛÀ ÛÂÀ ÛéÀ ÜÀ ÜBÀ Ü`À ÜaÀ ÜÀ Ü¨À ÜÀÀ ÜäÀ İÀ İRÀ İ]À İwÀ İÀ İ‚À İšÀ İ³À İØÀ ŞÀ ŞGÀ ŞRÀ ŞlÀ ŞvÀ ŞwÀ ŞÆÀ ŞåÀ ß!À ßIÀ ßcÀ ßÀ ß³À ßÏÀ ßÛÀ ßãÀ ßéÀ ßêÀ à À à$À à%À àhÀ ànÀ à»À áÀ áSÀ á“À á¿À áõÀ áùÀ áúÀ âDÀ âÀ â“À âİÀ ã+À ãxÀ ãÀ ã¡À ã¶À ãÌÀ ãéÀ ãúÀ äDÀ ä`À ämÀ ä¾À äêÀ åÀ åQÀ åzÀ å{À å…À åºÀ åÌÀ åİÀ æÀ æÀ æÀ æjÀ æšÀ æµÀ æÜÀ æìÀ çÀ çÀ çÀ çÀ çgÀ ç‹À ç‘À çáÀ çğÀ è<À èjÀ è†À èÇÀ èşÀ éÀ éÀ é?À éEÀ é–À éåÀ êÀ êÀ êeÀ ê§À ê­À êıÀ ëJÀ ëvÀ ë‚À ë¨À ë½À ëßÀ ìÀ ì'À ìWÀ ìXÀ ì{À ìÀ ì»À ìøÀ í	À í
+À í[À í£À íÌÀ íÍÀ í÷À î4À îGÀ îˆÀ î‰À î¶À îÛÀ ï-À ïtÀ ï¼À ïûÀ ğÀ ğÀ ğ2À ğ6À ğ7À ğ}À ğƒÀ ğÔÀ ğïÀ ğõÀ ñBÀ ñ‹À ñ‘À ñáÀ ò,À òXÀ òdÀ ò“À ò¨À òÓÀ óÀ ó$À óRÀ óbÀ óÀ ó©À ó¿À óÀÀ óöÀ ó÷À ô0À ô4À ô5À ô‚À ôÀ ô©À ô·À ôÙÀ õÀ õ À õ!À õpÀ õ—À õÀ õìÀ ö7À ö|À ö”À ö•À ö©À öÌÀ öêÀ öñÀ öõÀ ööÀ ÷LÀ ÷…À ÷³À ÷êÀ ÷ñÀ ø1À øoÀ øvÀ øÅÀ ùÀ ù$À ù`À ùƒÀ ù§À ùôÀ úÀ ú&À ú;À ú}À ú‹À ú–À úÀ ú¤À ú¥À ú¶À úºÀ ú»À ûÀ ûEÀ û{À ûÂÀ ûêÀ ü0À ü4À ü5À ü}À ü¾À üíÀ ı/À ıYÀ ı|À ıÀ ı•À ı¿À ıÀÀ ıüÀ şÀ şCÀ şrÀ ş´À şÈÀ şéÀ şıÀ ÿHÀ ÿSÀ ÿ[À ÿaÀ ÿbÀ ÿsÀ ÿwÀ ÿxÀ ÿÉÀ ÿ×À ÿİÀ -À }À ƒÀ ĞÀÀ+ÀIÀ^ÀxÀ¬À¸ÀíÀ)À0ÀNÀÀ“À¹ÀÛÀÀ2ÀuÀ{À|À²ÀÚÀúÀ7À=À>ÀPÀ™À À¤À¥ÀõÀûÀEÀÀ´ÀºÀÀXÀ©ÀòÀÀ"ÀDÀYÀwÀ¯À»ÀÀYÀªÀËÀÒÀ	À	^À	‚À	ƒÀ	§À	ŞÀ
+À
+>À
+fÀ
+À
+€À
+šÀ
+ÒÀÀ(ÀtÀÅÀÀ%ÀRÀmÀ‡À“À£À«À±À²ÀÌÀÀÀÀ@ÀÀ½ÀşÀ+ÀpÀ€À’À¬ÀµÀÙÀæÀÀgÀµÀğÀñÀ>ÀZÀÀïÀ/À0À]À®ÀúÀDÀOÀÀÜÀçÀ6À†À·ÀéÀÀÀUÀ¤ÀğÀÀDÀŒÀ—ÀåÀÀDÀlÀvÀwÀÃÀëÀ
+ÀCÀYÀuÀŒÀÃÀÄÀ
+À@ÀTÀgÀ¡ÀØÀåÀïÀğÀ(ÀxÀ€À†À‡À™À·ÀÙÀûÀÀÀÀÀ_ÀkÀ‰ÀÀ¸ÀÚÀæÀ1ÀEÀIÀJÀšÀ¦ÀÅÀÚÀõÀÀ#ÀmÀÀ…À†ÀÑÀæÀ3ÀSÀšÀ À¤À¥ÀçÀ&ÀFÀGÀ—À¨À®ÀÿÀKÀqÀwÀËÀ×ÀøÀ À +À MÀ YÀ sÀ tÀ À £À ¤À ºÀ ¾À ¿À! À!À!PÀ!›À!¼À!ÈÀ!çÀ!üÀ"À"@À"LÀ"bÀ"•À"¥À"ÄÀ# À#
+À#À#JÀ#NÀ#OÀ#ŸÀ#ËÀ#ÑÀ$À$nÀ$‹À$‘À$áÀ%(À%yÀ%ÅÀ%ÕÀ%áÀ&À&À&4À&kÀ&wÀ&–À&¹À&ÜÀ'*À'HÀ'‰À'À'µÀ'ÕÀ'ÖÀ'òÀ(-À(MÀ(iÀ(À(‡À(ˆÀ(¹À(øÀ(ùÀ)À)À)jÀ)À)¨À)ñÀ*>À*zÀ*¢À*ËÀ+ À+À+EÀ+YÀ+uÀ+–À+ØÀ,À,4À,PÀ,]À,gÀ,hÀ,¯À,°À,×À- À-À-1À-dÀ-”À-ÜÀ.À.#À.7À.WÀ.¨À.ÂÀ.ÍÀ.ÕÀ.ÖÀ/À/`À/‡À/­À/úÀ0HÀ0aÀ0‡À0¥À0ÂÀ1À1VÀ1`À1’À1âÀ22À2QÀ2]À2–À2»À2åÀ3À3 À3+À3~À3ÍÀ4 À4qÀ4ÀÀ5À5NÀ5`À5tÀ5À5«À5éÀ5ôÀ6À6AÀ6aÀ6zÀ6µÀ6ÖÀ6âÀ6êÀ7À72À7RÀ7À7âÀ8.À8IÀ8]À8vÀ8¿À8ÕÀ8èÀ9*À9HÀ9WÀ9™À9­À9ìÀ9ùÀ:À:*À:uÀ:À:¤À:èÀ;À;À;_À;uÀ;¸À;ÔÀ<À<)À<1À<UÀ<aÀ<˜À<½À<ÍÀ<ëÀ=À=À=À=9À=[À=}À=¶À=ÙÀ=çÀ>À>aÀ>uÀ>‰À>ØÀ?À?;À?]À?yÀ?‡À?˜À?ºÀ?ÜÀ@À@1À@?À@IÀ@uÀ@•À@µÀ@ğÀAÀAÀA%ÀAaÀA¢ÀA³ÀAÃÀAÚÀB*ÀBKÀBeÀBŠÀB¹ÀBòÀC
+ÀCÀC2ÀC8ÀC9ÀCxÀC|ÀC}ÀCµÀCãÀCúÀDÀDÀDHÀDeÀDvÀD|ÀD}ÀD³ÀDÚÀDøÀE	ÀEÀEÀEHÀEjÀE{ÀEÀE‚ÀE¦ÀEªÀE«ÀEğÀF)ÀFMÀFÀFÌÀFÍÀFôÀG,ÀGwÀG}ÀG~ÀGÀG’ÀG“ÀGÜÀHÀHÀH:ÀHcÀH®ÀHØÀIÀISÀITÀI•ÀI§ÀI­ÀI®ÀIèÀJÀJ9ÀJ=ÀJ>ÀJÀJ‡ÀJÕÀKÀKIÀK^ÀKtÀK‘ÀKÀKÄÀKÓÀKìÀL
+ÀL%ÀLWÀLaÀLjÀLwÀLƒÀLÓÀLêÀM;ÀMŠÀMĞÀNÀNTÀN\ÀNbÀNfÀNgÀN¶ÀN¼ÀOÀO<ÀO„ÀO³ÀOÛÀOÜÀP+ÀPRÀPÀPËÀPÌÀQÀQiÀQ·ÀQğÀR'ÀR(ÀRvÀR±ÀRŞÀRêÀSÀSGÀSwÀSÉÀTÀTQÀT]ÀTtÀTÅÀUÀUgÀU·ÀV	ÀV"ÀVZÀVbÀVhÀViÀV³ÀVÿÀWÀWMÀWkÀWÀW·ÀWôÀWüÀX<ÀXHÀXˆÀX«ÀXöÀY
+ÀY!ÀY\ÀY”ÀYœÀY¯ÀY¸ÀY¹ÀYüÀZ)ÀZFÀZeÀZƒÀZ¤ÀZ¥ÀZãÀ[À[À[\À[¥À[ßÀ[àÀ\1À\À\·À\ÙÀ]À]<À]NÀ]OÀ]À]¾À]×À^#À^<À^ŠÀ^‹À^ØÀ_
+À_CÀ_À_€À_ÏÀ`À`4À`PÀ`bÀ`jÀ`kÀ`„À`ËÀ`İÀ`öÀaÀa.Àa@ÀaÀa­ÀaÎÀaÙÀaâÀaèÀaéÀaüÀb ÀbÀbDÀb”Àb§ÀbÜÀbøÀcÀc&Àc2ÀcÀc›ÀcœÀc¹ÀcÌÀcÒÀcÓÀdÀdÀd$Àd%ÀdlÀd~Àd¯ÀdóÀdôÀeÀeÀe.ÀeZÀeaÀeeÀefÀe˜Àe»ÀeÒÀeçÀf Àf%Àf2Àf\Àf›ÀfÏÀfìÀgÀgÀg1ÀgBÀgRÀgdÀg’Àg®ÀgµÀg¹ÀgºÀgóÀhÀh4ÀhHÀhaÀh†Àh“Àh½ÀhüÀi0ÀiMÀiqÀirÀi™ÀiªÀi¼ÀiÎÀiüÀjÀjÀj#Àj$Àj1ÀjBÀjzÀjÃÀkÀkWÀkvÀkwÀk¤Àk¥ÀkÇÀkêÀl3Àl|Àl²ÀlõÀm ÀmZÀm`ÀmdÀmeÀmrÀmƒÀm¿ÀmŞÀmßÀn,ÀnYÀn]Àn^ÀnkÀn|Àn¶ÀnÿÀoMÀo“Ào²Ào³ÀoóÀp Àp!Àp;ÀpŠÀp²ÀpâÀqÀq*ÀqHÀqSÀqbÀqhÀqlÀqmÀq·ÀrÀr$ÀrtÀr°ÀrÃÀrÉÀrßÀsÀsÀs&ÀsqÀs¼ÀsÎÀsğÀtÀt;ÀtAÀt‰ÀtÏÀuÀuOÀugÀuwÀu“Àu¯ÀuÄÀuÍÀuÔÀuØÀuÙÀv#Àv0ÀvAÀv{ÀvŸÀvâÀwÀwÀw"Àw#ÀwhÀwÀw©Àw¯ÀwğÀx-ÀxoÀxpÀx•Àx–Àx±ÀxìÀxòÀyÀyDÀyJÀycÀyœÀy¢Ày¦Ày§Ày´ÀyÅÀyÿÀzÀzÀz9Àz„Àz°ÀzÜÀ{"À{1À{_À{§À{¶À{¼À{ÀÀ{ÁÀ|À|WÀ|]À|¨À|ÇÀ|ìÀ}À}'À}9À}EÀ}‚À}œÀ}ªÀ}°À}±À}ÔÀ}ôÀ~À~À~1À~HÀ~VÀ~\À~]À~‘À~·À~ÅÀ~ËÀ~ÌÀÀ'À9ÀWÀ}ÀÀîÀ€&À€,À€0À€1À€>À€OÀ€†À€¥À€¦À€õÀÀHÀpÀ ÀÏÀ‚À‚À‚!À‚"À‚1À‚FÀ‚kÀ‚À‚‹À‚®À‚µÀ‚¹À‚ºÀ‚æÀƒÀƒÀƒÀƒDÀƒqÀƒuÀƒvÀƒ¦ÀƒÀÀƒåÀ„À„À„À„À„5À„PÀ„lÀ„¸À„¾À„ÂÀ„ÃÀ…À…À…_À…—À…˜À…ÎÀ†À†BÀ†rÀ†xÀ†yÀ†ÇÀ‡À‡UÀ‡oÀ‡†À‡°À‡¶À‡·ÀˆÀˆ.ÀˆxÀˆyÀˆÇÀ‰ À‰'À‰IÀ‰À‰ÃÀ‰÷À‰ûÀ‰üÀŠ2ÀŠ8ÀŠ‰ÀŠÆÀŠäÀŠüÀ‹
+À‹À‹EÀ‹hÀ‹lÀ‹mÀ‹¸À‹ÇÀŒÀŒBÀŒIÀŒMÀŒNÀŒÀŒÀŒÚÀÀÀÀÀTÀcÀŸÀÌÀÓÀ×ÀØÀÀÀdÀ™ÀßÀÀ\ÀbÀŸÀÔÀÀÀAÀEÀFÀ—À¥ÀïÀ‘À‘IÀ‘OÀ‘SÀ‘TÀ‘ŸÀ‘ÕÀ’À’JÀ’uÀ’¤À’ÄÀ’ÅÀ’ØÀ’çÀ“À“,À“5À“kÀ“rÀ“sÀ“ŒÀ“¥À“¾À“éÀ”À”0À”9À”uÀ”¡À”ÓÀ”ÚÀ”ŞÀ”ßÀ•0À•UÀ•[À•©À•óÀ–<À–LÀ–‡À–«À–±À–ïÀ–óÀ–ôÀ—?À—EÀ—’À—½À—òÀ˜6À˜cÀ˜‰À˜’À˜¶À˜ÍÀ˜úÀ˜şÀ˜ÿÀ™PÀ™uÀ™{À™ÉÀšÀšPÀššÀš¤Àš¿ÀšàÀ›(À›qÀ›ÀÀœÀœ[ÀœuÀœ®ÀœçÀœüÀÀÀSÀ¡ÀìÀ<ÀqÀ¥ÀÚÀ÷ÀŸÀŸÀŸÀŸgÀŸ³ÀŸòÀ ,À xÀ ¹À ĞÀ ÚÀ âÀ ãÀ¡2À¡AÀ¡GÀ¡KÀ¡LÀ¡À¡îÀ¢:À¢;À¢ŠÀ¢˜À¢À¢ìÀ£$À£LÀ£oÀ£­À£ÎÀ¤À¤À¤À¤QÀ¤WÀ¤§À¤÷À¥À¥;À¥RÀ¥eÀ¥‰À¥¦À¥ÍÀ¥ìÀ¥ùÀ¦À¦À¦À¦À¦^À¦–À¦ÇÀ¦ıÀ§(À§.À§>À§BÀ§DÀ§EÀ§•À§ÂÀ§ÆÀ¨À¨[À¨lÀ¨pÀ¨»À¨ÆÀ©À©>À©‡À©³À©îÀ©ïÀª=ÀªWÀªcÀªzÀª{Àª¤Àª¼Àª½ÀªèÀ«À«À«TÀ«sÀ«“À«”À«âÀ«èÀ¬4À¬[À¬aÀ¬À¬ÉÀ¬ñÀ¬òÀ­À­À­:À­@À­À­ÜÀ®À®6À®<À®ˆÀ®ÒÀ¯#À¯<À¯=À¯nÀ¯tÀ¯ÀÀ°À°QÀ°WÀ°¨À°¹À°ÕÀ°ÖÀ±&À±HÀ±NÀ±‰À±ËÀ²À²?À²@À²_À²qÀ²ŒÀ²›À²³À²ÆÀ²áÀ²óÀ³À³)À³<À³LÀ³[À³jÀ³ŒÀ³©À³ÒÀ³õÀ´À´DÀ´`À´‹À´«À´±À´²À´âÀµÀµIÀµƒÀµÅÀµàÀ¶#À¶aÀ¶–À¶ÑÀ·!À·:À·;À·GÀ·lÀ·‡À·¸À·ÔÀ·üÀ¸0À¸|À¸¿À¸ğÀ¹*À¹VÀ¹’À¹›À¹œÀ¹æÀºÀºÀºÀºbÀºtÀºÀº Àº³Àº´ÀºñÀºòÀ»8À»9À»‡À»šÀ»ŞÀ»ßÀ¼À¼3À¼FÀ¼ƒÀ¼–À¼£À¼·À¼½À¼ÁÀ¼Ã    €Ù   €î         E   d   ©ÙØ é   ‚
+‚.‚- ‚3‚c‚b ‚g   ‚ƒ   ‚¨   ‚Í   ‚ï   ƒ	   ƒ-   ƒR   ƒt   ƒŒ   ƒ¨     ‹®ˆZ55€/// An implementation of [AttachRequestArguments] that includes all fields used
+/// by the Dart CLI and test debug adapters.
+///
+/// This class represents the data passed from the client editor to the debug
+/// adapter in attachRequest, which is a request to start debugging an
+/// application.
+///
+/// Specialized adapters (such as Flutter) have their own versions of this
+/// class. ‘‚D‘ ‘«  ²¸·  ÉÏÎ  åìë  ø
+ÿş  	    9@?  V#]\  †…  ¢!©¨  É"ĞÏ  ñø÷  ‘%‘‘  ‘8‘?‘>  ‘.‘[‘`‘Ó‘Ã‘À‘Å‘Ù€Î‘Ù‘ó‘ô‘û‘ô ‘ü	’’  ’’’’!’"’&’.’'’-’/’C’0’5’`’N’b’e’f’j’r’k’q’s’Œ’t’y’—’œ’’¤’¥©€‚a/// The VM Service URI to attach to.
+///
+/// Either this or [vmServiceInfoFile] must be supplied. 0€«ÊÊ€…/// The VM Service info file to extract the VM Service URI from to attach to.
+///
+/// Either this or [vmServiceUri] must be supplied. à€¬bbp/// A reader for protocol arguments that throws detailed exceptions if
+/// arguments aren't of the correct type.h‚‹ƒ ’«€á’Ì’Ì   ’«’¬“v“²“²  “»“Ñ“Ğ    ”
+™‹”Œ”Œ{/// A common base for [DartLaunchRequestArguments] and
+/// [DartAttachRequestArguments] for fields that are common to both. ¢‚º¢ ¢¢'  ¢.¢=¢<  ¢I¢X¢W  ¢a¢p¢o  ¢x¢‡¢†  ¢$¢¢  ¢¹¢È¢Ç  ¢Ş+¢í¢ì  £m£s£r  £í£ó£ò  ¤)¤¤  ¤;*¤J¤I  ¤k¤z¤y  ¤%¤•¤”  ¤¯¤¿„V¤¿¤å¤æ¤í¤æ ¤î¥¥  €¨¥¥¥¥¥¥"¥*¥#¥)¥+¥:¥,¥1¥J¥E¥L¥O¥P¥T¥\¥U¥[¥]¥i¥^¥c¥x¥t¥z¥}¥~¥‚¥Š¥ƒ¥‰¥‹¥–¥Œ¥‘¥¥¥¡¥§¥ª¥«¥º¥É¥»¥Ã¥Ê¥Õ¥Ë¥Ğ¥÷¥à¦¦¦	¦¦ ¦¦!¦?¦"¦'¦\¦J¦^¦a¦b¦f¦l¦g¦k¦m¦†¦n¦s¦¯¦‘¦½¦À¦Á¦Å¦Ë¦Æ¦Ê¦Ì¦ñ¦Í¦Ò§¦ü§"§%§&§*§0§+§/§1§P§2§7§w§[§…§ˆ§‰§§“§§’§”§·§•§š§ß§Â§í§ğ§ñ§õ§û§ö§ú§ü¨ §ı¨¨<¨+¨>¨A¨B¨F¨L¨G¨K¨M¨e¨N¨S¨‰¨p¨—¨š¨›¨Ÿ¨¥¨ ¨¤¨¦¨Æ¨§¨¬¨æ¨Ñ¨è¨ë¨ì¨ğ¨ö¨ñ¨õ¨÷©¨ø¨ı”Ğ€³•R•Rp/// A reader for protocol arguments that throws detailed exceptions if
+/// arguments aren't of the correct type.•X•r•‚•s•ˆ€Ë–L–L€¯/// Optional data from the previous, restarted session.
+/// The data is sent as the 'restart' attribute of the 'terminated' event.
+/// The client should leave the data intact. –X–f–f  –n–|–|  –„[–Ü–Ü:/// Environment variables to pass to the launched process. –äp˜>˜>9/// Paths that should be considered the users local code.
+///
+/// These paths will generally be all of the open folders in the users editor
+/// and are used to determine whether a library is "external" or not to
+/// support debugging "just my code" where SDK/Pub package code will be marked
+/// as not-debuggable. ˜Y€¾™™€˜/// Whether SDK libraries should be marked as debuggable.
+///
+/// Treated as `true` if null. If `false`, "step in" will not step into SDK
+/// libraries. ™€¿™Ã™Ã€”/// Whether to send custom progress events for long-running operations.
+///
+/// If `false` or `null`, will send standard DAP progress notifications. ™àz›=›=D/// Whether external package libraries should be marked as debuggable.
+///
+/// Treated as `true` if null. If `false`, "step in" will not step into
+/// libraries in packages that are not either the local package or a path
+/// dependency. This allows users to debug "just their code" and treat Pub
+/// packages as block boxes. ›_z›Â›ÂR/// Whether to show getters in debug views like hovers and the variables
+/// list. ›ŞØ››/// Whether to eagerly evaluate getters in debug views like hovers and the
+/// variables list.
+///
+/// If `true`, getters will be invoked automatically and included inline with
+/// other  fields (implies [showGettersInDebugViews]).
+///
+/// If `false`, getters will not be included unless [showGettersInDebugViews]
+/// is `true`, in which case they will be wrapped and only evaluated when the
+/// user expands them. »´ŸSŸS}/// Whether to call toString() on objects in debug views like hovers and the
+/// variables list.
+///
+/// Invoking toString() has a performance cost and may introduce side-effects,
+/// although users may expected this functionality. null is treated like false
+/// although clients may have their own defaults (for example Dart-Code sends
+/// true by default at the time of writing). Ÿt8 œ œ/// Whether to send debug logging to clients in a custom `dart.log` event. This
+/// is used both by the out-of-process tests to ensure the logs contain enough
+/// information to track down issues, but also by Dart-Code to capture VM
+/// service traffic in a unified log file.  ±K¡è¡è/// Whether to allow ansi color codes in OutputEvents. These may be used to
+/// highlight user code in stack traces.
+///
+/// Generally, we should only output codes that work equally with both dark
+/// and light themes because we don't know what the clients colour scheme
+/// looks like.  ©„z©.©.     ­—Ày¬µSµS‡¬/// A base DAP Debug Adapter implementation for running and debugging Dart-based
+/// applications (including Flutter and Tests).
+///
+/// This class implements all functionality common to Dart, Flutter and Test
+/// debug sessions, including things like breakpoints and expression eval.
+///
+/// Sub-classes should handle the launching/attaching of apps and any custom
+/// behaviour (such as Flutter's Hot Reload). This is generally done by overriding
+/// `fooImpl` methods that are called during the handling of a `fooRequest` from
+/// the client.
+///
+/// A DebugAdapter instance will be created per application being debugged (in
+/// multi-session mode, one DebugAdapter corresponds to one incoming TCP
+/// connection, though a client may make multiple of these connections if it
+/// wants to debug multiple scripts concurrently, such as with a compound launch
+/// configuration in VS Code).
+///
+/// The lifecycle is described in the DAP spec here:
+/// https://microsoft.github.io/debug-adapter-protocol/overview#initialization
+///
+/// In summary:
+///
+/// The client will create a connection to the server (which will create an
+///   instance of the debug adapter) and send an `initializeRequest` message,
+///   wait for the server to return a response and then an initializedEvent
+/// The client will then send breakpoints and exception config
+///   (`setBreakpointsRequest`, `setExceptionBreakpoints`) and then a
+///   `configurationDoneRequest`.
+/// Finally, the client will send a `launchRequest` or `attachRequest` to start
+///   running/attaching to the script.
+///
+/// The client will continue to send requests during the debug session that may
+/// be in response to user actions (for example changing breakpoints or typing
+/// an expression into an evaluation console) or to events sent by the server
+/// (for example when the server sends a `StoppedEvent` it may cause the client
+/// to then send a `stackTraceRequest` or `scopesRequest` to get variables).µd!µdµdµ!µµÀ O‚¶À O À OÀ O  À OÀ O5À O4  À OCÀ OIÀ OH  À OZ`À O«À Oª  À OÀlÀ PÀ P  À P2À P8À P7  À PCÀ PNÀ PM  À OOÀ OZÀ O[À OeÀ OŸÀ OfÀ O¶À OÀÀ OÁÀ OËÀ PÀ OÌÀ P(À P]À PbÀ P|À PcÀ PsÀ PlÀ Puµê6¶¶  ¶$7¶*¶* ¶J¶S¶X¶T¶Y¶Z¶_5¶e¶e ¶ƒ¶Œ¶‘¶¶’¶“¶™€¶·A·A€‰/// Manages VM Isolates and their events, including fanning out any requests
+/// to set breakpoints etc. from the client to all Isolates. ·Tk·µ·µG/// A helper that handlers converting to/from DAP and VM Service types. ·Ä€Ñ¸d¸d€‘/// All active VM Service subscriptions.
+///
+/// TODO(dantup): This may be changed to use StreamManager as part of using
+/// DDS in this process.
+¸“¸”¸u¸’¸v¸ˆ¸‘¸‰¸‹¸Œ¸š€³¹D¹D€“/// The VM service of the app being debugged.
+///
+/// `null` if the session is running in noDebug mode of the connection has not
+/// yet been made. ¹Ri¹°¹°I/// The root of the Dart SDK containing the VM running the debug adapter. ¹À3ºËºË€ú/// Mappings of file paths to 'org-dartlang-sdk:///' URIs used for translating
+/// URIs/paths between the DAP client and the VM.
+///
+/// Keys are the base file paths and the values are the base URIs. Neither
+/// value should contain trailing slashes.ºñºòºäºğºåºíºø€Ú»Ã»Ã€¢/// The [DartInitializeRequestArguments] provided by the client in the
+/// `initialize` request.
+///
+/// `null` if the `initialize` request has not yet been made. »×D¼¼2/// Whether to use IPv6 for DAP/Debugger services. ¼ H¼b¼b1/// A logger for printing diagnostic information. ¼m€É½&½&€­/// Whether the current debug session is an attach request (as opposed to a
+/// launch request). Only set during [attachRequest] so will always be `false`
+/// prior to that.½1½;ƒ#À @*À @*‚Ğ/// A list of evaluateNames for InstanceRef IDs.
+///
+/// When providing variables for fields/getters or items in maps/arrays, we
+/// need to provide an expression to the client that evaluates to that
+/// variable so that functionality like "Add to Watch" or "Copy Value" can
+/// work. For example, if a user expands a list named `myList` then the 1st
+/// [Variable] returned should have an evaluateName of `myList[0]`. The `foo`
+/// getter of that object would then have an evaluateName of `myList[0].foo`.
+///
+/// Since those expressions aren't round-tripped as child variables are
+/// requested we build them up as we send variables out, so we can append to
+/// them when returning elements/map entries/fields/getters.À @\À @]À @LÀ @[À @MÀ @UÀ @cğÀ AyÀ Ay€ó/// A list of all possible project paths that should be considered the users
+/// own code.
+///
+/// This is made up of the folder containing the 'program' being executed, the
+/// 'cwd' and any 'additionalProjectPaths' from the launch arguments.&À AˆÀ B-À AÀ A’À A“À AœÀ AŸÀ AÂÀ A¥À A À A¨À AÊÀ AÎÀ AÏÀ AÖÀ BÀ A×À AúÀ AİÀ AØÀ AàÀ AûÀ AüÀ B
+À BÀ BÀ BÀ B.À B/À B7À B8À B;À BIÀ B<À BJÀ BKÀ BQÀ BRÀ BX'À C`À C`€ø/// Whether we have already sent the [TerminatedEvent] to the client.
+///
+/// This is tracked so that we don't send multiple if there are multiple
+/// events that suggest the session ended (such as a process exiting and the
+/// VM Service closing).À CzÀ D0À D4À D4 À DHÀ DR®À EëÀ Eë/// Whether or not the DAP is terminating.
+///
+/// When set to `true`, some requests that return "Service Disappeared" errors
+/// will be caught and dropped as these are expected if the process is
+/// terminating.
+///
+/// This flag may be set by incoming requests from the client
+/// (terminateRequest/disconnectRequest) or when a process terminates, or the
+/// VM Service disconnects.À EûÀ F À FòÀ Fò€İ/// Whether or not the current termination is happening because the user
+/// chose to detach from an attached process.
+///
+/// This affects the message a user sees when the adapter shuts down ('exited'
+/// vs 'detached').À G À G
+2À HÀ H€ÿ/// Whether this adapter set the --pause-isolates-on-start flag, specifying
+/// that isolates should pause on starting.
+///
+/// Normally this will be true, but it may be set to false if the user
+/// also manually passed the --pause-isolates-on-start flag.À H8À HA.À IMÀ IM€ü/// Whether this adapter set the --pause-isolates-on-exit flag, specifying
+/// that isolates should pause on exiting.
+///
+/// Normally this will be true, but it may be set to false if the user
+/// also manually passed the --pause-isolates-on-exit flag.À IkÀ ItÀ JÀ J€ø/// A [Future] that completes when the last queued OutputEvent has been sent.
+///
+/// Calls to [SendOutput] will reserve their place in this queue and
+/// subsequent calls will chain their own sends onto this (and replace it) to
+/// preserve order. À J”%À KÀ K€â/// Capabilities of the DDS instance available in the connected VM Service.
+///
+/// If the VM Service is not yet connected, does not have a DDS instance, or
+/// the version has not been fetched, all capabilities will be false.À K£À K³À K´À K¾€ŠÀ L)À L)Y/// The ID of the custom VM Service stream that emits events intended for
+/// tools/IDEs.À L=À Xi…À YÍÀ YÍQ/// Whether to subscribe to stdout/stderr through the VM Service.
+///
+/// This is set by [attachRequest] so that any output will still be captured and
+/// sent to the client without needing to access the process.
+///
+/// [launchRequest] reads the stdout/stderr streams directly and does not need
+/// to have them sent via the VM Service.À YéÀ C„€©À DÀ Du/// Whether verbose internal logs (such as VM Service traffic) should be sent
+/// to the client in `dart.log` events.   À QÀ^À RâÀ Râ/// Completes when the debugger initialization has completed. Used to delay
+/// processing isolate events while initialization is still running to avoid
+/// race conditions (for example if an isolate unpauses before we have
+/// processed its initial paused state).   À S"ZÀ S+À S+    À S€€íÀ TKÀ TK€/// The [InitializeRequestArguments] provided by the client in the
+/// `initialize` request.
+///
+/// `null` if the `initialize` request has not yet been made.   À TqÀ UàÀ UàY/// Whether or not this adapter can handle the restartRequest.
+///
+/// If false, the editor will just terminate the debug session and start a new
+/// one when the user asks to restart. If true, the adapter must implement
+/// the [restartRequest] method and handle its own restart (for example the
+/// Flutter adapter will perform a Hot Restart).   À V‚aÀ XKÀ XK‚'/// Whether the VM Service closing should be used as a signal to terminate the
+/// debug session.
+///
+/// It is generally better to handle termination when the debuggee terminates
+/// instead, since this ensures the stdout/stderr streams have been drained.
+/// However, that's not possible in some cases (for example 'runInTerminal'
+/// or attaching), so this is the only signal we have.
+///
+/// It is up to the subclass DA to provide this value correctly based on
+/// whether it will call [handleSessionTerminate] itself upon process
+/// termination.   À¡N€ëÀ¡ùÀ¡ù€/// Whether the current client supports URIs in place of file paths, including
+/// file-like URIs that are not the 'file' scheme (such as 'dart-macro+file').   YÀ LM‚µÀ MxÀ Mx/// Removes any breakpoints or pause behaviour and resumes any paused
+/// isolates.
+///
+/// This is useful when detaching from a process that was attached to, where
+/// the user would not expect the script to continue to pause on breakpoints
+/// the had set while attached.   À YóÀ ZêÀ Zê€ß/// Overridden by sub-classes to handle when the client sends an
+/// `attachRequest` (a request to attach to a running app).
+///
+/// Sub-classes can use the [args] field to access the arguments provided
+/// to this request.   À ZûƒPÀ [ÓÀ [Ó€¸/// [attachRequest] is called by the client when it wants us to attach to
+/// an existing app. This will only be called once (and only one of this or
+/// launchRequest will be called). À [æÀ [ïÀ [î  À [ûÀ [ÿÀ [ş  À \À \À \  À [ºÀ [»À ^O´À _À _€®/// Builds an evaluateName given a parent VM InstanceRef ID and a suffix.
+///
+/// If [parentInstanceRefId] is `null`, or we have no evaluateName for it,
+/// will return null. À _%À _-À _,  À _:$À _LÀ _K   À `€åÀ `À `i/// Builds an evaluateName given a prefix and a suffix.
+///
+/// If [prefix] is null, will return be null. À `“À `œÀ `›  À `£À `«À `ª   À `ğ‚wÀ b¡À b¡‰/// configurationDone is called by the client when it has finished sending
+/// any initial configuration (such as breakpoints and exception pause
+/// settings).
+///
+/// We delay processing `launchRequest`/`attachRequest` until this request has
+/// been sent to ensure we're not still getting breakpoints (which are sent
+/// per-file) while we're launching and initializing over the VM Service. À b¿À bÈÀ bÇ  À bÔ À bñÀ bğ  À búÀ cÀ c
+  À bˆÀ b‰À ck„À fLÀ fL‚·/// Connects to the VM Service at [uri] and initializes debugging.
+///
+/// This method will be called by sub-classes when they are ready to start
+/// a debug session and may provide a URI given by the user (in the case
+/// of attach) or from something like a vm-service-info file or Flutter
+/// app.debugPort message.
+///
+/// The URI protocol will be changed to ws/wss but otherwise not normalized.
+/// The caller should handle any other normalisation (such as adding /ws to
+/// the end if required).
+///
+/// The implementation for this method is run in try/catch and any
+/// exceptions during initialization will result in the debug adapter
+/// reporting an error to the user and shutting down. À f\À faÀ f`   À g‹ÌÀ h6À h6€¡/// Connects to the VM Service at [uri] and initializes debugging.
+///
+/// This is the implementation for [connectDebugger] which is executed in a
+/// try/catch. À hKÀ hPÀ hO   À sÈ3À sÖÀ sÖ    À sÿVÀ tÀ t  À tÀ tÀ t   À uY‚šÀ wMÀ wMÇ/// Starts reporting progress to the client for a single operation.
+///
+/// The returned [DapProgressReporter] can be used to send updated messages
+/// and to complete progress (hiding the progress notification).
+///
+/// Clients will use [title] as a prefix for all updates, appending [message]
+/// in the form:
+///
+/// title: message
+///
+/// When `update` is called, the new message will replace the previous
+/// message but the title prefix will remain. À wl	À wtÀ ws  À w{À wƒÀ w‚  À wÀ w˜À w—   À w÷‡aÀ xÀ x  À x#À x1À x0   À \4À iÀ i  À {À ‰À ˆ  À ™À ªÀ ©  À ·À ÈÀ Ç   À €”…ÎÀ À f/// Process any existing isolates that may have been created before the
+/// streams above were set up. À ,À :À 9  À HÀ OÀ N   À †f‚À †àÀ †à\/// Handles the clients "continue" ("resume") request for the thread in
+/// [args.threadId]. À †õÀ †şÀ †ı  À ‡
+À ‡À ‡  À ‡&0À ‡KÀ ‡J  À †ÇÀ †ÈÀ ˆø‘À ‹;À ‹;‚/// [customRequest] handles any messages that do not match standard messages
+/// in the spec.
+///
+/// This is used to allow a client/DA to have custom methods outside of the
+/// spec. It is up to the client/DA to negotiate which custom messages are
+/// allowed.
+///
+/// Implementations of this method must call super for any requests they are
+/// not handling. The base implementation will reject the request as unknown.
+///
+/// Custom message starting with _ are considered internal and are liable to
+/// change without warning. À ‹NÀ ‹WÀ ‹V  À ‹cÀ ‹yÀ ‹x  À ‹‚#À ‹šÀ ‹™  À ‹"À ‹#À š€–À š‡À š‡d/// Overridden by sub-classes to perform any additional setup after the VM
+/// Service is connected. À š™À š À šŸ   À š«€À ›7À ›7z/// Overridden by sub-classes to handle when the client sends a
+/// `disconnectRequest` (a forceful request to shut down).   À ›L‚ŞÀ PÀ PØ/// [disconnectRequest] is called by the client when it wants to forcefully shut
+/// us down quickly. This comes after the `terminateRequest` which is intended
+/// to allow a graceful shutdown.
+///
+/// It's not very obvious from the names, but `terminateRequest` is sent first
+/// (a request for a graceful shutdown) and `disconnectRequest` second (a
+/// request for a forced shutdown).
+///
+/// https://microsoft.github.io/debug-adapter-protocol/overview#debug-session-end À gÀ pÀ o  À |À ’À ‘  À ›À ¬À «  À 7À 8À .™©À ŸØÀ ŸØ‚/// evaluateRequest is called by the client to evaluate a string expression.
+///
+/// This could come from the user typing into an input (for example VS Code's
+/// Debug Console), automatic refresh of a Watch window, or called as part of
+/// an operation like "Copy Value" for an item in the watch/variables window.
+///
+/// If execution is not paused, the `frameId` will not be provided. À ŸíÀ ŸöÀ Ÿõ  À  À  À    À  0À  CÀ  B  À Ÿ¿À ŸÀÀ ·ÛdÀ ¸À ¸€–/// Tries to extract the useful part from an evaluation exception message.
+///
+/// If no message could be extracted, returns the whole original error. À ¸À ¸¥À ¸¤   À ¹CfÀ ¹æÀ ¹æ€•/// Tries to extract the useful part from an unhandled exception message.
+///
+/// If no message could be extracted, returns the whole original error. À ºÀ ºÀ º   À º­€¿À »À »U/// Handles a detach request, removing breakpoints and unpausing paused
+/// isolates.   À »p‚XÀ »şÀ »ş€‚/// Sends a [TerminatedEvent] if one has not already been sent.
+///
+/// Waits for any in-progress output events to complete first. À ¼À ¼À ¼  À ¼*À ½Ì†CÀ ¿SÀ ¿S_/// [initializeRequest] is the first call from the client during
+/// initialization and allows exchanging capabilities and configuration
+/// between client and server.
+///
+/// The lifecycle is described in the DAP spec here:
+/// https://microsoft.github.io/debug-adapter-protocol/overview#initialization
+/// with a summary in this classes description. À ¿jÀ ¿sÀ ¿r  À ¿#À ¿ŸÀ ¿  À ¿¨(À ¿ÅÀ ¿Ä  À ¿:À ¿;À ÄƒÀ ÅäÀ Åä±/// Checks whether this library is from an external package.
+///
+/// This is used to support debugging "Just My Code" so Pub packages can be
+/// marked as not-debuggable.
+///
+/// A library is considered local if the path is within the 'cwd' or
+/// 'additionalProjectPaths' in the launch arguments. An editor should include
+/// the paths of all open workspace folders in 'additionalProjectPaths' to
+/// support this feature correctly. À ÅıÀ Æ	À Æ  À ÆÀ ÆÀ Æ   À Ç&„eÀ ÈÀ È€Ù/// Checks whether [uri] is inside the users project. This is used to support
+/// debugging "Just My Code" (via [isExternalPackageLibrary]) and also for
+/// stack trace highlighting, where non-user code will be faded. À ÈÀ È À È   À ËfÀ ËÇÀ ËÇ0/// Checks whether this library is from the SDK. À ËÔÀ ËÙÀ ËØ   À Ëù
+À ÌöÀ Ìö€å/// Overridden by sub-classes to handle when the client sends a
+/// `launchRequest` (a request to start running/debugging an app).
+///
+/// Sub-classes can use the [args] field to access the arguments provided
+/// to this request.   À Íƒ/À ÍåÀ Íå€¾/// [launchRequest] is called by the client when it wants us to start the app
+/// to be run/debug. This will only be called once (and only one of this or
+/// [attachRequest] will be called). À ÍøÀ ÎÀ Î   À ÎÀ ÎÀ Î  À ÎÀ Î+À Î*  À ÍÌÀ ÍÍÀ Ğ:€ãÀ Ğ·À Ğ·k/// Overridden by sub-classes that need to control when the response is sent
+/// during the launch process. À ĞÈÀ ĞÙÀ ĞØ   À Ñ!‚À ÑøÀ Ñø€Á/// Checks whether a library URI should be considered debuggable.
+///
+/// Initial values are provided in the launch arguments, but may be updated
+/// by the `updateDebugOptions` custom request. À ÒÀ ÒÀ Ò  À ÒÀ Ò$À Ò#   À Ó4CÀ Ó­À Ó­[/// Handles the clients "next" ("step over") request for the thread in
+/// [args.threadId]. À Ó¾À ÓÇÀ ÓÆ  À ÓÓÀ ÓâÀ Óá  À ÓëÀ ÓüÀ Óû  À Ó”À Ó•À Ô{À ÔáÀ ÔáJ/// Handles the clients "pause" request for the thread in [args.threadId]. À ÔóÀ ÔüÀ Ôû  À ÕÀ ÕÀ Õ  À Õ!À Õ2À Õ1  À ÔÈÀ ÔÉÀ Õ›‚“À ÖÀ ÖS/// Handles the clients "restartFrame" request for the frame in
+/// [args.frameId]. À Ö%À Ö.À Ö-  À Ö:À ÖQÀ ÖP  À ÖZÀ ÖkÀ Öj  À ÕóÀ ÕôÀ Ø2‚4À ÙjÀ Ùj/// restart is called by the client when the user invokes a restart (for
+/// example with the button on the debug toolbar).
+///
+/// The base implementation of this method throws. It is up to a debug adapter
+/// that advertises `supportsRestartRequest` to override this method. À Ù~À Ù‡À Ù†  À Ù“À Ù¦À Ù¥  À Ù¯À ÙÀÀ Ù¿  À ÙQÀ ÙRÀ Új…¹À ÛÀ Ûy/// [scopesRequest] is called by the client to request all of the variables
+/// scopes available for a given stack frame. À ÛÀ ÛÀ Û  À Û)À Û:À Û9  À ÛC.À ÛfÀ Ûe  À ÚèÀ ÚéÀ à'ÑÀ ášÀ áša/// Sends an OutputEvent with a trailing newline to the console.
+///
+/// This method sends output directly and does not go through [sendOutput]
+/// because that method is async and queues output. Console output is for
+/// adapter-level output that does not require this and we want to ensure
+/// it's sent immediately (for example during shutdown/exit). À á¬À áµÀ á´   À áü…À ã•À ã•…/// Sends an OutputEvent (without a newline, since calls to this method
+/// may be using buffered data that is not split cleanly on newlines).
+///
+/// To ensure output is sent to the client in the correct order even if
+/// processing stack frames requires async calls, this function will insert
+/// output events into a queue and only send them when previous calls have
+/// been completed. À ã¥À ã­À ã¬  À ãºÀ ãÂÀ ãÁ  À ãĞÀ ãÖÀ ãÕ  À ãíqÀ äOÀ äN  À ãíÀ ãîÀ ãøÀ äBÀ äÀ çìÀ ç÷À ç÷€Ò/// Sends an OutputEvent for [message], prefixed with [prefix] and with [message]
+/// indented to after the prefix.
+///
+/// Assumes the output is in full lines and will always include a terminating
+/// newline. À è
+À èÀ è  À èÀ è#À è"  À è*À è2À è1   À é‡0À ë‘À ë‘‚Z/// Handles a request from the client to set breakpoints.
+///
+/// This method can be called at any time (before the app is launched or while
+/// the app is running) and will include the new full set of breakpoints for
+/// the file URI in [args.source.path].
+///
+/// The VM requires breakpoints to be set per-isolate so these will be passed
+/// to [isolateManager] that will fan them out to each isolate.
+///
+/// When new isolates are registered, it is [isolateManager]'s responsibility
+/// to ensure all breakpoints are given to them (and like at startup, this
+/// must happen before they are resumed). À ë¬À ëµÀ ë´  À ëÁÀ ëÚÀ ëÙ  À ëã6À ìÀ ì  À ëxÀ ëyÀ ğ9ƒúÀ òsÀ òs‚
+/// Handles a request from the client to set exception pause modes.
+///
+/// This method can be called at any time (before the app is launched or while
+/// the app is running).
+///
+/// The VM requires exception modes to be set per-isolate so these will be
+/// passed to [isolateManager] that will fan them out to each isolate.
+///
+/// When new isolates are registered, it is [isolateManager]'s responsibility
+/// to ensure the pause mode is given to them (and like at startup, this
+/// must happen before they are resumed). À ò—À ò À òŸ  À ò¬%À òÎÀ òÍ  À ò×?À óÀ ó
+  À òZÀ ò[À ô7‚½À ôÆÀ ôÆc/// Shuts down the debug adapter, including terminating/detaching from the
+/// debugee if required.  À ôŸÀ ô À ô«À ô¬À öøƒÁÀ ÷ŒÀ ÷Œ€Š/// Converts a URI in the form org-dartlang-sdk:///sdk/lib/collection/hash_set.dart
+/// to a local file-like URI based on the current SDK. À ÷¨À ÷­À ÷¬   À ú½vÀ ûOÀ ûO€…/// Converts a file path inside the current SDK root into a URI in the
+/// form org-dartlang-sdk:///sdk/lib/collection/hash_set.dart. À ûkÀ ûsÀ ûr   À ü7ƒ?À üÅÀ üÅ€„/// Converts a file URI inside the current SDK root into a URI in the
+/// form org-dartlang-sdk:///sdk/lib/collection/hash_set.dart. À üà	À üåÀ üä   À ÿz…)À:À:–/// [sourceRequest] is called by the client to request source code for a given
+/// source.
+///
+/// The client may provide a whole source or just an int sourceReference (the
+/// spec originally had only sourceReference but now supports whole sources).
+///
+/// The supplied sourceReference should correspond to a ScriptRef instance
+/// that was stored to generate the sourceReference when sent to the client. ÀMÀVÀU  ÀbÀsÀr  À|.ÀŸÀ  À!À"À§•gÀ1À1‚Z/// Handles a request from the client for the call stack for [args.threadId].
+///
+/// This is usually called after we sent a [StoppedEvent] to the client
+/// notifying it that execution of an isolate has paused and it wants to
+/// populate the call stack view.
+///
+/// Clients may fetch the frames in batches and VS Code in particular will
+/// send two requests initially - one for the top frame only, and then one for
+/// the next 19 frames. For better performance, the first request is satisfied
+/// entirely from the threads pauseEvent.topFrame so we do not need to
+/// round-trip to the VM Service. ÀHÀQÀP  À]ÀrÀq  À{2À¢À¡  ÀÀÀ6ÀzÀzL/// Handles the clients "step in" request for the thread in [args.threadId]. ÀÀ–À•  À¢À³À²  À¼ÀÍÀÌ  ÀaÀbÀL8ÀµÀµM/// Handles the clients "step out" request for the thread in [args.threadId]. ÀÉÀÒÀÑ  ÀŞÀğÀï  ÀùÀ
+À	  ÀœÀÀˆÀíÀí[/// Stores [evaluateName] as the expression that can be evaluated to get
+/// [instanceRef]. ÀÿÀÀ  ÀÀ$À#   À§€À5À5|/// Overridden by sub-classes to handle when the client sends a
+/// `terminateRequest` (a request for a graceful shut down).   ÀI‚tÀæÀæs/// [terminateRequest] is called by the client when it wants us to gracefully
+/// shut down.
+///
+/// It's not very obvious from the names, but `terminateRequest` is sent first
+/// (a request for a graceful shutdown) and `disconnectRequest` second (a
+/// request for a forced shutdown).
+///
+/// https://microsoft.github.io/debug-adapter-protocol/overview#debug-session-end ÀüÀ À   À À &À %  À /À @À ?  ÀÍÀÎÀ Á‚ŒÀ!×À!×€ò/// Handles a request from the client for the list of threads.
+///
+/// This is usually called after we sent a [StoppedEvent] to the client
+/// notifying it that execution of an isolate has paused and it wants to
+/// populate the threads view. À!ëÀ!ôÀ!ó  À" 	À"À"  À"/À"3À"2  À!¾À!¿À#Q *À%ğÀ%ğ‚m/// [variablesRequest] is called by the client to request child variables for
+/// a given variables variablesReference.
+///
+/// The variablesReference provided by the client will be a reference the
+/// server has previously provided, for example in response to a scopesRequest
+/// or an evaluateRequest.
+///
+/// We use the reference to look up the stored data and then create variables
+/// based on the type of data. For a Frame, we will return the local
+/// variables, for a List/MapAssociation we will return items from it, and for
+/// an instance we will return the fields (and possibly getters) for that
+/// instance. À&À&À&  À&À&/À&.  À&81À&^À&]  À%×À%ØÀC‚*ÀCÑÀCÑ5/// Gets global variables for the library of [frame]. ÀCçÀCóÀCò  ÀCşÀDÀD   ÀE­äÀF/ÀF/y/// Fixes up a VM Service WebSocket URI to not have a trailing /ws
+/// and use the HTTP scheme which is what DDS expects. ÀFBÀFGÀFF   ÀG•‚§ÀH@ÀH@€/// Fixes up a VM Service [uri] to a WebSocket URI with a trailing /ws
+/// for connecting when not using DDS.
+///
+/// DDS does its own cleaning up of the URI. ÀHXÀH]ÀH\   ÀJ@„%ÀK5ÀK5€Î/// Creates one or more OutputEvents for the provided [message].
+///
+/// Messages that contain stack traces may be split up into separate events
+/// for each frame to allow location metadata to be attached. ÀKMÀKUÀKT  ÀKbÀKjÀKi  ÀKxÀK~ÀK}   ÀNi“–ÀO\ÀO\€Ì/// Builds OutputEvents with source references if they contain stack frames.
+///
+/// If a stack trace can be parsed from [message], file/line information will
+/// be included in the metadata of the event. ÀOŠÀO’ÀO‘  ÀO›ÀO£ÀO¢   ÀbƒaÀb¾Àb¾€Ÿ/// Handles evaluation of an expression that is (or begins with)
+/// `threadExceptionExpression` which corresponds to the exception at the top
+/// of [thread]. ÀbàÀbåÀbä  ÀbüÀcÀc  ÀcÀcÀc   Àeh‚PÀe¯Àe¯//// Sends a VM 'evaluate' request for [thread]. Àe¿ÀeËÀeÊ  ÀeÖÀeŞÀeİ  ÀeëÀeóÀeò  ÀfÀfÀf
+  ÀfÀg¼‚fÀh
+Àh
+6/// Sends a VM 'evaluateInFrame' request for [thread]. Àh!Àh-Àh,  Àh8Àh=Àh<  ÀhLÀhTÀhS  ÀheÀhlÀhk  Àh€Àj&ƒ=ÀjQÀjQ  ÀjbÀjlÀjk  Àj&Àj'Àj3Àj4Àmg€õÀm’Àm’  Àm§Àm±Àm°  ÀmgÀmhÀmtÀmuÀn`ƒÀn‹Àn‹  ÀnÀn¨Àn§  Àn`ÀnaÀnmÀnnÀqo„hÀr6Àr6€°/// Helper to convert to InstanceRef to a complete untruncated unquoted
+/// String, handling [vm.InstanceKind.kNull] which is the type for the unused
+/// fields of a log event. ÀrDÀrPÀrO  ÀrWÀrhÀrg   ÀuÛƒÊÀvPÀvPG/// Handles a dart:developer log() event, sending output to the client. ÀvcÀvmÀvl  Àv%Àv&Àv2Àv3Ày©‚ÀyÔÀyÔ  ÀyçÀyñÀyğ  Ày©ÀyªÀy¶Ày·À{Ã„lÀ|ÖÀ|Ö€û/// Resolves any URI stored in [data] with key [field] to a local file URI via
+/// the VM Service and adds it to [data] with a 'resolved' prefix.
+///
+/// A resolved URI will not be added if the URI cannot be resolved or is
+/// already a 'file://' URI. À|ğÀ} À|ÿ  À}À}"À}!  À}+À}3À}2   À€3‚…À€^À€^  À€nÀ€xÀ€w  À€3À€4À€@À€AÀ‚¼ZÀ‚ÁÀ‚Á  À‚ÔÀ‚ŞÀ‚İ   ÀƒZÀƒÀƒ  Àƒ2Àƒ<Àƒ;   Àƒx€–Àƒ…Àƒ…    À„€¯À„À„  À„#À„+À„*   À„Å…5À….À….W/// Performs some setup that is common to both [launchRequest] and
+/// [attachRequest]. À…HÀ…OÀ…N   À‰şmÀŠÀŠ€†/// Sends output for a VM WriteEvent to the client.
+///
+/// Used to pass stdout/stderr when there's no access to the streams directly. ÀŠ§ÀŠ¯ÀŠ®  ÀŠ´ÀŠ¾ÀŠ½   À‹o€İÀ‹tÀ‹t  À‹À‹—À‹–  À‹¤À‹¬À‹«   ÀŒP€¿ÀŒUÀŒU  ÀŒnÀŒvÀŒu  ÀŒ~ÀŒ†ÀŒ…   À€ÃÀÀ  À3À;À:  ÀCÀKÀJ   ÀÚ‚jÀ¨À¨€¸/// Updates the current debug options for the session.
+///
+/// Clients may not know about all debug options, so anything not included
+/// in the map will not be updated by this method. À¼ÀÒÀÑ   ÀH
+À´À´Z/// Configures whether verbose logs should be sent to the client in `dart.log`
+/// events. ÀÌÀâÀá   À‘Vƒ‡À‘ìÀ‘ì|/// A wrapper around the same name function from package:vm_service that
+/// allows logging all traffic over the VM Service. À’À’	À’   À”á‚À–eÀ–e^/// Wraps a function with an error handler that handles errors that occur when
+/// the VM Service/DDS shuts down.
+///
+/// When the debug adapter is terminating, it's possible in-flight requests
+/// triggered by handlers will fail with "Service Disappeared". This is
+/// normal and such errors can be ignored, rather than allowed to pass
+/// uncaught.À–ƒÀ–ƒÀ–ƒÀ–‹À–£À–¢   À–ö‚À—ÌÀ—Ì€À/// Waits for any pending async output events that might be in progress.
+///
+/// If another output event is queued while waiting, the new event will be
+/// waited for, until there are no more.   À™ˆIÀš_Àš_D/// Calls a function with an error handler that handles errors that occur when
+/// the VM Service/DDS shuts down.
+///
+/// When the debug adapter is terminating, it's possible in-flight requests
+/// will fail with "Service Disappeared". This is normal and such errors can
+/// be ignored, rather than allowed to pass uncaught.ÀšrÀšrÀšrÀšuÀšÀšŒ   À¢=ÑÀ£+À£+€Ş/// Returns whether [uri] is a file-like URI scheme that is supported by the
+/// client.
+///
+/// Returning `true` here does not guarantee that the client supports URIs,
+/// the caller should also check [clientSupportsUri]. À£AÀ£FÀ£E   À¤‚À¥À¥€ø/// Converts a URI into a form that can be used by the client.
+///
+/// If the client supports URIs (like VS Code), it will be returned unchanged
+/// but otherwise it will be the `toFilePath()` equivalent if a 'file://' URI
+/// and otherwise `null`. À¥/À¥5À¥4   À¦(À¦dÀ¦dD/// Converts a String used by the client as a path/URI into a [Uri]. À¦xÀ¦€À¦    À§E’ÑÀ¨ÌÀ¨Ì€/// An implementation of [LaunchRequestArguments] that includes all fields used
+/// by the Dart CLI and test debug adapters.
+///
+/// This class represents the data passed from the client editor to the debug
+/// adapter in launchRequest, which is a request to start debugging an
+/// application.
+///
+/// Specialized adapters (such as Flutter) have their own versions of this
+/// class. À²B‚nÀ²B À²BÀ²\  À²cÀ²iÀ²h  À²uÀ²„À²ƒ  À²	À²–À²•  À²ŸÀ²¥À²¤  À²·À²½À²¼  À²ÊÀ²ĞÀ²Ï  À²åÀ²ëÀ²ê  À²÷À²ıÀ²ü  À³À³À³  À³-À³4À³3  À³@
+À³GÀ³F  À³P	À³WÀ³V  À³_	À³fÀ³e  À³nÀ³uÀ³t  À³À³—À³–  À³­#À³´À³³  À³ÖÀ³İÀ³Ü  À³ù!À´ À³ÿ  À´ "À´'À´&  À´HÀ´OÀ´N  À´d%À´kÀ´j  À´À´–À´•  À´…À´´‚…À´´À´ÎÀ´ÏÀ´ÖÀ´Ï À´×	À´ŞÀ´İ  vÀ´òÀ´êÀ´ôÀ´÷À´øÀ´üÀµÀ´ıÀµÀµÀµÀµÀµ	Àµ%ÀµÀµ'Àµ*Àµ+Àµ/Àµ6Àµ0Àµ7ÀµFÀµ8Àµ=ÀµVÀµQÀµXÀµ[Àµ\ÀµlÀµsÀµmÀµtÀµ€ÀµuÀµzÀµ”Àµ‹Àµ–Àµ™ÀµšÀµªÀµ±Àµ«Àµ²ÀµÂÀµ³Àµ¸ÀµŞÀµÍÀµìÀµïÀµğÀ¶ À¶À¶À¶À¶ À¶	À¶À¶9À¶+À¶;À¶>À¶?À¶CÀ¶HÀ¶DÀ¶GÀ¶IÀ¶^À¶JÀ¶OÀ¶qÀ¶iÀ¶sÀ¶vÀ¶wÀ¶{À¶ƒÀ¶|À¶‚À¶„À¶“À¶…À¶ŠÀ¶©À¶À¶«À¶®À¶¯À¶³À¶»À¶´À¶ºÀ¶¼À¶ÎÀ¶½À¶ÂÀ¶ğÀ¶ÙÀ¶òÀ¶õÀ¶öÀ¶úÀ¶ÿÀ¶ûÀ¶şÀ· À·À·À·À·)À·.À·/À·6À·7
+À©@€¬À©ÂÀ©Âp/// A reader for protocol arguments that throws detailed exceptions if
+/// arguments aren't of the correct type.À©ÈÀ©âÀ©ëÀ©ãÀ©ñ€‡ÀªqÀªqc/// If noDebug is true the launch request should launch the program without
+/// enabling debugging.ÀªYÀªZÀª}=Àª³Àª³&/// The program/Dart script to be run. Àª¿CÀªşÀªş(/// Arguments to be passed to [program]. À«€ŠÀ«‰À«‰i/// Arguments to be passed to the tool that will run [program] (for example,
+/// the VM or Flutter tool). À«–YÀ¬ßÀ¬ß&/// Arguments to be passed directly to the Dart VM that will run [program].
+///
+/// Unlike [toolArgs] which always go after the complete tool, these args
+/// always go directly after `dart`:
+///
+///   - dart {vmAdditionalArgs} {toolArgs}
+///   - dart {vmAdditionalArgs} run test:test {toolArgs} À¬ôÀ¬ÿÀ¬ÿ  À­‚)À¯3À¯3ÿ/// Which console to run the program in.
+///
+/// If "terminal" or "externalTerminal" will cause the program to be run by
+/// the client by having the server call the `runInTerminal` request on the
+/// client (as long as the client advertises support for
+/// `runInTerminalRequest`).
+///
+/// Otherwise will run inside the debug adapter and stdout/stderr will be
+/// routed to the client using [OutputEvent]s. This is the default (and
+/// simplest) way, but prevents the user from being able to type into `stdin`. À¯?”À°ÉÀ°Ék/// An optional tool to run instead of "dart".
+///
+/// In combination with [customToolReplacesArgs] allows invoking a custom
+/// tool instead of "dart" to launch scripts/tests. The custom tool must be
+/// completely compatible with the tool/command it is replacing.
+///
+/// This field should be a full absolute path if the tool may not be available
+/// in `PATH`. À°ØeÀ²'À²'7/// The number of arguments to delete from the beginning of the argument list
+/// when invoking [customTool].
+///
+/// For example, setting [customTool] to `dart_test` and
+/// `customToolReplacesArgs` to `2` for a test run would invoke
+/// `dart_test foo_test.dart` instead of `dart run test:test foo_test.dart`.  À·=‚]À·^À·^   À·=À·>À¹vÀ¹ÀÀ¹À  À¹ÉÀ¹ßÀ¹Ş    Àº‚ªÀºzÀºz[/// A helper for checking whether the available DDS instance has specific
+/// capabilities. ÀºôCÀºú ÀºúÀ»
+  À»À»À»  À»!À»0À»/   ÀºÀº™Àº™  Àº¢Àº¬Àº¬  Àº¶9ÀºÃÀºÃ 	ÀºËÀºÛÀºîÀºáÀºÜÀºãÀºëÀºæÀºíÀ»;€¢À»¥À»¥\/// Whether the DDS instance supports custom streams via `dart:developer`'s
+/// `postEvent`.   À»á€ßÀ»æÀ»æ  À»òÀ»üÀ»û  À¼À¼À¼           ˆ€wˆ¾ˆ¾5/// Typedef for handlers of VM Service stream events.ˆÒˆÒˆÒ ˆïˆòˆñ    ƒ¿J„í„í'/// The mime type to send with source responses to the client.
+///
+/// This is used so if the source name does not end with ".dart" the client can
+/// still tell which language to use (for syntax highlighting, etc.).
+///
+/// https://github.com/microsoft/vscode/issues/8182#issuecomment-231151640„ü…††€ù/// Maximum number of toString()s to be called when responding to variables
+/// requests from the client.
+///
+/// Setting this too high can have a performance impact, for example if the
+/// client requests 500 items in a variablesRequest for a list.†(†.‚OˆMˆM‚/// An expression that evaluates to the exception for the current thread.
+///
+/// In order to support some functionality like "Copy Value" in VS Code's
+/// Scopes/Variables window, each variable must have a valid "evaluateName" (an
+/// expression that evaluates to it). Since we show exceptions in there we use
+/// this magic value as an expression that maps to it.
+///
+/// This is not intended to be used by the user directly, although if they
+/// evaluate it as an expression and the current thread has an exception, it
+/// will work.ˆiˆù<Š%Š%%/// A null result passed to `sendResponse` functions when there is no result.
+///
+/// Because the signature of `sendResponse` is generic, an argument must be
+/// provided even when the generic type is `void`. This value is used to make
+/// it clearer in calling code that the result is unused.Š1Š8€…ŠŠN/// Pattern for extracting useful error messages from an evaluation exception.Š¨Š®Š¼Š¯ŠÀ€“‹‹M/// Pattern for extracting useful error messages from an unhandled exception.‹/‹5‹R‹6‹VU‹‚‹‚%/// Pattern for a trailing semicolon.‹‹¤‹ª‹¥  ‹í N€œ€Ø€Ù€îEd©é‚
+‚3‚f‚g‚ƒ‚¨‚Í‚ïƒ	ƒ-ƒRƒtƒŒƒ¨ƒ¾ƒ¿ƒş„„R„˜„œ„ç………X…v…z…Æ††-†.†x†|†Æ‡‡e‡œ‡ ‡ëˆ8ˆGˆˆ€ˆ¶ˆøˆù‰G‰K‰—‰åŠŠ7Š8Š‡Š¿ŠÀ‹‹U‹V‹|‹­‹®‹şŒ+Œ/Œ}ŒÄŒÕŒÙ$/§ÎÔ-.~„ºİŞ'S®Åáô5R{Åí‘	‘4‘T‘b‘¶‘Ë‘Ö‘×’’F’’¨’©’µ’Ú’õ“5“„“““Ø””	”
+”A”†”Î••C•…•†•À––<–U–V–l––‚–¿–á–â——$—t—¾˜˜(˜V˜W˜“˜™˜ç˜ø™™™d™j™µ™İ™Şš'š-šwšÃ››/›\›]›¨›´›Û›Üœ)œ?œEœ•œÎœÔ$t¸¹$uÆŸŸEŸqŸrŸÄ  a  ® ¯ ı¡(¡.¡|¡È¡Ú¡ş¡ÿ¢*¢E¢]¢t¢‹¢µ¢Ú££X£i£‹£Ø£é¤¤7¤g¤‹¤¶¤¼¤½¥¥=¥l¥™¥Ø¥ù¦B¦‰¦±¦ô§§S§y§º§á¨#¨h¨‹¨É©©©<©m©•©º©ßªªGª–ªÉ««@«~«¯«õ¬'¬o¬»¬é­)­S­‹­”­–­—­è®®®i®´®¸¯¯X¯©¯¹¯½°°U°¢°ó±±±K±š±±®±²±ş²L²˜²×³³?³³¶³º´
+´Y´§´÷µDµ‡µÓµè¶"¶]¶–¶—¶æ·%·Q·R·œ·Á·Â·í·ó¸A¸\¸—¸˜¸È¸Î¹¹4¹O¹P¹œ¹½¹¾ººCºIº–ºÃºõºö»?»[»a»¡»Ô»Õ¼
+¼¼¼R¼j¼k¼¹½
+½½8½9½l½r½À¾	¾V¾¤¾ô¿D¿J¿”¿ãÀ @"À @`À @aÀ @°À @ÀÀ @ÆÀ AÀ A_À AŠÀ A˜À AÄÀ BÀ B+À BUÀ BVÀ BÀ B¤À BïÀ C>À CYÀ CÀ C‚À CÒÀ CüÀ D.À DOÀ DPÀ D}À DƒÀ DÔÀ EÀ E0À E6À EvÀ EÆÀ EäÀ FÀ FÀ FNÀ F~À F„À FÕÀ FëÀ GÀ GÀ GVÀ G„À GŠÀ GÓÀ HÀ H>À H?À HŒÀ H¹À H¿À IÀ IFÀ IqÀ IrÀ IÂÀ IÈÀ JÀ J_À JuÀ J‘À J’À JàÀ JæÀ K5À K}À K»À K¼À LÀ LÀ LJÀ LKÀ L“À L£À L©À LøÀ MGÀ MiÀ M›À MÃÀ MşÀ NÀ NFÀ N|À N†À NÏÀ N÷À NÿÀ OÀ OÀ OÀ O?À OVÀ O¡À O¼À PÀ P.À P?À PVÀ P€À P¬À P­À PİÀ QÀ QcÀ QdÀ QÀ Q¹À Q½À Q¾À RÀ R[À R¤À RÏÀ SÀ S À SKÀ S}À S~À SÃÀ SßÀ SåÀ T%À TnÀ ToÀ T°À T¶À UÀ UTÀ U¢À UÕÀ VÀ VÀ VSÀ VhÀ VnÀ V¾À WÀ W[À W”À WšÀ WåÀ X-À X@À XfÀ XgÀ X«À X±À YÀ YDÀ YJÀ Y›À YÇÀ YğÀ YñÀ Z4À ZrÀ ZxÀ ZÄÀ ZÛÀ ZøÀ ZùÀ [EÀ [“À [¸À [ÄÀ [âÀ [÷À \À \&À \2À \<À \~À \•À \½À \¾À \ÕÀ ]À ]À ]@À ]ZÀ ][À ]qÀ ]œÀ ]ìÀ ^À ^BÀ ^HÀ ^LÀ ^MÀ ^™À ^ŸÀ ^ìÀ _À _!À _6À _`À _gÀ _†À _ÄÀ ` À `À `À `?À `EÀ `uÀ `´À `éÀ `íÀ `îÀ a;À a„À a•À a›À aìÀ b:À b†À b’À b»À bĞÀ böÀ cÀ c$À cPÀ cdÀ chÀ ciÀ c®À c´À dÀ dLÀ d–À d³À d¹À eÀ eVÀ erÀ exÀ e½À fÀ f=À fmÀ fwÀ fÀ f»À gÀ g!À g>À g`À grÀ gxÀ g|À g}À gÂÀ gÈÀ hÀ h'À h\À h„À h…À h¹À hôÀ i6À ijÀ i¡À i¢À iÁÀ j	À j>À jˆÀ j§À jÒÀ jùÀ k À k)À k/À kyÀ kzÀ k¢À k½À k¾À kŞÀ kßÀ l&À l'À luÀ l¸À lèÀ mÀ mEÀ m‚À mÃÀ nÀ nIÀ njÀ n¶À nàÀ o"À odÀ omÀ ouÀ oÀ oÅÀ oûÀ p3À pmÀ p¥À pñÀ qÀ qTÀ qÀ q–À qÀ qŸÀ qËÀ rÀ rÀ rcÀ rˆÀ r‰À r¹À r×À sÀ sÀ sÀ sHÀ sLÀ sMÀ sœÀ sÆÀ sçÀ søÀ süÀ sıÀ t À toÀ t½À tÏÀ tŞÀ tóÀ uÀ u%À uKÀ uRÀ uVÀ uWÀ uÀ u£À uñÀ v4À v:À vŠÀ vÀ v£À v¸À v¾À wÀ w7À whÀ wwÀ w‹À w À w§À wğÀ wôÀ wõÀ xÀ x;À xGÀ x–À xæÀ yÀ y2À ypÀ y¬À yöÀ zÀ z<À z`À z±À zñÀ zòÀ {À {PÀ {‚À {À {¿À {ğÀ {üÀ |À |[À |eÀ |mÀ |sÀ |tÀ |~À |ËÀ |÷À }(À }DÀ }_À }hÀ }iÀ }»À }ÚÀ ~À ~DÀ ~wÀ ~€À ~’À ~âÀ À OÀ UÀ YÀ ZÀ wÀ •À ³À ÖÀ ãÀ íÀ €%À €7À €‡À €À €‘À €’À €ÜÀ €ıÀ (À DÀ VÀ bÀ “À ÌÀ üÀ ‚,À ‚BÀ ‚jÀ ‚„À ‚ÁÀ ƒÀ ƒ1À ƒhÀ ƒ’À ƒºÀ ƒÿÀ „ À „HÀ „—À „çÀ …6À …MÀ …‘À …»À …ÚÀ …åÀ †À †NÀ †VÀ †_À †cÀ †dÀ †®À †ÅÀ †ÑÀ †ñÀ ‡À ‡"À ‡XÀ ‡dÀ ‡´À ˆÀ ˆMÀ ˆ]À ˆ­À ˆñÀ ˆõÀ ˆöÀ ‰EÀ ‰XÀ ‰^À ‰¬À ‰ùÀ ŠÀ ŠÀ Š]À Š­À Š³À ‹À ‹ À ‹,À ‹JÀ ‹_À ‹~À ‹§À ‹³À ‹ÒÀ Œ"À ŒqÀ Œ„À Œ©À ŒíÀ À 'À (À pÀ ¦À ÇÀ ãÀ À À >À MÀ NÀ ›À éÀ 8À KÀ pÀ ŒÀ ÀÀ ÊÀ ëÀ úÀ ûÀ JÀ ‚À ¯À ÉÀ ‘À ‘À ‘FÀ ‘ŒÀ ‘™À ‘£À ‘éÀ ’)À ’;À ’SÀ ’^À ’„À ’“À ’”À ’ãÀ “/À “zÀ “ŸÀ “·À “åÀ ”À ”À ”À ”_À ”«À ”÷À •'À •FÀ •’À •áÀ –,À –xÀ –µÀ –÷À —À —ZÀ —†À —§À —¶À —·À —öÀ ˜À ˜OÀ ˜™À ˜´À ˜ÕÀ ˜üÀ ™À ™@À ™MÀ ™WÀ ™XÀ ™„À ™¥À ™´À ™µÀ ™ÄÀ šÀ š
+À šÀ šÀ š\À šxÀ š¨À š©À šëÀ ›(À ›IÀ ›JÀ ›À ›îÀ œÀ œÀ œiÀ œµÀ œÛÀ œáÀ 5À AÀ cÀ xÀ —À ¹À ÅÀ ßÀ àÀ üÀ À À 'À +À ,À {À À ÑÀ Ÿ!À ŸqÀ ŸwÀ Ÿ½À ŸÉÀ ŸéÀ ŸşÀ  À  PÀ  \À  ~À  À  ÌÀ ¡À ¡(À ¡=À ¡XÀ ¡’À ¡¬À ¡ÊÀ ¡şÀ ¢À ¢À ¢À ¢YÀ ¢À ¢²À ¢åÀ £À £8À £XÀ £hÀ £iÀ £¶À ¤À ¤;À ¤<À ¤ŒÀ ¤ÖÀ ¥!À ¥]À ¥§À ¥¨À ¥ÖÀ ¦À ¦À ¦gÀ ¦ŠÀ ¦ĞÀ §À §À §À §RÀ §‰À §ŸÀ §±À ¨À ¨QÀ ¨jÀ ¨¢À ¨©À ¨ÛÀ ©À ©RÀ ©lÀ ©¤À ©¥À ©ÅÀ ©ãÀ ªÀ ªBÀ ªHÀ ªIÀ ª„À ªÕÀ «#À «tÀ «»À «åÀ ¬2À ¬pÀ ¬qÀ ¬ŠÀ ¬”À ¬°À ¬ØÀ ¬ûÀ ­0À ­NÀ ­dÀ ­vÀ ­À ­ºÀ ­äÀ ­öÀ ®À ®"À ®-À ®]À ®¯À ®çÀ ¯*À ¯FÀ ¯–À ¯µÀ ¯÷À °>À °HÀ °IÀ °À °•À °§À °ÆÀ °ÇÀ ±À ±>À ±GÀ ±‡À ²À ²)À ²;À ²DÀ ²“À ²¸À ³À ³À ³À ³@À ³FÀ ³GÀ ³hÀ ³¬À ³ÔÀ ´À ´[À ´¬À ´¼À ´ÌÀ ´êÀ µ3À µKÀ µ†À µÀ µÀ µÖÀ µäÀ ¶ À ¶!À ¶jÀ ¶¢À ¶ÏÀ ¶ĞÀ ¶ùÀ ·À ·GÀ ·QÀ ·^À ·À ·ÅÀ ·ÎÀ ·ÔÀ ·ØÀ ·ÙÀ ¸&À ¸,À ¸vÀ ¸°À ¸ñÀ ¹À ¹<À ¹@À ¹AÀ ¹À ¹“À ¹İÀ ºÀ º[À ºƒÀ º¦À ºªÀ º«À ºõÀ »À »+À »CÀ »iÀ »mÀ »nÀ »°À »¶À »÷À ¼7À ¼`À ¼aÀ ¼„À ¼’À ¼˜À ¼™À ¼³À ¼×À ¼ØÀ ½'À ½7À ½oÀ ½ŸÀ ½ÅÀ ½ÉÀ ½ÊÀ ¾À ¾WÀ ¾xÀ ¾~À ¾µÀ ¿À ¿8À ¿DÀ ¿fÀ ¿{À ¿¤À ¿ÒÀ ¿ŞÀ ÀÀ À1À À2À ÀÀ À À ÀÄÀ ÀèÀ ÁÀ Á$À ÁCÀ ÁNÀ ÁrÀ Á‘À Á¹À Á×À ÁâÀ ÁëÀ ÂÀ Â2À Â^À ÂŒÀ ÂºÀ ÂáÀ ÃÀ Ã,À ÃbÀ Ã„À ÃªÀ Ã²À Ã³À ÃåÀ ÄÀ ÄÀ ÄÀ ÄPÀ ÄVÀ Ä¤À ÄÄÀ ÄÊÀ ÅÀ ÅbÀ Å¯À ÅÕÀ Æ!À ÆEÀ ÆYÀ Æ_À Æ`À Æ­À ÆÓÀ ÆçÀ ÆíÀ ÆîÀ ÇÀ Ç#À Ç$À ÇtÀ ÇÁÀ ÈÀ È,À ÈYÀ ÈmÀ ÈsÀ ÈtÀ ÈÄÀ ÉÀ ÉbÀ É§À É¨À ÉöÀ ÊCÀ Ê’À ÊÄÀ ÊïÀ ÊğÀ ËÀ ËAÀ ËˆÀ ËŒÀ ËÀ ËÀÀ ËöÀ Ë÷À Ì9À Ì~À Ì„À ÌĞÀ ÌçÀ ÍÀ ÍÀ ÍUÀ Í£À ÍÊÀ ÍÖÀ ÍôÀ Î	À ÎÀ Î8À ÎDÀ ÎNÀ ÎÀ Î¨À Î©À ÎÀÀ ÎõÀ ÎöÀ Ï0À Ï\À Ï‡À Ï×À ÏíÀ Ğ-À Ğ3À Ğ7À Ğ8À Ğ‡À Ğ¨À ĞîÀ ÑÀ ÑÀ ÑÀ ÑÀ ÑcÀ ÑiÀ Ñ·À ÑéÀ Ò0À ÒMÀ Ò|À Ò¼À ÒóÀ ÓÀ ÓÀ Ó'À Ó-À Ó1À Ó2À Ó{À Ó’À ÓÀ ÓºÀ ÓÏÀ ÓçÀ Ô	À ÔÀ Ô`À ÔtÀ ÔxÀ ÔyÀ ÔÆÀ ÔÒÀ ÔïÀ ÕÀ ÕÀ Õ?À ÕKÀ Õ€À Õ”À Õ˜À Õ™À ÕÛÀ ÕñÀ ÕıÀ Ö!À Ö6À ÖVÀ ÖxÀ Ö„À ÖÁÀ ÖÙÀ ×À ×À ×À ×À ×8À ×UÀ ×”À ×²À ×ÀÀ ×ÆÀ ×ÇÀ ØÀ Ø+À Ø/À Ø0À Ø{À Ø°À Ø¶À ÙÀ ÙOÀ Ù[À ÙzÀ ÙÀ Ù«À ÙÍÀ ÙÙÀ ÙúÀ Ú0À Ú\À ÚcÀ ÚgÀ ÚhÀ Ú¶À ÚæÀ ÚòÀ ÛÀ Û%À Û?À ÛsÀ ÛÀ ÛÂÀ ÛéÀ ÜÀ ÜBÀ Ü`À ÜaÀ ÜÀ Ü¨À ÜÀÀ ÜäÀ İÀ İRÀ İ]À İwÀ İÀ İ‚À İšÀ İ³À İØÀ ŞÀ ŞGÀ ŞRÀ ŞlÀ ŞvÀ ŞwÀ ŞÆÀ ŞåÀ ß!À ßIÀ ßcÀ ßÀ ß³À ßÏÀ ßÛÀ ßãÀ ßéÀ ßêÀ à À à$À à%À àhÀ ànÀ à»À áÀ áSÀ á“À á¿À áõÀ áùÀ áúÀ âDÀ âÀ â“À âİÀ ã+À ãxÀ ãÀ ã¡À ã¶À ãÌÀ ãéÀ ãúÀ äDÀ ä`À ämÀ ä¾À äêÀ åÀ åQÀ åzÀ å{À å…À åºÀ åÌÀ åİÀ æÀ æÀ æÀ æjÀ æšÀ æµÀ æÜÀ æìÀ çÀ çÀ çÀ çÀ çgÀ ç‹À ç‘À çáÀ çğÀ è<À èjÀ è†À èÇÀ èşÀ éÀ éÀ é?À éEÀ é–À éåÀ êÀ êÀ êeÀ ê§À ê­À êıÀ ëJÀ ëvÀ ë‚À ë¨À ë½À ëßÀ ìÀ ì'À ìWÀ ìXÀ ì{À ìÀ ì»À ìøÀ í	À í
+À í[À í£À íÌÀ íÍÀ í÷À î4À îGÀ îˆÀ î‰À î¶À îÛÀ ï-À ïtÀ ï¼À ïûÀ ğÀ ğÀ ğ2À ğ6À ğ7À ğ}À ğƒÀ ğÔÀ ğïÀ ğõÀ ñBÀ ñ‹À ñ‘À ñáÀ ò,À òXÀ òdÀ ò“À ò¨À òÓÀ óÀ ó$À óRÀ óbÀ óÀ ó©À ó¿À óÀÀ óöÀ ó÷À ô0À ô4À ô5À ô‚À ôÀ ô©À ô·À ôÙÀ õÀ õ À õ!À õpÀ õ—À õÀ õìÀ ö7À ö|À ö”À ö•À ö©À öÌÀ öêÀ öñÀ öõÀ ööÀ ÷LÀ ÷…À ÷³À ÷êÀ ÷ñÀ ø1À øoÀ øvÀ øÅÀ ùÀ ù$À ù`À ùƒÀ ù§À ùôÀ úÀ ú&À ú;À ú}À ú‹À ú–À úÀ ú¤À ú¥À ú¶À úºÀ ú»À ûÀ ûEÀ û{À ûÂÀ ûêÀ ü0À ü4À ü5À ü}À ü¾À üíÀ ı/À ıYÀ ı|À ıÀ ı•À ı¿À ıÀÀ ıüÀ şÀ şCÀ şrÀ ş´À şÈÀ şéÀ şıÀ ÿHÀ ÿSÀ ÿ[À ÿaÀ ÿbÀ ÿsÀ ÿwÀ ÿxÀ ÿÉÀ ÿ×À ÿİÀ -À }À ƒÀ ĞÀÀ+ÀIÀ^ÀxÀ¬À¸ÀíÀ)À0ÀNÀÀ“À¹ÀÛÀÀ2ÀuÀ{À|À²ÀÚÀúÀ7À=À>ÀPÀ™À À¤À¥ÀõÀûÀEÀÀ´ÀºÀÀXÀ©ÀòÀÀ"ÀDÀYÀwÀ¯À»ÀÀYÀªÀËÀÒÀ	À	^À	‚À	ƒÀ	§À	ŞÀ
+À
+>À
+fÀ
+À
+€À
+šÀ
+ÒÀÀ(ÀtÀÅÀÀ%ÀRÀmÀ‡À“À£À«À±À²ÀÌÀÀÀÀ@ÀÀ½ÀşÀ+ÀpÀ€À’À¬ÀµÀÙÀæÀÀgÀµÀğÀñÀ>ÀZÀÀïÀ/À0À]À®ÀúÀDÀOÀÀÜÀçÀ6À†À·ÀéÀÀÀUÀ¤ÀğÀÀDÀŒÀ—ÀåÀÀDÀlÀvÀwÀÃÀëÀ
+ÀCÀYÀuÀŒÀÃÀÄÀ
+À@ÀTÀgÀ¡ÀØÀåÀïÀğÀ(ÀxÀ€À†À‡À™À·ÀÙÀûÀÀÀÀÀ_ÀkÀ‰ÀÀ¸ÀÚÀæÀ1ÀEÀIÀJÀšÀ¦ÀÅÀÚÀõÀÀ#ÀmÀÀ…À†ÀÑÀæÀ3ÀSÀšÀ À¤À¥ÀçÀ&ÀFÀGÀ—À¨À®ÀÿÀKÀqÀwÀËÀ×ÀøÀ À +À MÀ YÀ sÀ tÀ À £À ¤À ºÀ ¾À ¿À! À!À!PÀ!›À!¼À!ÈÀ!çÀ!üÀ"À"@À"LÀ"bÀ"•À"¥À"ÄÀ# À#
+À#À#JÀ#NÀ#OÀ#ŸÀ#ËÀ#ÑÀ$À$nÀ$‹À$‘À$áÀ%(À%yÀ%ÅÀ%ÕÀ%áÀ&À&À&4À&kÀ&wÀ&–À&¹À&ÜÀ'*À'HÀ'‰À'À'µÀ'ÕÀ'ÖÀ'òÀ(-À(MÀ(iÀ(À(‡À(ˆÀ(¹À(øÀ(ùÀ)À)À)jÀ)À)¨À)ñÀ*>À*zÀ*¢À*ËÀ+ À+À+EÀ+YÀ+uÀ+–À+ØÀ,À,4À,PÀ,]À,gÀ,hÀ,¯À,°À,×À- À-À-1À-dÀ-”À-ÜÀ.À.#À.7À.WÀ.¨À.ÂÀ.ÍÀ.ÕÀ.ÖÀ/À/`À/‡À/­À/úÀ0HÀ0aÀ0‡À0¥À0ÂÀ1À1VÀ1`À1’À1âÀ22À2QÀ2]À2–À2»À2åÀ3À3 À3+À3~À3ÍÀ4 À4qÀ4ÀÀ5À5NÀ5`À5tÀ5À5«À5éÀ5ôÀ6À6AÀ6aÀ6zÀ6µÀ6ÖÀ6âÀ6êÀ7À72À7RÀ7À7âÀ8.À8IÀ8]À8vÀ8¿À8ÕÀ8èÀ9*À9HÀ9WÀ9™À9­À9ìÀ9ùÀ:À:*À:uÀ:À:¤À:èÀ;À;À;_À;uÀ;¸À;ÔÀ<À<)À<1À<UÀ<aÀ<˜À<½À<ÍÀ<ëÀ=À=À=À=9À=[À=}À=¶À=ÙÀ=çÀ>À>aÀ>uÀ>‰À>ØÀ?À?;À?]À?yÀ?‡À?˜À?ºÀ?ÜÀ@À@1À@?À@IÀ@uÀ@•À@µÀ@ğÀAÀAÀA%ÀAaÀA¢ÀA³ÀAÃÀAÚÀB*ÀBKÀBeÀBŠÀB¹ÀBòÀC
+ÀCÀC2ÀC8ÀC9ÀCxÀC|ÀC}ÀCµÀCãÀCúÀDÀDÀDHÀDeÀDvÀD|ÀD}ÀD³ÀDÚÀDøÀE	ÀEÀEÀEHÀEjÀE{ÀEÀE‚ÀE¦ÀEªÀE«ÀEğÀF)ÀFMÀFÀFÌÀFÍÀFôÀG,ÀGwÀG}ÀG~ÀGÀG’ÀG“ÀGÜÀHÀHÀH:ÀHcÀH®ÀHØÀIÀISÀITÀI•ÀI§ÀI­ÀI®ÀIèÀJÀJ9ÀJ=ÀJ>ÀJÀJ‡ÀJÕÀKÀKIÀK^ÀKtÀK‘ÀKÀKÄÀKÓÀKìÀL
+ÀL%ÀLWÀLaÀLjÀLwÀLƒÀLÓÀLêÀM;ÀMŠÀMĞÀNÀNTÀN\ÀNbÀNfÀNgÀN¶ÀN¼ÀOÀO<ÀO„ÀO³ÀOÛÀOÜÀP+ÀPRÀPÀPËÀPÌÀQÀQiÀQ·ÀQğÀR'ÀR(ÀRvÀR±ÀRŞÀRêÀSÀSGÀSwÀSÉÀTÀTQÀT]ÀTtÀTÅÀUÀUgÀU·ÀV	ÀV"ÀVZÀVbÀVhÀViÀV³ÀVÿÀWÀWMÀWkÀWÀW·ÀWôÀWüÀX<ÀXHÀXˆÀX«ÀXöÀY
+ÀY!ÀY\ÀY”ÀYœÀY¯ÀY¸ÀY¹ÀYüÀZ)ÀZFÀZeÀZƒÀZ¤ÀZ¥ÀZãÀ[À[À[\À[¥À[ßÀ[àÀ\1À\À\·À\ÙÀ]À]<À]NÀ]OÀ]À]¾À]×À^#À^<À^ŠÀ^‹À^ØÀ_
+À_CÀ_À_€À_ÏÀ`À`4À`PÀ`bÀ`jÀ`kÀ`„À`ËÀ`İÀ`öÀaÀa.Àa@ÀaÀa­ÀaÎÀaÙÀaâÀaèÀaéÀaüÀb ÀbÀbDÀb”Àb§ÀbÜÀbøÀcÀc&Àc2ÀcÀc›ÀcœÀc¹ÀcÌÀcÒÀcÓÀdÀdÀd$Àd%ÀdlÀd~Àd¯ÀdóÀdôÀeÀeÀe.ÀeZÀeaÀeeÀefÀe˜Àe»ÀeÒÀeçÀf Àf%Àf2Àf\Àf›ÀfÏÀfìÀgÀgÀg1ÀgBÀgRÀgdÀg’Àg®ÀgµÀg¹ÀgºÀgóÀhÀh4ÀhHÀhaÀh†Àh“Àh½ÀhüÀi0ÀiMÀiqÀirÀi™ÀiªÀi¼ÀiÎÀiüÀjÀjÀj#Àj$Àj1ÀjBÀjzÀjÃÀkÀkWÀkvÀkwÀk¤Àk¥ÀkÇÀkêÀl3Àl|Àl²ÀlõÀm ÀmZÀm`ÀmdÀmeÀmrÀmƒÀm¿ÀmŞÀmßÀn,ÀnYÀn]Àn^ÀnkÀn|Àn¶ÀnÿÀoMÀo“Ào²Ào³ÀoóÀp Àp!Àp;ÀpŠÀp²ÀpâÀqÀq*ÀqHÀqSÀqbÀqhÀqlÀqmÀq·ÀrÀr$ÀrtÀr°ÀrÃÀrÉÀrßÀsÀsÀs&ÀsqÀs¼ÀsÎÀsğÀtÀt;ÀtAÀt‰ÀtÏÀuÀuOÀugÀuwÀu“Àu¯ÀuÄÀuÍÀuÔÀuØÀuÙÀv#Àv0ÀvAÀv{ÀvŸÀvâÀwÀwÀw"Àw#ÀwhÀwÀw©Àw¯ÀwğÀx-ÀxoÀxpÀx•Àx–Àx±ÀxìÀxòÀyÀyDÀyJÀycÀyœÀy¢Ày¦Ày§Ày´ÀyÅÀyÿÀzÀzÀz9Àz„Àz°ÀzÜÀ{"À{1À{_À{§À{¶À{¼À{ÀÀ{ÁÀ|À|WÀ|]À|¨À|ÇÀ|ìÀ}À}'À}9À}EÀ}‚À}œÀ}ªÀ}°À}±À}ÔÀ}ôÀ~À~À~1À~HÀ~VÀ~\À~]À~‘À~·À~ÅÀ~ËÀ~ÌÀÀ'À9ÀWÀ}ÀÀîÀ€&À€,À€0À€1À€>À€OÀ€†À€¥À€¦À€õÀÀHÀpÀ ÀÏÀ‚À‚À‚!À‚"À‚1À‚FÀ‚kÀ‚À‚‹À‚®À‚µÀ‚¹À‚ºÀ‚æÀƒÀƒÀƒÀƒDÀƒqÀƒuÀƒvÀƒ¦ÀƒÀÀƒåÀ„À„À„À„À„5À„PÀ„lÀ„¸À„¾À„ÂÀ„ÃÀ…À…À…_À…—À…˜À…ÎÀ†À†BÀ†rÀ†xÀ†yÀ†ÇÀ‡À‡UÀ‡oÀ‡†À‡°À‡¶À‡·ÀˆÀˆ.ÀˆxÀˆyÀˆÇÀ‰ À‰'À‰IÀ‰À‰ÃÀ‰÷À‰ûÀ‰üÀŠ2ÀŠ8ÀŠ‰ÀŠÆÀŠäÀŠüÀ‹
+À‹À‹EÀ‹hÀ‹lÀ‹mÀ‹¸À‹ÇÀŒÀŒBÀŒIÀŒMÀŒNÀŒÀŒÀŒÚÀÀÀÀÀTÀcÀŸÀÌÀÓÀ×ÀØÀÀÀdÀ™ÀßÀÀ\ÀbÀŸÀÔÀÀÀAÀEÀFÀ—À¥ÀïÀ‘À‘IÀ‘OÀ‘SÀ‘TÀ‘ŸÀ‘ÕÀ’À’JÀ’uÀ’¤À’ÄÀ’ÅÀ’ØÀ’çÀ“À“,À“5À“kÀ“rÀ“sÀ“ŒÀ“¥À“¾À“éÀ”À”0À”9À”uÀ”¡À”ÓÀ”ÚÀ”ŞÀ”ßÀ•0À•UÀ•[À•©À•óÀ–<À–LÀ–‡À–«À–±À–ïÀ–óÀ–ôÀ—?À—EÀ—’À—½À—òÀ˜6À˜cÀ˜‰À˜’À˜¶À˜ÍÀ˜úÀ˜şÀ˜ÿÀ™PÀ™uÀ™{À™ÉÀšÀšPÀššÀš¤Àš¿ÀšàÀ›(À›qÀ›ÀÀœÀœ[ÀœuÀœ®ÀœçÀœüÀÀÀSÀ¡ÀìÀ<ÀqÀ¥ÀÚÀ÷ÀŸÀŸÀŸÀŸgÀŸ³ÀŸòÀ ,À xÀ ¹À ĞÀ ÚÀ âÀ ãÀ¡2À¡AÀ¡GÀ¡KÀ¡LÀ¡À¡îÀ¢:À¢;À¢ŠÀ¢˜À¢À¢ìÀ£$À£LÀ£oÀ£­À£ÎÀ¤À¤À¤À¤QÀ¤WÀ¤§À¤÷À¥À¥;À¥RÀ¥eÀ¥‰À¥¦À¥ÍÀ¥ìÀ¥ùÀ¦À¦À¦À¦À¦^À¦–À¦ÇÀ¦ıÀ§(À§.À§>À§BÀ§DÀ§EÀ§•À§ÂÀ§ÆÀ¨À¨[À¨lÀ¨pÀ¨»À¨ÆÀ©À©>À©‡À©³À©îÀ©ïÀª=ÀªWÀªcÀªzÀª{Àª¤Àª¼Àª½ÀªèÀ«À«À«TÀ«sÀ«“À«”À«âÀ«èÀ¬4À¬[À¬aÀ¬À¬ÉÀ¬ñÀ¬òÀ­À­À­:À­@À­À­ÜÀ®À®6À®<À®ˆÀ®ÒÀ¯#À¯<À¯=À¯nÀ¯tÀ¯ÀÀ°À°QÀ°WÀ°¨À°¹À°ÕÀ°ÖÀ±&À±HÀ±NÀ±‰À±ËÀ²À²?À²@À²_À²qÀ²ŒÀ²›À²³À²ÆÀ²áÀ²óÀ³À³)À³<À³LÀ³[À³jÀ³ŒÀ³©À³ÒÀ³õÀ´À´DÀ´`À´‹À´«À´±À´²À´âÀµÀµIÀµƒÀµÅÀµàÀ¶#À¶aÀ¶–À¶ÑÀ·!À·:À·;À·GÀ·lÀ·‡À·¸À·ÔÀ·üÀ¸0À¸|À¸¿À¸ğÀ¹*À¹VÀ¹’À¹›À¹œÀ¹æÀºÀºÀºÀºbÀºtÀºÀº Àº³Àº´ÀºñÀºòÀ»8À»9À»‡À»šÀ»ŞÀ»ßÀ¼À¼3À¼FÀ¼ƒÀ¼–À¼£À¼·À¼½À¼ÁÀ¼Ã    dartMimeTypemaxToStringsPerEvaluationthreadExceptionExpression	_noResult_evalErrorMessagePattern_exceptionMessagePattern_trailingSemicolonPatternDartAttachRequestArguments&DartCommonLaunchAttachRequestArgumentsDartDebugAdapterDartLaunchRequestArguments_DdsCapabilities  ÏC

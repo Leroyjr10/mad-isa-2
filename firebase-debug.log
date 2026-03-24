@@ -1,0 +1,436 @@
+[debug] [2026-03-20T07:42:19.135Z] ----------------------------------------------------------------------
+[debug] [2026-03-20T07:42:19.137Z] Command:       /usr/local/bin/node /Users/leroyfaleiro/Desktop/mad-isa-2/.firebase-cli/node_modules/.bin/firebase login --no-localhost
+[debug] [2026-03-20T07:42:19.137Z] CLI Version:   15.11.0
+[debug] [2026-03-20T07:42:19.137Z] Platform:      darwin
+[debug] [2026-03-20T07:42:19.137Z] Node Version:  v22.17.0
+[debug] [2026-03-20T07:42:19.137Z] Time:          Fri Mar 20 2026 13:12:19 GMT+0530 (India Standard Time)
+[debug] [2026-03-20T07:42:19.137Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-03-20T07:42:19.138Z] >>> [apiv2][query] GET https://firebase-public.firebaseio.com/cli.json [none]
+[info] i  The Firebase CLI’s MCP server feature can optionally make use of Gemini in Firebase. Learn more about Gemini in Firebase and how it uses your data: https://firebase.google.com/docs/gemini-in-firebase#how-gemini-in-firebase-uses-your-data 
+[debug] [2026-03-20T07:42:20.168Z] <<< [apiv2][status] GET https://firebase-public.firebaseio.com/cli.json 200
+[debug] [2026-03-20T07:42:20.168Z] <<< [apiv2][body] GET https://firebase-public.firebaseio.com/cli.json {"cloudBuildErrorAfter":1594252800000,"cloudBuildWarnAfter":1590019200000,"defaultNode10After":1594252800000,"minVersion":"3.0.5","node8DeploysDisabledAfter":1613390400000,"node8RuntimeDisabledAfter":1615809600000,"node8WarnAfter":1600128000000}
+[info] 
+[info] i  Firebase optionally collects CLI and Emulator Suite usage and error reporting information to help improve our products. Data is collected in accordance with Google's privacy policy (https://policies.google.com/privacy) and is not used to identify you. 
+[debug] [2026-03-20T07:42:27.000Z] >>> [apiv2][query] POST https://auth.firebase.tools/attest [none]
+[debug] [2026-03-20T07:42:27.000Z] >>> [apiv2][body] POST https://auth.firebase.tools/attest {"session_id":"d0ecda0c-a1f7-4080-88c1-fec428d73434"}
+[debug] [2026-03-20T07:42:28.297Z] <<< [apiv2][status] POST https://auth.firebase.tools/attest 200
+[debug] [2026-03-20T07:42:28.297Z] <<< [apiv2][body] POST https://auth.firebase.tools/attest {"token":"c0G08wyaMc_g8QjSarLF7ZrRseiXoVb_fpjwX6U15sI"}
+[info] 
+[info] To sign in to the Firebase CLI:
+[info] 
+[info] 1. Take note of your session ID:
+[info] 
+[info]    D0ECD
+[info] 
+[info] 2. Visit the URL below on any device and follow the instructions to get your code:
+[info] 
+[info]    https://auth.firebase.tools/login?code_challenge=qb4yw_fPo11bKxxUqWLin1KsUDG9h0eNfT-JjJ0dpzY&session=d0ecda0c-a1f7-4080-88c1-fec428d73434&attest=c0G08wyaMc_g8QjSarLF7ZrRseiXoVb_fpjwX6U15sI
+[info] 
+[info] 3. Paste or enter the authorization code below once you have it:
+[info] 
+[debug] [2026-03-20T07:47:46.345Z] >>> [apiv2][query] POST https://accounts.google.com/o/oauth2/token [none]
+[debug] [2026-03-20T07:47:46.347Z] >>> [apiv2][body] POST https://accounts.google.com/o/oauth2/token [omitted]
+[debug] [2026-03-20T07:47:46.784Z] <<< [apiv2][status] POST https://accounts.google.com/o/oauth2/token 200
+[debug] [2026-03-20T07:48:02.414Z] ----------------------------------------------------------------------
+[debug] [2026-03-20T07:48:02.420Z] Command:       /usr/local/bin/node /Users/leroyfaleiro/Desktop/mad-isa-2/.firebase-cli/node_modules/.bin/firebase projects:list
+[debug] [2026-03-20T07:48:02.420Z] CLI Version:   15.11.0
+[debug] [2026-03-20T07:48:02.420Z] Platform:      darwin
+[debug] [2026-03-20T07:48:02.420Z] Node Version:  v22.17.0
+[debug] [2026-03-20T07:48:02.420Z] Time:          Fri Mar 20 2026 13:18:02 GMT+0530 (India Standard Time)
+[debug] [2026-03-20T07:48:02.420Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-03-20T07:48:02.515Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-03-20T07:48:02.515Z] > authorizing via signed-in user (2305221.rcca@gmail.com)
+[debug] [2026-03-20T07:48:02.517Z] Checked if tokens are valid: true, expires at: 1773996465784
+[debug] [2026-03-20T07:48:02.517Z] Checked if tokens are valid: true, expires at: 1773996465784
+[debug] [2026-03-20T07:48:02.518Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=1000
+[debug] [2026-03-20T07:48:03.595Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 200
+[debug] [2026-03-20T07:49:44.245Z] ----------------------------------------------------------------------
+[debug] [2026-03-20T07:49:44.246Z] Command:       /usr/local/bin/node /Users/leroyfaleiro/Desktop/mad-isa-2/.firebase-cli/node_modules/.bin/firebase projects:list --json --account=2305221.rcca@gmail.com
+[debug] [2026-03-20T07:49:44.247Z] CLI Version:   15.11.0
+[debug] [2026-03-20T07:49:44.247Z] Platform:      darwin
+[debug] [2026-03-20T07:49:44.247Z] Node Version:  v22.17.0
+[debug] [2026-03-20T07:49:44.247Z] Time:          Fri Mar 20 2026 13:19:44 GMT+0530 (India Standard Time)
+[debug] [2026-03-20T07:49:44.247Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-03-20T07:49:44.352Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-03-20T07:49:44.353Z] > authorizing via signed-in user (2305221.rcca@gmail.com)
+[debug] [2026-03-20T07:49:44.355Z] Checked if tokens are valid: true, expires at: 1773996465784
+[debug] [2026-03-20T07:49:44.355Z] Checked if tokens are valid: true, expires at: 1773996465784
+[debug] [2026-03-20T07:49:44.355Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=1000
+[debug] [2026-03-20T07:49:45.210Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 200
+[debug] [2026-03-20T07:52:03.120Z] ----------------------------------------------------------------------
+[debug] [2026-03-20T07:52:03.121Z] Command:       /usr/local/bin/node /Users/leroyfaleiro/Desktop/mad-isa-2/.firebase-cli/node_modules/.bin/firebase projects:list --json --account=2305221.rcca@gmail.com
+[debug] [2026-03-20T07:52:03.121Z] CLI Version:   15.11.0
+[debug] [2026-03-20T07:52:03.122Z] Platform:      darwin
+[debug] [2026-03-20T07:52:03.122Z] Node Version:  v22.17.0
+[debug] [2026-03-20T07:52:03.122Z] Time:          Fri Mar 20 2026 13:22:03 GMT+0530 (India Standard Time)
+[debug] [2026-03-20T07:52:03.122Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-03-20T07:52:03.226Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-03-20T07:52:03.226Z] > authorizing via signed-in user (2305221.rcca@gmail.com)
+[debug] [2026-03-20T07:52:03.229Z] Checked if tokens are valid: true, expires at: 1773996465784
+[debug] [2026-03-20T07:52:03.229Z] Checked if tokens are valid: true, expires at: 1773996465784
+[debug] [2026-03-20T07:52:03.229Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=1000
+[debug] [2026-03-20T07:52:04.436Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 200
+[debug] [2026-03-20T07:59:29.534Z] ----------------------------------------------------------------------
+[debug] [2026-03-20T07:59:29.540Z] Command:       /usr/local/bin/node /Users/leroyfaleiro/Desktop/mad-isa-2/.firebase-cli/node_modules/.bin/firebase apps:list --project studentapp-37358
+[debug] [2026-03-20T07:59:29.540Z] CLI Version:   15.11.0
+[debug] [2026-03-20T07:59:29.540Z] Platform:      darwin
+[debug] [2026-03-20T07:59:29.541Z] Node Version:  v22.17.0
+[debug] [2026-03-20T07:59:29.541Z] Time:          Fri Mar 20 2026 13:29:29 GMT+0530 (India Standard Time)
+[debug] [2026-03-20T07:59:29.541Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-03-20T07:59:29.658Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-03-20T07:59:29.659Z] > authorizing via signed-in user (2305221.rcca@gmail.com)
+[debug] [2026-03-20T07:59:29.661Z] Checked if tokens are valid: true, expires at: 1773996465784
+[debug] [2026-03-20T07:59:29.661Z] Checked if tokens are valid: true, expires at: 1773996465784
+[debug] [2026-03-20T07:59:29.662Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/studentapp-37358:searchApps pageSize=100
+[debug] [2026-03-20T07:59:30.502Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/studentapp-37358:searchApps 200
+[debug] [2026-03-20T07:59:31.012Z] ----------------------------------------------------------------------
+[debug] [2026-03-20T07:59:31.014Z] Command:       /usr/local/bin/node /Users/leroyfaleiro/Desktop/mad-isa-2/.firebase-cli/node_modules/.bin/firebase firestore:databases:list --project studentapp-37358
+[debug] [2026-03-20T07:59:31.014Z] CLI Version:   15.11.0
+[debug] [2026-03-20T07:59:31.014Z] Platform:      darwin
+[debug] [2026-03-20T07:59:31.014Z] Node Version:  v22.17.0
+[debug] [2026-03-20T07:59:31.015Z] Time:          Fri Mar 20 2026 13:29:31 GMT+0530 (India Standard Time)
+[debug] [2026-03-20T07:59:31.015Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-03-20T07:59:31.685Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-03-20T07:59:31.686Z] > authorizing via signed-in user (2305221.rcca@gmail.com)
+[debug] [2026-03-20T07:59:31.686Z] [iam] checking project studentapp-37358 for permissions ["datastore.databases.list","firebase.projects.get"]
+[debug] [2026-03-20T07:59:31.687Z] Checked if tokens are valid: true, expires at: 1773996465784
+[debug] [2026-03-20T07:59:31.687Z] Checked if tokens are valid: true, expires at: 1773996465784
+[debug] [2026-03-20T07:59:31.688Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/studentapp-37358:testIamPermissions [none]
+[debug] [2026-03-20T07:59:31.688Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/studentapp-37358:testIamPermissions  x-goog-user-project=studentapp-37358
+[debug] [2026-03-20T07:59:31.688Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/studentapp-37358:testIamPermissions {"permissions":["datastore.databases.list","firebase.projects.get"]}
+[debug] [2026-03-20T07:59:33.292Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/studentapp-37358:testIamPermissions 200
+[debug] [2026-03-20T07:59:33.293Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/studentapp-37358:testIamPermissions {"permissions":["datastore.databases.list","firebase.projects.get"]}
+[debug] [2026-03-20T07:59:33.293Z] Checked if tokens are valid: true, expires at: 1773996465784
+[debug] [2026-03-20T07:59:33.293Z] Checked if tokens are valid: true, expires at: 1773996465784
+[debug] [2026-03-20T07:59:33.293Z] >>> [apiv2][query] GET https://firestore.googleapis.com/v1/projects/studentapp-37358/databases [none]
+[debug] [2026-03-20T07:59:34.079Z] <<< [apiv2][status] GET https://firestore.googleapis.com/v1/projects/studentapp-37358/databases 200
+[debug] [2026-03-20T08:01:27.084Z] ----------------------------------------------------------------------
+[debug] [2026-03-20T08:01:27.089Z] Command:       /usr/local/bin/node /Users/leroyfaleiro/Desktop/mad-isa-2/.firebase-cli/node_modules/.bin/firebase apps:sdkconfig WEB 1:86040217249:web:95358cca65be39b70792e0 --project studentapp-37358
+[debug] [2026-03-20T08:01:27.089Z] CLI Version:   15.11.0
+[debug] [2026-03-20T08:01:27.089Z] Platform:      darwin
+[debug] [2026-03-20T08:01:27.089Z] Node Version:  v22.17.0
+[debug] [2026-03-20T08:01:27.089Z] Time:          Fri Mar 20 2026 13:31:27 GMT+0530 (India Standard Time)
+[debug] [2026-03-20T08:01:27.089Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-03-20T08:01:27.201Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-03-20T08:01:27.201Z] > authorizing via signed-in user (2305221.rcca@gmail.com)
+[debug] [2026-03-20T08:01:27.203Z] Checked if tokens are valid: true, expires at: 1773996465784
+[debug] [2026-03-20T08:01:27.203Z] Checked if tokens are valid: true, expires at: 1773996465784
+[debug] [2026-03-20T08:01:27.204Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/-/webApps/1:86040217249:web:95358cca65be39b70792e0/config [none]
+[debug] [2026-03-20T08:01:27.876Z] ----------------------------------------------------------------------
+[debug] [2026-03-20T08:01:27.878Z] Command:       /usr/local/bin/node /Users/leroyfaleiro/Desktop/mad-isa-2/.firebase-cli/node_modules/.bin/firebase deploy --only firestore --project studentapp-37358
+[debug] [2026-03-20T08:01:27.878Z] CLI Version:   15.11.0
+[debug] [2026-03-20T08:01:27.878Z] Platform:      darwin
+[debug] [2026-03-20T08:01:27.878Z] Node Version:  v22.17.0
+[debug] [2026-03-20T08:01:27.879Z] Time:          Fri Mar 20 2026 13:31:27 GMT+0530 (India Standard Time)
+[debug] [2026-03-20T08:01:27.879Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-03-20T08:01:28.587Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-03-20T08:01:28.588Z] > authorizing via signed-in user (2305221.rcca@gmail.com)
+[debug] [2026-03-20T08:01:28.588Z] [iam] checking project studentapp-37358 for permissions ["datastore.indexes.create","datastore.indexes.delete","datastore.indexes.list","datastore.indexes.update","firebase.projects.get"]
+[debug] [2026-03-20T08:01:28.589Z] Checked if tokens are valid: true, expires at: 1773996465784
+[debug] [2026-03-20T08:01:28.589Z] Checked if tokens are valid: true, expires at: 1773996465784
+[debug] [2026-03-20T08:01:28.590Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/studentapp-37358:testIamPermissions [none]
+[debug] [2026-03-20T08:01:28.590Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/studentapp-37358:testIamPermissions  x-goog-user-project=studentapp-37358
+[debug] [2026-03-20T08:01:28.590Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/studentapp-37358:testIamPermissions {"permissions":["datastore.indexes.create","datastore.indexes.delete","datastore.indexes.list","datastore.indexes.update","firebase.projects.get"]}
+[debug] [2026-03-20T08:01:28.662Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/-/webApps/1:86040217249:web:95358cca65be39b70792e0/config 200
+[debug] [2026-03-20T08:01:30.121Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/studentapp-37358:testIamPermissions 200
+[debug] [2026-03-20T08:01:30.122Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/studentapp-37358:testIamPermissions {"permissions":["datastore.indexes.create","datastore.indexes.delete","datastore.indexes.list","datastore.indexes.update","firebase.projects.get"]}
+[info] 
+[info] === Deploying to 'studentapp-37358'...
+[info] 
+[info] i  deploying firestore 
+[info] i  firestore: ensuring required API firestore.googleapis.com is enabled... 
+[debug] [2026-03-20T08:01:30.124Z] Checked if tokens are valid: true, expires at: 1773996465784
+[debug] [2026-03-20T08:01:30.124Z] Checked if tokens are valid: true, expires at: 1773996465784
+[debug] [2026-03-20T08:01:30.124Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/studentapp-37358/services/firestore.googleapis.com [none]
+[debug] [2026-03-20T08:01:30.124Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/studentapp-37358/services/firestore.googleapis.com  x-goog-user-project=studentapp-37358
+[debug] [2026-03-20T08:01:32.332Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/studentapp-37358/services/firestore.googleapis.com 200
+[debug] [2026-03-20T08:01:32.332Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/studentapp-37358/services/firestore.googleapis.com [omitted]
+[info] ✔  firestore: required API firestore.googleapis.com is enabled 
+[info] i  firestore: ensuring required API firestore.googleapis.com is enabled... 
+[debug] [2026-03-20T08:01:32.338Z] Checked if tokens are valid: true, expires at: 1773996465784
+[debug] [2026-03-20T08:01:32.338Z] Checked if tokens are valid: true, expires at: 1773996465784
+[debug] [2026-03-20T08:01:32.338Z] >>> [apiv2][query] GET https://firestore.googleapis.com/v1/projects/studentapp-37358/databases/(default) [none]
+[debug] [2026-03-20T08:01:34.114Z] <<< [apiv2][status] GET https://firestore.googleapis.com/v1/projects/studentapp-37358/databases/(default) 200
+[debug] [2026-03-20T08:01:34.114Z] <<< [apiv2][body] GET https://firestore.googleapis.com/v1/projects/studentapp-37358/databases/(default) {"name":"projects/studentapp-37358/databases/(default)","uid":"a205a4a4-54fd-4fc1-a958-ae2bcd0559af","createTime":"2026-03-20T04:33:43.059358Z","updateTime":"2026-03-20T04:33:43.059358Z","locationId":"nam5","type":"FIRESTORE_NATIVE","concurrencyMode":"PESSIMISTIC","versionRetentionPeriod":"3600s","earliestVersionTime":"2026-03-20T07:01:33.976322Z","appEngineIntegrationMode":"DISABLED","keyPrefix":"s","pointInTimeRecoveryEnablement":"POINT_IN_TIME_RECOVERY_DISABLED","deleteProtectionState":"DELETE_PROTECTION_DISABLED","databaseEdition":"STANDARD","freeTier":true,"realtimeUpdatesMode":"REALTIME_UPDATES_MODE_ENABLED","etag":"ILun2r+BrpMDMJbqq5LUrZMD"}
+[info] i  firestore: reading indexes from firestore.indexes.json... 
+[info] i  cloud.firestore: checking firestore.rules for compilation errors... 
+[debug] [2026-03-20T08:01:34.116Z] Checked if tokens are valid: true, expires at: 1773996465784
+[debug] [2026-03-20T08:01:34.116Z] Checked if tokens are valid: true, expires at: 1773996465784
+[debug] [2026-03-20T08:01:34.116Z] >>> [apiv2][query] POST https://firebaserules.googleapis.com/v1/projects/studentapp-37358:test [none]
+[debug] [2026-03-20T08:01:34.116Z] >>> [apiv2][body] POST https://firebaserules.googleapis.com/v1/projects/studentapp-37358:test [omitted]
+[debug] [2026-03-20T08:01:35.592Z] <<< [apiv2][status] POST https://firebaserules.googleapis.com/v1/projects/studentapp-37358:test 200
+[debug] [2026-03-20T08:01:35.592Z] <<< [apiv2][body] POST https://firebaserules.googleapis.com/v1/projects/studentapp-37358:test {}
+[info] ✔  cloud.firestore: rules file firestore.rules compiled successfully 
+[debug] [2026-03-20T08:01:35.593Z] Checked if tokens are valid: true, expires at: 1773996465784
+[debug] [2026-03-20T08:01:35.593Z] Checked if tokens are valid: true, expires at: 1773996465784
+[debug] [2026-03-20T08:01:35.594Z] >>> [apiv2][query] GET https://firebaserules.googleapis.com/v1/projects/studentapp-37358/releases pageSize=10&pageToken=
+[debug] [2026-03-20T08:01:37.086Z] <<< [apiv2][status] GET https://firebaserules.googleapis.com/v1/projects/studentapp-37358/releases 200
+[debug] [2026-03-20T08:01:37.086Z] <<< [apiv2][body] GET https://firebaserules.googleapis.com/v1/projects/studentapp-37358/releases {"releases":[{"name":"projects/studentapp-37358/releases/cloud.firestore","rulesetName":"projects/studentapp-37358/rulesets/c31e666d-57e4-446d-9558-fad759bce5db","createTime":"2026-03-20T04:33:47.662047Z","updateTime":"2026-03-20T04:33:47.662047Z"}]}
+[debug] [2026-03-20T08:01:37.086Z] Checked if tokens are valid: true, expires at: 1773996465784
+[debug] [2026-03-20T08:01:37.086Z] Checked if tokens are valid: true, expires at: 1773996465784
+[debug] [2026-03-20T08:01:37.086Z] >>> [apiv2][query] GET https://firebaserules.googleapis.com/v1/projects/studentapp-37358/rulesets/c31e666d-57e4-446d-9558-fad759bce5db [none]
+[debug] [2026-03-20T08:01:37.691Z] <<< [apiv2][status] GET https://firebaserules.googleapis.com/v1/projects/studentapp-37358/rulesets/c31e666d-57e4-446d-9558-fad759bce5db 200
+[debug] [2026-03-20T08:01:37.692Z] <<< [apiv2][body] GET https://firebaserules.googleapis.com/v1/projects/studentapp-37358/rulesets/c31e666d-57e4-446d-9558-fad759bce5db [omitted]
+[info] i  firestore: uploading rules firestore.rules... 
+[debug] [2026-03-20T08:01:37.692Z] Checked if tokens are valid: true, expires at: 1773996465784
+[debug] [2026-03-20T08:01:37.692Z] Checked if tokens are valid: true, expires at: 1773996465784
+[debug] [2026-03-20T08:01:37.692Z] >>> [apiv2][query] POST https://firebaserules.googleapis.com/v1/projects/studentapp-37358/rulesets [none]
+[debug] [2026-03-20T08:01:37.692Z] >>> [apiv2][body] POST https://firebaserules.googleapis.com/v1/projects/studentapp-37358/rulesets [omitted]
+[debug] [2026-03-20T08:01:39.237Z] <<< [apiv2][status] POST https://firebaserules.googleapis.com/v1/projects/studentapp-37358/rulesets 200
+[debug] [2026-03-20T08:01:39.237Z] <<< [apiv2][body] POST https://firebaserules.googleapis.com/v1/projects/studentapp-37358/rulesets {"name":"projects/studentapp-37358/rulesets/8532da97-082a-4d3f-bfe8-3998a115660a","source":{"files":[{"content":"rules_version = '2';\n\nservice cloud.firestore {\n  match /databases/{database}/documents {\n    function signedIn() {\n      return request.auth != null;\n    }\n\n    match /events/{eventId} {\n      allow read, write: if signedIn();\n    }\n\n    match /users/{userId}/registrations/{eventId} {\n      allow read, write: if signedIn() && request.auth.uid == userId;\n    }\n  }\n}\n","name":"firestore.rules"}]},"createTime":"2026-03-20T08:01:39.122319Z","metadata":{"services":["cloud.firestore"]}}
+[debug] [2026-03-20T08:01:39.237Z] [rules] created ruleset projects/studentapp-37358/rulesets/8532da97-082a-4d3f-bfe8-3998a115660a
+[info] i  firestore: deploying indexes... 
+[debug] [2026-03-20T08:01:39.238Z] Checked if tokens are valid: true, expires at: 1773996465784
+[debug] [2026-03-20T08:01:39.238Z] Checked if tokens are valid: true, expires at: 1773996465784
+[debug] [2026-03-20T08:01:39.238Z] >>> [apiv2][query] GET https://firestore.googleapis.com/v1/projects/studentapp-37358/databases/(default)/collectionGroups/-/indexes [none]
+[debug] [2026-03-20T08:01:41.078Z] <<< [apiv2][status] GET https://firestore.googleapis.com/v1/projects/studentapp-37358/databases/(default)/collectionGroups/-/indexes 200
+[debug] [2026-03-20T08:01:41.078Z] <<< [apiv2][body] GET https://firestore.googleapis.com/v1/projects/studentapp-37358/databases/(default)/collectionGroups/-/indexes {}
+[debug] [2026-03-20T08:01:41.078Z] Checked if tokens are valid: true, expires at: 1773996465784
+[debug] [2026-03-20T08:01:41.078Z] Checked if tokens are valid: true, expires at: 1773996465784
+[debug] [2026-03-20T08:01:41.078Z] >>> [apiv2][query] GET https://firestore.googleapis.com/v1/projects/studentapp-37358/databases/(default)/collectionGroups/-/fields?filter=indexConfig.usesAncestorConfig=false OR ttlConfig:* [none]
+[debug] [2026-03-20T08:01:41.426Z] <<< [apiv2][status] GET https://firestore.googleapis.com/v1/projects/studentapp-37358/databases/(default)/collectionGroups/-/fields?filter=indexConfig.usesAncestorConfig=false OR ttlConfig:* 200
+[debug] [2026-03-20T08:01:41.427Z] <<< [apiv2][body] GET https://firestore.googleapis.com/v1/projects/studentapp-37358/databases/(default)/collectionGroups/-/fields?filter=indexConfig.usesAncestorConfig=false OR ttlConfig:* {"fields":[{"name":"projects/studentapp-37358/databases/(default)/collectionGroups/__default__/fields/*","indexConfig":{"indexes":[{"queryScope":"COLLECTION","fields":[{"fieldPath":"*","order":"ASCENDING"}],"state":"READY"},{"queryScope":"COLLECTION","fields":[{"fieldPath":"*","order":"DESCENDING"}],"state":"READY"},{"queryScope":"COLLECTION","fields":[{"fieldPath":"*","arrayConfig":"CONTAINS"}],"state":"READY"}]}}]}
+[debug] [2026-03-20T08:01:41.427Z] Checked if tokens are valid: true, expires at: 1773996465784
+[debug] [2026-03-20T08:01:41.427Z] Checked if tokens are valid: true, expires at: 1773996465784
+[debug] [2026-03-20T08:01:41.427Z] >>> [apiv2][query] GET https://firestore.googleapis.com/v1/projects/studentapp-37358/databases/(default) [none]
+[debug] [2026-03-20T08:01:41.770Z] <<< [apiv2][status] GET https://firestore.googleapis.com/v1/projects/studentapp-37358/databases/(default) 200
+[debug] [2026-03-20T08:01:41.770Z] <<< [apiv2][body] GET https://firestore.googleapis.com/v1/projects/studentapp-37358/databases/(default) {"name":"projects/studentapp-37358/databases/(default)","uid":"a205a4a4-54fd-4fc1-a958-ae2bcd0559af","createTime":"2026-03-20T04:33:43.059358Z","updateTime":"2026-03-20T04:33:43.059358Z","locationId":"nam5","type":"FIRESTORE_NATIVE","concurrencyMode":"PESSIMISTIC","versionRetentionPeriod":"3600s","earliestVersionTime":"2026-03-20T07:01:41.685279Z","appEngineIntegrationMode":"DISABLED","keyPrefix":"s","pointInTimeRecoveryEnablement":"POINT_IN_TIME_RECOVERY_DISABLED","deleteProtectionState":"DELETE_PROTECTION_DISABLED","databaseEdition":"STANDARD","freeTier":true,"realtimeUpdatesMode":"REALTIME_UPDATES_MODE_ENABLED","etag":"IK7rsMOBrpMDMJbqq5LUrZMD"}
+[info] ✔  firestore: deployed indexes in firestore.indexes.json successfully for (default) database 
+[debug] [2026-03-20T08:01:41.771Z] [rules] releasing cloud.firestore/(default) with ruleset projects/studentapp-37358/rulesets/8532da97-082a-4d3f-bfe8-3998a115660a
+[debug] [2026-03-20T08:01:41.771Z] Checked if tokens are valid: true, expires at: 1773996465784
+[debug] [2026-03-20T08:01:41.771Z] Checked if tokens are valid: true, expires at: 1773996465784
+[debug] [2026-03-20T08:01:41.771Z] >>> [apiv2][query] PATCH https://firebaserules.googleapis.com/v1/projects/studentapp-37358/releases/cloud.firestore/(default) [none]
+[debug] [2026-03-20T08:01:41.771Z] >>> [apiv2][body] PATCH https://firebaserules.googleapis.com/v1/projects/studentapp-37358/releases/cloud.firestore/(default) {"release":{"name":"projects/studentapp-37358/releases/cloud.firestore/(default)","rulesetName":"projects/studentapp-37358/rulesets/8532da97-082a-4d3f-bfe8-3998a115660a"}}
+[debug] [2026-03-20T08:01:42.377Z] <<< [apiv2][status] PATCH https://firebaserules.googleapis.com/v1/projects/studentapp-37358/releases/cloud.firestore/(default) 200
+[debug] [2026-03-20T08:03:15.441Z] ----------------------------------------------------------------------
+[debug] [2026-03-20T08:03:15.442Z] Command:       /usr/local/bin/node /Users/leroyfaleiro/Desktop/mad-isa-2/.firebase-cli/node_modules/.bin/firebase apps:create ANDROID CampusPulseAndroid --package-name com.example.campus_event_app --project studentapp-37358
+[debug] [2026-03-20T08:03:15.443Z] CLI Version:   15.11.0
+[debug] [2026-03-20T08:03:15.443Z] Platform:      darwin
+[debug] [2026-03-20T08:03:15.443Z] Node Version:  v22.17.0
+[debug] [2026-03-20T08:03:15.443Z] Time:          Fri Mar 20 2026 13:33:15 GMT+0530 (India Standard Time)
+[debug] [2026-03-20T08:03:15.443Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-03-20T08:03:15.555Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-03-20T08:03:15.556Z] > authorizing via signed-in user (2305221.rcca@gmail.com)
+[info] Create your ANDROID app in project studentapp-37358:
+[debug] [2026-03-20T08:03:15.558Z] Checked if tokens are valid: true, expires at: 1773996465784
+[debug] [2026-03-20T08:03:15.558Z] Checked if tokens are valid: true, expires at: 1773996465784
+[debug] [2026-03-20T08:03:15.558Z] >>> [apiv2][query] POST https://firebase.googleapis.com/v1beta1/projects/studentapp-37358/androidApps [none]
+[debug] [2026-03-20T08:03:15.559Z] >>> [apiv2][body] POST https://firebase.googleapis.com/v1beta1/projects/studentapp-37358/androidApps {"displayName":"CampusPulseAndroid","packageName":"com.example.campus_event_app"}
+[debug] [2026-03-20T08:03:15.955Z] ----------------------------------------------------------------------
+[debug] [2026-03-20T08:03:15.956Z] Command:       /usr/local/bin/node /Users/leroyfaleiro/Desktop/mad-isa-2/.firebase-cli/node_modules/.bin/firebase apps:create IOS CampusPulseApple --bundle-id com.example.campusEventApp --project studentapp-37358
+[debug] [2026-03-20T08:03:15.957Z] CLI Version:   15.11.0
+[debug] [2026-03-20T08:03:15.957Z] Platform:      darwin
+[debug] [2026-03-20T08:03:15.957Z] Node Version:  v22.17.0
+[debug] [2026-03-20T08:03:15.957Z] Time:          Fri Mar 20 2026 13:33:15 GMT+0530 (India Standard Time)
+[debug] [2026-03-20T08:03:15.957Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-03-20T08:03:16.065Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-03-20T08:03:16.066Z] > authorizing via signed-in user (2305221.rcca@gmail.com)
+[info] Create your IOS app in project studentapp-37358:
+[debug] [2026-03-20T08:03:16.068Z] Checked if tokens are valid: true, expires at: 1773996465784
+[debug] [2026-03-20T08:03:16.068Z] Checked if tokens are valid: true, expires at: 1773996465784
+[debug] [2026-03-20T08:03:16.069Z] >>> [apiv2][query] POST https://firebase.googleapis.com/v1beta1/projects/studentapp-37358/iosApps [none]
+[debug] [2026-03-20T08:03:16.069Z] >>> [apiv2][body] POST https://firebase.googleapis.com/v1beta1/projects/studentapp-37358/iosApps {"displayName":"CampusPulseApple","bundleId":"com.example.campusEventApp"}
+[debug] [2026-03-20T08:03:17.536Z] <<< [apiv2][status] POST https://firebase.googleapis.com/v1beta1/projects/studentapp-37358/androidApps 200
+[debug] [2026-03-20T08:03:17.536Z] <<< [apiv2][body] POST https://firebase.googleapis.com/v1beta1/projects/studentapp-37358/androidApps {"name":"operations/workflows/OGQ5MDljOWMtZmI5OS00MTgwLTliMzAtODg3Mjk1ZTNkNzJm"}
+[debug] [2026-03-20T08:03:17.537Z] Checked if tokens are valid: true, expires at: 1773996465784
+[debug] [2026-03-20T08:03:17.537Z] Checked if tokens are valid: true, expires at: 1773996465784
+[debug] [2026-03-20T08:03:17.538Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/operations/workflows/OGQ5MDljOWMtZmI5OS00MTgwLTliMzAtODg3Mjk1ZTNkNzJm [none]
+[debug] [2026-03-20T08:03:18.255Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/operations/workflows/OGQ5MDljOWMtZmI5OS00MTgwLTliMzAtODg3Mjk1ZTNkNzJm 200
+[debug] [2026-03-20T08:03:18.256Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/operations/workflows/OGQ5MDljOWMtZmI5OS00MTgwLTliMzAtODg3Mjk1ZTNkNzJm {"name":"operations/workflows/OGQ5MDljOWMtZmI5OS00MTgwLTliMzAtODg3Mjk1ZTNkNzJm"}
+[debug] [2026-03-20T08:03:18.258Z] <<< [apiv2][status] POST https://firebase.googleapis.com/v1beta1/projects/studentapp-37358/iosApps 200
+[debug] [2026-03-20T08:03:18.259Z] <<< [apiv2][body] POST https://firebase.googleapis.com/v1beta1/projects/studentapp-37358/iosApps {"name":"operations/workflows/MTE4OGI2ZTctYzMyYS00NzMwLThlNTAtNzM3NWFiZmQ0MmVi"}
+[debug] [2026-03-20T08:03:18.259Z] Checked if tokens are valid: true, expires at: 1773996465784
+[debug] [2026-03-20T08:03:18.259Z] Checked if tokens are valid: true, expires at: 1773996465784
+[debug] [2026-03-20T08:03:18.259Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/operations/workflows/MTE4OGI2ZTctYzMyYS00NzMwLThlNTAtNzM3NWFiZmQ0MmVi [none]
+[debug] [2026-03-20T08:03:18.757Z] [Create Android app Poller] Retrying task index 0
+[debug] [2026-03-20T08:03:18.757Z] Checked if tokens are valid: true, expires at: 1773996465784
+[debug] [2026-03-20T08:03:18.757Z] Checked if tokens are valid: true, expires at: 1773996465784
+[debug] [2026-03-20T08:03:18.757Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/operations/workflows/OGQ5MDljOWMtZmI5OS00MTgwLTliMzAtODg3Mjk1ZTNkNzJm [none]
+[debug] [2026-03-20T08:03:18.900Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/operations/workflows/MTE4OGI2ZTctYzMyYS00NzMwLThlNTAtNzM3NWFiZmQ0MmVi 200
+[debug] [2026-03-20T08:03:18.901Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/operations/workflows/MTE4OGI2ZTctYzMyYS00NzMwLThlNTAtNzM3NWFiZmQ0MmVi {"name":"operations/workflows/MTE4OGI2ZTctYzMyYS00NzMwLThlNTAtNzM3NWFiZmQ0MmVi"}
+[debug] [2026-03-20T08:03:19.402Z] [Create iOS app Poller] Retrying task index 0
+[debug] [2026-03-20T08:03:19.402Z] Checked if tokens are valid: true, expires at: 1773996465784
+[debug] [2026-03-20T08:03:19.402Z] Checked if tokens are valid: true, expires at: 1773996465784
+[debug] [2026-03-20T08:03:19.402Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/operations/workflows/MTE4OGI2ZTctYzMyYS00NzMwLThlNTAtNzM3NWFiZmQ0MmVi [none]
+[debug] [2026-03-20T08:03:19.471Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/operations/workflows/OGQ5MDljOWMtZmI5OS00MTgwLTliMzAtODg3Mjk1ZTNkNzJm 200
+[debug] [2026-03-20T08:03:19.471Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/operations/workflows/OGQ5MDljOWMtZmI5OS00MTgwLTliMzAtODg3Mjk1ZTNkNzJm {"name":"operations/workflows/OGQ5MDljOWMtZmI5OS00MTgwLTliMzAtODg3Mjk1ZTNkNzJm"}
+[debug] [2026-03-20T08:03:20.142Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/operations/workflows/MTE4OGI2ZTctYzMyYS00NzMwLThlNTAtNzM3NWFiZmQ0MmVi 200
+[debug] [2026-03-20T08:03:20.142Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/operations/workflows/MTE4OGI2ZTctYzMyYS00NzMwLThlNTAtNzM3NWFiZmQ0MmVi {"name":"operations/workflows/MTE4OGI2ZTctYzMyYS00NzMwLThlNTAtNzM3NWFiZmQ0MmVi"}
+[debug] [2026-03-20T08:03:20.471Z] [Create Android app Poller] Retrying task index 0
+[debug] [2026-03-20T08:03:20.472Z] Checked if tokens are valid: true, expires at: 1773996465784
+[debug] [2026-03-20T08:03:20.472Z] Checked if tokens are valid: true, expires at: 1773996465784
+[debug] [2026-03-20T08:03:20.472Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/operations/workflows/OGQ5MDljOWMtZmI5OS00MTgwLTliMzAtODg3Mjk1ZTNkNzJm [none]
+[debug] [2026-03-20T08:03:21.114Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/operations/workflows/OGQ5MDljOWMtZmI5OS00MTgwLTliMzAtODg3Mjk1ZTNkNzJm 200
+[debug] [2026-03-20T08:03:21.114Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/operations/workflows/OGQ5MDljOWMtZmI5OS00MTgwLTliMzAtODg3Mjk1ZTNkNzJm {"name":"operations/workflows/OGQ5MDljOWMtZmI5OS00MTgwLTliMzAtODg3Mjk1ZTNkNzJm"}
+[debug] [2026-03-20T08:03:21.142Z] [Create iOS app Poller] Retrying task index 0
+[debug] [2026-03-20T08:03:21.143Z] Checked if tokens are valid: true, expires at: 1773996465784
+[debug] [2026-03-20T08:03:21.143Z] Checked if tokens are valid: true, expires at: 1773996465784
+[debug] [2026-03-20T08:03:21.143Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/operations/workflows/MTE4OGI2ZTctYzMyYS00NzMwLThlNTAtNzM3NWFiZmQ0MmVi [none]
+[debug] [2026-03-20T08:03:21.935Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/operations/workflows/MTE4OGI2ZTctYzMyYS00NzMwLThlNTAtNzM3NWFiZmQ0MmVi 200
+[debug] [2026-03-20T08:03:21.935Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/operations/workflows/MTE4OGI2ZTctYzMyYS00NzMwLThlNTAtNzM3NWFiZmQ0MmVi {"name":"operations/workflows/MTE4OGI2ZTctYzMyYS00NzMwLThlNTAtNzM3NWFiZmQ0MmVi"}
+[debug] [2026-03-20T08:03:23.115Z] [Create Android app Poller] Retrying task index 0
+[debug] [2026-03-20T08:03:23.116Z] Checked if tokens are valid: true, expires at: 1773996465784
+[debug] [2026-03-20T08:03:23.116Z] Checked if tokens are valid: true, expires at: 1773996465784
+[debug] [2026-03-20T08:03:23.116Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/operations/workflows/OGQ5MDljOWMtZmI5OS00MTgwLTliMzAtODg3Mjk1ZTNkNzJm [none]
+[debug] [2026-03-20T08:03:23.777Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/operations/workflows/OGQ5MDljOWMtZmI5OS00MTgwLTliMzAtODg3Mjk1ZTNkNzJm 200
+[debug] [2026-03-20T08:03:23.777Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/operations/workflows/OGQ5MDljOWMtZmI5OS00MTgwLTliMzAtODg3Mjk1ZTNkNzJm {"name":"operations/workflows/OGQ5MDljOWMtZmI5OS00MTgwLTliMzAtODg3Mjk1ZTNkNzJm"}
+[debug] [2026-03-20T08:03:23.937Z] [Create iOS app Poller] Retrying task index 0
+[debug] [2026-03-20T08:03:23.937Z] Checked if tokens are valid: true, expires at: 1773996465784
+[debug] [2026-03-20T08:03:23.937Z] Checked if tokens are valid: true, expires at: 1773996465784
+[debug] [2026-03-20T08:03:23.937Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/operations/workflows/MTE4OGI2ZTctYzMyYS00NzMwLThlNTAtNzM3NWFiZmQ0MmVi [none]
+[debug] [2026-03-20T08:03:24.617Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/operations/workflows/MTE4OGI2ZTctYzMyYS00NzMwLThlNTAtNzM3NWFiZmQ0MmVi 200
+[debug] [2026-03-20T08:03:27.778Z] [Create Android app Poller] Retrying task index 0
+[debug] [2026-03-20T08:03:27.778Z] Checked if tokens are valid: true, expires at: 1773996465784
+[debug] [2026-03-20T08:03:27.778Z] Checked if tokens are valid: true, expires at: 1773996465784
+[debug] [2026-03-20T08:03:27.778Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/operations/workflows/OGQ5MDljOWMtZmI5OS00MTgwLTliMzAtODg3Mjk1ZTNkNzJm [none]
+[debug] [2026-03-20T08:03:28.602Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/operations/workflows/OGQ5MDljOWMtZmI5OS00MTgwLTliMzAtODg3Mjk1ZTNkNzJm 200
+[debug] [2026-03-20T08:37:06.181Z] ----------------------------------------------------------------------
+[debug] [2026-03-20T08:37:06.187Z] Command:       /usr/local/bin/node /Users/leroyfaleiro/Desktop/mad-isa-2/.firebase-cli/node_modules/.bin/firebase apps:sdkconfig ANDROID 1:86040217249:android:ca6633d8bf45aabc0792e0 --project studentapp-37358 --out android/app/google-services.json
+[debug] [2026-03-20T08:37:06.187Z] CLI Version:   15.11.0
+[debug] [2026-03-20T08:37:06.187Z] Platform:      darwin
+[debug] [2026-03-20T08:37:06.187Z] Node Version:  v22.17.0
+[debug] [2026-03-20T08:37:06.187Z] Time:          Fri Mar 20 2026 14:07:06 GMT+0530 (India Standard Time)
+[debug] [2026-03-20T08:37:06.187Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-03-20T08:37:06.302Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-03-20T08:37:06.302Z] > authorizing via signed-in user (2305221.rcca@gmail.com)
+[debug] [2026-03-20T08:37:06.304Z] Checked if tokens are valid: false, expires at: 1773996465784
+[debug] [2026-03-20T08:37:06.305Z] Checked if tokens are valid: false, expires at: 1773996465784
+[debug] [2026-03-20T08:37:06.305Z] > refreshing access token with scopes: []
+[debug] [2026-03-20T08:37:06.306Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-03-20T08:37:06.306Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-03-20T08:37:06.361Z] *** [apiv2] error from fetch(https://www.googleapis.com/oauth2/v3/token, {"headers":{},"method":"POST","body":{"_overheadLength":545,"_valueLength":212,"_valuesToMeasure":[],"writable":false,"readable":true,"dataSize":0,"maxDataSize":2097152,"pauseStreams":true,"_released":true,"_streams":[],"_currentStream":null,"_insideLoop":false,"_pendingNext":false,"_boundary":"--------------------------919c5c685a225c017062d39c","_events":{},"_eventsCount":1}}): FetchError: request to https://www.googleapis.com/oauth2/v3/token failed, reason: self-signed certificate in certificate chain
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-03-20T08:37:06.361Z] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-03-20T08:37:06.362Z] FirebaseError: Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+    at invalidCredentialError (/Users/leroyfaleiro/Desktop/mad-isa-2/.firebase-cli/node_modules/firebase-tools/lib/auth.js:177:12)
+    at refreshTokens (/Users/leroyfaleiro/Desktop/mad-isa-2/.firebase-cli/node_modules/firebase-tools/lib/auth.js:590:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async getAccessToken (/Users/leroyfaleiro/Desktop/mad-isa-2/.firebase-cli/node_modules/firebase-tools/lib/apiv2.js:52:18)
+    at async Client.addAuthHeader (/Users/leroyfaleiro/Desktop/mad-isa-2/.firebase-cli/node_modules/firebase-tools/lib/apiv2.js:182:21)
+    at async Client.request (/Users/leroyfaleiro/Desktop/mad-isa-2/.firebase-cli/node_modules/firebase-tools/lib/apiv2.js:129:34)
+    at async getAppConfig (/Users/leroyfaleiro/Desktop/mad-isa-2/.firebase-cli/node_modules/firebase-tools/lib/management/apps.js:436:26)
+    at async Command.actionFn (/Users/leroyfaleiro/Desktop/mad-isa-2/.firebase-cli/node_modules/firebase-tools/lib/commands/apps-sdkconfig.js:69:22)
+[error] 
+[error] Error: Failed to get ANDROID app configuration. See firebase-debug.log for more info.
+[debug] [2026-03-20T08:37:09.846Z] ----------------------------------------------------------------------
+[debug] [2026-03-20T08:37:09.848Z] Command:       /usr/local/bin/node /Users/leroyfaleiro/Desktop/mad-isa-2/.firebase-cli/node_modules/.bin/firebase apps:sdkconfig IOS 1:86040217249:ios:35a7ae6243a66ccc0792e0 --project studentapp-37358 --out ios/Runner/GoogleService-Info.plist
+[debug] [2026-03-20T08:37:09.848Z] CLI Version:   15.11.0
+[debug] [2026-03-20T08:37:09.848Z] Platform:      darwin
+[debug] [2026-03-20T08:37:09.848Z] Node Version:  v22.17.0
+[debug] [2026-03-20T08:37:09.848Z] Time:          Fri Mar 20 2026 14:07:09 GMT+0530 (India Standard Time)
+[debug] [2026-03-20T08:37:09.848Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-03-20T08:37:09.955Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-03-20T08:37:09.956Z] > authorizing via signed-in user (2305221.rcca@gmail.com)
+[debug] [2026-03-20T08:37:09.958Z] Checked if tokens are valid: false, expires at: 1773996465784
+[debug] [2026-03-20T08:37:09.958Z] Checked if tokens are valid: false, expires at: 1773996465784
+[debug] [2026-03-20T08:37:09.958Z] > refreshing access token with scopes: []
+[debug] [2026-03-20T08:37:09.959Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-03-20T08:37:09.959Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-03-20T08:37:10.002Z] *** [apiv2] error from fetch(https://www.googleapis.com/oauth2/v3/token, {"headers":{},"method":"POST","body":{"_overheadLength":545,"_valueLength":212,"_valuesToMeasure":[],"writable":false,"readable":true,"dataSize":0,"maxDataSize":2097152,"pauseStreams":true,"_released":true,"_streams":[],"_currentStream":null,"_insideLoop":false,"_pendingNext":false,"_boundary":"--------------------------0e5d42096d254934fad047e9","_events":{},"_eventsCount":1}}): FetchError: request to https://www.googleapis.com/oauth2/v3/token failed, reason: self-signed certificate in certificate chain
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-03-20T08:37:10.002Z] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-03-20T08:37:10.003Z] FirebaseError: Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+    at invalidCredentialError (/Users/leroyfaleiro/Desktop/mad-isa-2/.firebase-cli/node_modules/firebase-tools/lib/auth.js:177:12)
+    at refreshTokens (/Users/leroyfaleiro/Desktop/mad-isa-2/.firebase-cli/node_modules/firebase-tools/lib/auth.js:590:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async getAccessToken (/Users/leroyfaleiro/Desktop/mad-isa-2/.firebase-cli/node_modules/firebase-tools/lib/apiv2.js:52:18)
+    at async Client.addAuthHeader (/Users/leroyfaleiro/Desktop/mad-isa-2/.firebase-cli/node_modules/firebase-tools/lib/apiv2.js:182:21)
+    at async Client.request (/Users/leroyfaleiro/Desktop/mad-isa-2/.firebase-cli/node_modules/firebase-tools/lib/apiv2.js:129:34)
+    at async getAppConfig (/Users/leroyfaleiro/Desktop/mad-isa-2/.firebase-cli/node_modules/firebase-tools/lib/management/apps.js:436:26)
+    at async Command.actionFn (/Users/leroyfaleiro/Desktop/mad-isa-2/.firebase-cli/node_modules/firebase-tools/lib/commands/apps-sdkconfig.js:69:22)
+[error] 
+[error] Error: Failed to get IOS app configuration. See firebase-debug.log for more info.
+[debug] [2026-03-20T08:41:38.227Z] ----------------------------------------------------------------------
+[debug] [2026-03-20T08:41:38.233Z] Command:       /usr/local/bin/node /Users/leroyfaleiro/Desktop/mad-isa-2/.firebase-cli/node_modules/.bin/firebase login --reauth --no-localhost
+[debug] [2026-03-20T08:41:38.233Z] CLI Version:   15.11.0
+[debug] [2026-03-20T08:41:38.233Z] Platform:      darwin
+[debug] [2026-03-20T08:41:38.233Z] Node Version:  v22.17.0
+[debug] [2026-03-20T08:41:38.233Z] Time:          Fri Mar 20 2026 14:11:38 GMT+0530 (India Standard Time)
+[debug] [2026-03-20T08:41:38.233Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-03-20T08:41:38.340Z] >>> [apiv2][query] POST https://auth.firebase.tools/attest [none]
+[debug] [2026-03-20T08:41:38.340Z] >>> [apiv2][body] POST https://auth.firebase.tools/attest {"session_id":"5c79100d-f798-47dc-8a1e-580dea588373"}
+[debug] [2026-03-20T08:41:39.046Z] <<< [apiv2][status] POST https://auth.firebase.tools/attest 200
+[debug] [2026-03-20T08:41:39.046Z] <<< [apiv2][body] POST https://auth.firebase.tools/attest {"token":"mo6bTK2UYce1XIYcO9pbRL21IVQ17wBw2XFQyR8zuHg"}
+[info] 
+[info] To sign in to the Firebase CLI:
+[info] 
+[info] 1. Take note of your session ID:
+[info] 
+[info]    5C791
+[info] 
+[info] 2. Visit the URL below on any device and follow the instructions to get your code:
+[info] 
+[info]    https://auth.firebase.tools/login?code_challenge=oaP10zp8fzYyqFA9vxVY2Xu4aa5xKrCwX9ohdg1AowE&session=5c79100d-f798-47dc-8a1e-580dea588373&attest=mo6bTK2UYce1XIYcO9pbRL21IVQ17wBw2XFQyR8zuHg
+[info] 
+[info] 3. Paste or enter the authorization code below once you have it:
+[info] 
+[debug] [2026-03-20T08:43:49.116Z] >>> [apiv2][query] POST https://accounts.google.com/o/oauth2/token [none]
+[debug] [2026-03-20T08:43:49.116Z] >>> [apiv2][body] POST https://accounts.google.com/o/oauth2/token [omitted]
+[debug] [2026-03-20T08:43:49.589Z] <<< [apiv2][status] POST https://accounts.google.com/o/oauth2/token 200
+[debug] [2026-03-20T08:44:35.033Z] ----------------------------------------------------------------------
+[debug] [2026-03-20T08:44:35.039Z] Command:       /usr/local/bin/node /Users/leroyfaleiro/Desktop/mad-isa-2/.firebase-cli/node_modules/.bin/firebase apps:sdkconfig IOS 1:86040217249:ios:35a7ae6243a66ccc0792e0 --project studentapp-37358 --out ios/Runner/GoogleService-Info.plist
+[debug] [2026-03-20T08:44:35.040Z] CLI Version:   15.11.0
+[debug] [2026-03-20T08:44:35.040Z] Platform:      darwin
+[debug] [2026-03-20T08:44:35.040Z] Node Version:  v22.17.0
+[debug] [2026-03-20T08:44:35.040Z] Time:          Fri Mar 20 2026 14:14:35 GMT+0530 (India Standard Time)
+[debug] [2026-03-20T08:44:35.040Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-03-20T08:44:35.160Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-03-20T08:44:35.161Z] > authorizing via signed-in user (2305221.rcca@gmail.com)
+[debug] [2026-03-20T08:44:35.163Z] Checked if tokens are valid: true, expires at: 1773999828589
+[debug] [2026-03-20T08:44:35.163Z] Checked if tokens are valid: true, expires at: 1773999828589
+[debug] [2026-03-20T08:44:35.163Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/-/iosApps/1:86040217249:ios:35a7ae6243a66ccc0792e0/config [none]
+[debug] [2026-03-20T08:44:36.753Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/-/iosApps/1:86040217249:ios:35a7ae6243a66ccc0792e0/config 200
+[debug] [2026-03-20T08:44:42.127Z] ----------------------------------------------------------------------
+[debug] [2026-03-20T08:44:42.128Z] Command:       /usr/local/bin/node /Users/leroyfaleiro/Desktop/mad-isa-2/.firebase-cli/node_modules/.bin/firebase apps:sdkconfig ANDROID 1:86040217249:android:ca6633d8bf45aabc0792e0 --project studentapp-37358 --out android/app/google-services.json
+[debug] [2026-03-20T08:44:42.128Z] CLI Version:   15.11.0
+[debug] [2026-03-20T08:44:42.128Z] Platform:      darwin
+[debug] [2026-03-20T08:44:42.129Z] Node Version:  v22.17.0
+[debug] [2026-03-20T08:44:42.129Z] Time:          Fri Mar 20 2026 14:14:42 GMT+0530 (India Standard Time)
+[debug] [2026-03-20T08:44:42.129Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-03-20T08:44:42.235Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-03-20T08:44:42.236Z] > authorizing via signed-in user (2305221.rcca@gmail.com)
+[debug] [2026-03-20T08:44:42.238Z] Checked if tokens are valid: true, expires at: 1773999828589
+[debug] [2026-03-20T08:44:42.238Z] Checked if tokens are valid: true, expires at: 1773999828589
+[debug] [2026-03-20T08:44:42.239Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/-/androidApps/1:86040217249:android:ca6633d8bf45aabc0792e0/config [none]
+[debug] [2026-03-20T08:44:43.896Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/-/androidApps/1:86040217249:android:ca6633d8bf45aabc0792e0/config 200
+[debug] [2026-03-20T09:16:42.885Z] ----------------------------------------------------------------------
+[debug] [2026-03-20T09:16:42.891Z] Command:       /usr/local/bin/node /Users/leroyfaleiro/Desktop/mad-isa-2/.firebase-cli/node_modules/.bin/firebase projects:list
+[debug] [2026-03-20T09:16:42.891Z] CLI Version:   15.11.0
+[debug] [2026-03-20T09:16:42.891Z] Platform:      darwin
+[debug] [2026-03-20T09:16:42.891Z] Node Version:  v22.17.0
+[debug] [2026-03-20T09:16:42.892Z] Time:          Fri Mar 20 2026 14:46:42 GMT+0530 (India Standard Time)
+[debug] [2026-03-20T09:16:42.892Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-03-20T09:16:42.999Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-03-20T09:16:43.000Z] > authorizing via signed-in user (2305221.rcca@gmail.com)
+[debug] [2026-03-20T09:16:43.002Z] Checked if tokens are valid: true, expires at: 1773999828589
+[debug] [2026-03-20T09:16:43.002Z] Checked if tokens are valid: true, expires at: 1773999828589
+[debug] [2026-03-20T09:16:43.002Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=1000
+[debug] [2026-03-20T09:16:43.889Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 200
